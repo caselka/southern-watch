@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-24",
+  "bluf": [
+    "**Hormuz traffic has nearly stopped.** Iran says more tankers hit its mines on \"unauthorised routes\". Kpler data show no commodity ships crossed on Sunday. Trump says he is inclined to resume strikes after the new year if there is no deal. Australia's fuel security risk is rising, not easing.",
+    "**Russia's navy is being hit far from Ukraine.** Zelensky says Ukrainian drones sank the corvette Merkury at Benghazi in Libya. Brussels has proposed a 22nd sanctions package, including SWIFT cuts for 60 banks and more than 70 shadow-fleet tankers. Moscow's milbloggers now want a global naval response.",
+    "**Asia is watching ballots and envoys.** Taiwan votes in local elections on Saturday amid warnings of Chinese interference. Kim Jong Un personally received 10 ambassadors, four of them from ASEAN states, and said Pyongyang seeks neither \"supremacy nor expansion\". Canberra and Beijing have named 2027 a Year of Tourism, and Wong is due to frame AI as a national security issue today."
+  ],
+  "stories": [
+    {
+      "title": "Iran says more tankers hit Hormuz mines as shipping through the strait nearly stops",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- An IRGC Navy statement late on Sunday 22 November says two supertankers hit naval mines and were disabled after using \"unauthorized routes\" north of Ghannam Island and east of the strait. Iran's Army Navy reported its own mine strikes. None of these claims is independently confirmed, and ship names have not been released.\n- Counts differ. The IRGC statement carried by Tehran Times says two tankers. RT says four, two of them \"under US military protection\". The regional Joint Maritime Information Centre has counted seven tankers struck since 16 November (as cited by RT).\n- Traffic has collapsed. Kpler data cited by RT show five commodity vessels crossed on Saturday, against 31 the weekend before. None crossed on Sunday.\n- On 22 November Trump told Fox News he is inclined to order new strikes after the new year if there is no deal. He said ships running the US blockade would end up \"at the bottom of the sea\".\n- Iran's foreign ministry spokesman Baqaei denied reports that Iran is preparing a tanker convoy to break the blockade. Iran's army says it shot down a US LUCAS drone east of the strait (unconfirmed).",
+      "why_australia": "Australia imports most of its refined fuel from Asian refineries that rely on Gulf crude. A near-shutdown of Hormuz feeds straight into Australian fuel prices and stockholdings, while Chalmers is already flagging weaker growth in next month's budget update. New US strikes in 2027 would also test what support Washington asks of the ADF in the Gulf, and how Canberra answers.",
+      "lens_actor": "Tehran and Moscow",
+      "state_media_framing": "Tehran puts the blame on the ships. The IRGC says the tankers used \"unauthorized routes\" and warns against \"misleading guidance\" from CENTCOM commanders, whom it calls \"smugglers\". The underlying message is that Iran sets the rules of passage. FM Araghchi says the US and Israel failed, and that their demand shifted from \"unconditional surrender\" to \"unconditional negotiations\". At home, Tehran Times summarised a Kayhan piece headlined \"Why shouldn't we strike first?!\" Moscow amplifies the story. RT's count of four tankers, including two under US escort, makes US protection look like it is failing. Xinhua relayed the IRGC's claim of control over the strait without comment.",
+      "angle": "If Iran can stop most traffic without closing the strait outright, using mines, attribution fog and 'authorised routes', is the US blockade achieving anything? What would a 2027 strike campaign mean for Australian fuel reserves and for any request for ADF assets?",
+      "sources": [
+        {"label": "Tehran Times, 23 Nov 2026", "url": "https://www.tehrantimes.com/news/532474/Two-supertankers-hit-sea-mines-in-Strait-of-Hormuz-IRGC-says"},
+        {"label": "RT, 23 Nov 2026", "url": "https://rt-english.com/news/649241-iran-hormuz-tankers-mines/"},
+        {"label": "Fox News, 22 Nov 2026", "url": "https://www.foxnews.com/politics/trump-warns-new-strikes-against-iran-after-new-year-calls-negotiators-professional-tap-dancers"},
+        {"label": "IRNA, 23 Nov 2026", "url": "https://en.irna.ir/news/86330488/Enemies-moved-from-unconditional-surrender-to-unconditional"},
+        {"label": "Mehr, 23 Nov 2026", "url": "https://en.mehrnews.com/news/249630/Iran-dismisses-reports-regarding-to-break-US-naval-blockade"},
+        {"label": "Tehran Times, 23 Nov 2026", "url": "https://www.tehrantimes.com/news/532473/Why-shouldn-t-we-strike-first"}
+      ]
+    },
+    {
+      "title": "Zelensky says Ukrainian drones sank the Russian corvette Merkury in Libya",
+      "region": "EUROPE / MEDITERRANEAN",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Zelensky said on 23 November that Ukrainian naval drones sank the Russian corvette Merkury at Benghazi port over the weekend. He said they also hit a cargo vessel allegedly carrying Russian weapons and destroyed a Ka-27 helicopter.\n- The Moscow Times reports satellite imagery showing the Merkury largely capsized in port. Libyan military officials told AP the drones were launched from a Ukrainian base in western Libya.\n- Reuters medical sources reported 10 people lightly injured. Al Jazeera, citing local sources, reported an unknown number of Libyan and Russian dead. Casualty figures are unconfirmed.\n- Russia has not officially commented on losing the Merkury. On the same weekend the Sparta II cargo ship was hit in the Baltic. Finland's Defence Forces say Ukraine was most likely behind that attack, and Peskov called it \"terrorism\".",
+      "why_australia": "Cheap long-range drones are taking the war at sea into new theatres, against ships in port thousands of kilometres from the front. That matters for how Australia thinks about protecting its own ports, northern bases and AUKUS submarine infrastructure. It also brings Russia's naval foothold in eastern Libya, on NATO's southern flank, into the open.",
+      "lens_actor": "Moscow and Beijing",
+      "state_media_framing": "Moscow's official channels are mostly silent on the loss. Milbloggers are loud. Rybar says \"threats to Russia exist worldwide\" and calls for a stronger naval posture well beyond Ukraine. It also argues Russia should pay Kyiv back in kind. Accounts differ: Press TV called the target a Russian cargo ship, while Rybar called it a corvette. Beijing stays neutral. Xinhua led with UN concern that Libya must not become an \"arena\" for outside conflicts and did not take a side.",
+      "angle": "What does a Russian 'global naval response' look like in practice, and could it include Russian or proxy action against Ukrainian-linked shipping in the Indian Ocean or Asian waters? Also consider what Moscow's silence on the Merkury says about its domestic messaging limits.",
+      "sources": [
+        {"label": "Moscow Times, 23 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/23/zelensky-confirms-attack-against-russian-warship-in-libya-a94346"},
+        {"label": "Rybar (Telegram), 23 Nov 2026", "url": "https://t.me/rybar_in_english/35961"},
+        {"label": "Xinhua (Telegram, Chinese), 23 Nov 2026", "url": "https://t.me/xhnews/8485"},
+        {"label": "Press TV (Telegram), 23 Nov 2026", "url": "https://t.me/presstv/215777"}
+      ]
+    },
+    {
+      "title": "Brussels proposes 22nd Russia sanctions package as Moscow–Baltic tensions sharpen",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- On 23 November Ursula von der Leyen presented a draft 22nd sanctions package. It would cut 60 Russian banks from SWIFT, list more than 70 shadow-fleet vessels, restrict crypto platforms, and ban EU entry for Russians who fought in the war. All 27 member states must agree, and approval is expected around December.\n- Russia's MFA summoned Estonia's chargé d'affaires twice on 23 November. One summons was over Tallinn closing border crossings. The other was over what Moscow calls \"unfounded\" claims linking it to a failed arson attack on a defence plant near Tallinn.\n- Moscow is spending 47 billion rubles on two rail ferries to supply Kaliningrad in case of a transport blockade (Meduza).\n- Murmansk Governor Andrei Chibis was arrested for alleged fraud. The Moscow Times says he is the first sitting governor arrested since the full-scale invasion.",
+      "why_australia": "Australia runs its own autonomous sanctions on Russia and has listed shadow-fleet vessels before. The EU's tanker and bank listings are a reference point for Canberra's next round. Rising Baltic tension, with Kaliningrad resupply, sabotage claims and border closures, is the NATO-Russia flashpoint most likely to pull European attention, and US assets, away from the Indo-Pacific.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS reports Europe has declined Moscow's invitation to send a delegation for bilateral talks, and quotes Rutte saying a return to NATO's 1997 borders is unacceptable. The aim is to cast Europe as the party blocking peace. Zakharova called Dutch support for Kyiv \"an undisguised move up the escalation ladder\". RT is pre-empting sabotage attributions, claiming Western figures want a \"mass casualty event\" as a pretext. Expect Moscow to call future attributions staged.",
+      "angle": "Is Moscow's 'Europe refuses talks' line meant for Washington? It fits TASS's use of Kushner's comments to suggest the US and Europe are drifting apart on Ukraine.",
+      "sources": [
+        {"label": "Meduza, 23 Nov 2026", "url": "https://meduza.io/en/news/2026/11/23/european-commission-proposes-denying-visas-to-russians-who-fought-in-war-against-ukraine"},
+        {"label": "TASS (Telegram), 23 Nov 2026", "url": "https://t.me/tassagency_en/99548"},
+        {"label": "Russian MFA (Telegram), 23 Nov 2026", "url": "https://t.me/MFARussia/33563"},
+        {"label": "Meduza, 23 Nov 2026", "url": "https://meduza.io/en/news/2026/11/23/russia-to-spend-47-billion-rubles-on-ferries-to-kaliningrad-amid-fears-of-transport-blockade"},
+        {"label": "RT, 23 Nov 2026", "url": "https://rt-english.com/news/649269-russia-eu-false-flag/"}
+      ]
+    },
+    {
+      "title": "Taiwan votes on Saturday amid warnings of Chinese election interference",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Taiwan holds its nine-in-one local elections on 28 November, including the Taipei mayoral race.\n- ASPI's Strategist says Beijing appears to be running a disinformation campaign against the DPP's Taipei candidate, Puma Shen, and may be helping other candidates.\n- Taiwan's Mainland Affairs Council called election interference a rising threat (Taipei Times, 24 November). In October China's Taiwan Affairs Office sanctioned another company linked to Shen's father. The MAC called that interference.\n- Taiwan's National Security Bureau said in October that it was collecting evidence of suspected interference to refer to prosecutors before the vote.",
+      "why_australia": "Local results are often read as a test for the 2028 presidential race and for cross-strait policy. A strong KMT showing would be read in Beijing as proof that pressure works. The tactics used against Taiwan, such as AI-generated content, sanctions on candidates' families and targeted narratives, are the same kind Wong is due to describe today as AI-enabled attacks on democracy.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "No statement found. Beijing's English-language outlets (Global Times, CGTN, Xinhua) in this period say nothing about the race. They are focused on the Shenzhen summit, ASEAN outreach and US 'fragility' stories. Global Times instead headlined a report that China has narrowed the US lead in an Asia power index. Watch for Taiwan Affairs Office comment once results are in. Beijing usually frames DPP losses as rejection of 'independence'.",
+      "angle": "Is Beijing's public silence a deliberate choice to stay out of sight before the vote, so that a KMT win can't be blamed on interference? Should Canberra say anything about interference in Taiwan's elections, given its own foreign interference laws?",
+      "sources": [
+        {"label": "ASPI Strategist, 23 Nov 2026", "url": "https://www.aspistrategist.org.au/china-targets-a-candidate-for-taipeis-mayoral-election/"},
+        {"label": "Taipei Times, 24 Nov 2026", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/24/2003868283"},
+        {"label": "Focus Taiwan, 14 Oct 2026", "url": "https://focustaiwan.tw/politics/202610140020"},
+        {"label": "Focus Taiwan, 22 Oct 2026", "url": "https://focustaiwan.tw/politics/202610220007"}
+      ]
+    },
+    {
+      "title": "Kim personally receives 10 ambassadors, including four from ASEAN, and says he seeks \"neither supremacy nor expansion\"",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 22 November Kim Jong Un personally accepted credentials from new ambassadors of Russia, Sweden, Indonesia, Vietnam, Brazil, the Czech Republic, India, the Philippines, Thailand and Bangladesh (KCNA via NK News). NK News says it is the first time he has done this himself.\n- In a speech, Kim said Pyongyang \"neither pursues supremacy nor expansion\" and defended the arms build-up as self-defence. He offered ties with states that respect North Korea's sovereignty.\n- Outside coverage frames the ceremony as diplomatic outreach after Kim ignored Trump's approaches, including a note passed through North Korea's UN mission.\n- South Korea's military is monitoring a North Korean vessel marked \"coast guard\" seen near the Northern Limit Line. President Lee Jae Myung has named new unification and foreign ministers and a new spy chief.",
+      "why_australia": "Four of the ten envoys come from Southeast Asian partners that matter to Australia: Indonesia, Vietnam, the Philippines and Thailand. Kim is presenting North Korea as a normal state to Australia's neighbourhood while it supplies troops and arms to Russia. A US senator at Halifax warned that combat experience in Ukraine is making North Korea's forces \"more lethal\". Australia has no resident embassy in Pyongyang and relies on partners for insight.",
+      "lens_actor": "Pyongyang and Moscow",
+      "state_media_framing": "KCNA presents the ceremony as proof of a respected, sovereign state with a defensive posture: \"neither pursues supremacy nor expansion\". TASS amplified the line within hours and highlighted Russian ambassador Andrey Podyelyshev presenting his credentials. Tehran Times republished a report that Kim is ignoring Trump while expanding his arsenal, showing interest in how other US adversaries handle Washington. Kim's 'defensive' wording closely matches Tehran's description of its own military posture.",
+      "angle": "Why would ASEAN states send ambassadors to Pyongyang now? Is Canberra comfortable with its partners normalising ties while North Korean troops fight in Europe? Should Australia raise this in its ASEAN dialogues?",
+      "sources": [
+        {"label": "NK News, 23 Nov 2026", "url": "https://www.nknews.org/2026/11/kim-jong-un-personally-accepts-foreign-ambassadors-credentials-for-first-time/"},
+        {"label": "Yonhap, 23 Nov 2026", "url": "https://en.yna.co.kr/view/AEN20261123001051315"},
+        {"label": "TASS (Telegram), 23 Nov 2026", "url": "https://t.me/tassagency_en/99497"},
+        {"label": "Tehran Times, 23 Nov 2026", "url": "https://www.tehrantimes.com/news/532426/Kim-Jong-Un-ignores-Trump-outreach-as-North-Korea-expands-its"},
+        {"label": "NK News, 23 Nov 2026", "url": "https://www.nknews.org/2026/11/us-senator-warns-north-korea-growing-more-lethal-due-to-ukraine-war/"}
+      ]
+    },
+    {
+      "title": "Canberra and Beijing name 2027 a Year of Tourism as Wong prepares to frame AI as a security threat",
+      "region": "AUSTRALIA / CHINA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Xi Jinping and Albanese confirmed in Shenzhen that 2027 will be the China–Australia Year of Tourism (ABC, 24 November). Albanese was one of 14 foreign leaders Xi met one-on-one. Japan's PM Takaichi did not get a meeting.\n- Chinese visitors were Australia's top tourism market by spending in 2025, at $11.2 billion. The last such year, 2017, brought a record 1.33 million Chinese arrivals.\n- Wong told ABC 7.30 she will speak today on Australia's place in a \"more fragmented world\". Her themes are falling trust in institutions, regional tension, and AI-enabled attacks on democracy. The full text was not available at time of writing.\n- Lowy's 2026 Asia Power Index shows the US lead over China at a record low.",
+      "why_australia": "Canberra is running two tracks at once. It is building people-to-people and economic ties with Beijing, while hardening its defences against interference and tech threats. Tourism years give China leverage it has used before: Beijing cut group tours during the 2020–22 freeze. Wong's statement will show how openly Canberra links AI risk to state actors.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "We found no Chinese state media coverage of the tourism year in this period. On the regional balance, Global Times headlined a report that China has narrowed the US lead in an Asia power index. Separately, it argues US chip curbs are holding back Southeast Asia's AI while China–ASEAN ties deepen. People's Daily presents Chinese tech as the engine of a \"connected Asia-Pacific\". Expect Beijing to welcome the tourism year as proof ties are 'back on track', and to answer sharply if Wong names China on AI interference.",
+      "angle": "Does making tourism a flagship of the relationship build stability, or a new dependency Beijing could switch off in a crisis? Watch how Wong balances 'stabilisation' with naming threats today.",
+      "sources": [
+        {"label": "ABC News, 24 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-24/year-of-tourism-australia-china/107417630"},
+        {"label": "Foreign Minister, ABC 7.30 transcript, 23 Nov 2026", "url": "https://www.foreignminister.gov.au/minister/penny-wong/transcript/tv-interview-abc-730-sarah-ferguson-1"},
+        {"label": "Global Times, 23 Nov 2026", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qbkp1R0tpdkQzY2hZWENzT2M4VjYwVlZxQUoyRzV3S2h6VkJWN29OU3pNOWxkUnBHd3RsdWVZX0s4RFJydFZ0NHZ4TkMyZVM5eXRkVmhrNTRfN3QteEdhVHhR?oc=5"},
+        {"label": "Lowy Interpreter, 23 Nov 2026", "url": "https://www.lowyinstitute.org/the-interpreter/us-military-supremacy-in-asia-is-over"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "24 NOV", "what": "Wong's speech on Australia in a 'more fragmented world' and AI threats to democracy. Watch whether China is named and how Beijing's spokesperson responds."},
+    {"when": "28 NOV", "what": "Taiwan's nine-in-one local elections, including the Taipei mayoral race. Watch the Taiwan Affairs Office and Global Times reaction, and any interference referrals to prosecutors."},
+    {"when": "30 NOV – 4 DEC", "what": "Pakistan's PM Sharif visits Moscow from 30 November, then Tehran for the ECO Summit on 3–4 December, carrying SCO summit invitations."},
+    {"when": "DEC", "what": "EU member states negotiate the 22nd Russia sanctions package. Also the Zhuhai Airshow China, where a Type 055 destroyer makes its first appearance."},
+    {"when": "ONGOING", "what": "Hormuz: whether Iran tests the US blockade with a tanker convoy, independent confirmation of the mine strikes, and Trump's threat of strikes after the new year."},
+    {"when": "ONGOING", "what": "Russia's response to the Merkury sinking. Watch for official acknowledgement and any retaliation against Ukrainian-linked shipping outside the Black Sea."}
+  ]
+}
