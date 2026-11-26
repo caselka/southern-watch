@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-27",
+  "bluf": [
+    "**The Gulf war is spreading to new targets.** A drone strike on a Kuwaiti air-defence site killed two Italian defence contractors. Iran claims two more tankers hit its mines in Hormuz, and the Houthis hit Saudi refineries. Tehran denies the Kuwait attack and calls it a US or Israeli \"false flag\".",
+    "**Kim Jong Un has shown off his nuclear production line, including what may be a naval reactor programme.** He called for tactical nuclear weapons to be used in \"diverse areas\". NK News has also found a secret Russia–North Korea intelligence-security pact signed in March. ASPI argues Canberra should do more to strengthen the US nuclear umbrella.",
+    "**Washington is pressing Moscow for a quick Ukraine deal, while its envoy praises Putin.** Kushner says talks are in \"a little bit of a deadlock\" over territory. Russian state media are using his praise to back their case. In the East China Sea, Beijing and Tokyo traded protests over the Senkakus ahead of Japan deploying hypersonic missiles to Hokkaido and Taiwan's local elections on Saturday."
+  ],
+  "stories": [
+    {
+      "title": "Drone strike in Kuwait kills two Italian contractors as Iran claims more Hormuz mine hits",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- Two Italian nationals working for Rheinmetall Italia were killed in a drone strike on a Kuwaiti air-defence surveillance station, ABC reported on 27 November. Kuwait's defence ministry said its army detected drones in its airspace and called it an Iranian attack. It first reported four wounded.\n- Italian Foreign Minister Antonio Tajani confirmed the deaths \"following a powerful explosion\".\n- Iran's Armed Forces spokesperson Brig. Gen. Shekarchi denied any Iranian military operation in the region. **Who carried out the attack is not independently confirmed.**\n- On 26 November the IRGC Navy said two more tankers hit naval mines north of Khasab and caught fire. It said one was a supertanker carrying more than 2 million barrels of crude. The IRGC says the ships had switched off their navigation systems and were using an \"unauthorised route\". **The ships have not been named and the strikes are not independently confirmed.** ABC reports two tankers were hit in Hormuz within 24 hours.\n- The Houthis struck Saudi refineries at Ras Tanura and Jazan, ABC reports. Iran-aligned outlets also claimed strikes on Jeddah and Jizan ports and explosions in Riyadh.\n- Foreign Minister Araghchi says Qatari and Pakistani mediators are still exchanging proposals. He accuses Israel of trying to drag the US back into the war.",
+      "why_australia": "Australia gets most of its refined fuel from Asian refineries, and they rely on crude shipped through Hormuz. Each new mine strike and refinery hit adds to price and supply risk for Australian diesel and jet fuel. The Kuwait deaths show that Western defence-industry staff at Gulf air-defence sites are now being killed. Rheinmetall has a large Australian workforce and operates in the Middle East, so Australian contractors in the Gulf face the same risk. Canberra has said it would not send ships to reopen Hormuz before the war ends. Pressure to change that will rise if the US or Europeans move against Iran's mine-laying.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "Tehran presents mining as policing of shipping. IRNA and Mehr call the stricken ships \"violating\" or \"offending\" tankers on an \"unauthorised route\". IRGC spokesperson Mohebbi says Iran can keep the strait closed. On Kuwait, Press TV quotes Shekarchi: \"No military or offensive operation had been carried out\". He calls the accusations \"a cover for continued acts of sabotage\" by US and Israeli forces. Beijing reported both sides without comment. Xinhua English repeated the IRGC's \"violating\" in quotation marks and also ran Kuwait's attribution to Iran. Lowy's Grace Wermenbol argues China has \"every reason to speak of peace but limited reason to push for it\".",
+      "angle": "Iran is calling its mining \"enforcement\" against ships on unauthorised routes. Does that wording help it make a legal case under the law of the sea, or only a domestic one? And does Beijing repeating the term in quotation marks count as quiet endorsement?",
+      "sources": [
+        {"label": "ABC News, 27 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996"},
+        {"label": "Mehr News, 26 Nov 2026", "url": "https://en.mehrnews.com/news/249713/Two-oil-tankers-explode-in-Strait-of-Hormuz"},
+        {"label": "Press TV (Telegram), 26 Nov 2026", "url": "https://t.me/presstv/216302"},
+        {"label": "IRNA, 26 Nov 2026", "url": "https://en.irna.ir/news/86333497/Negotiations-are-being-pursued-under-supervision-of-Iran-s-top"},
+        {"label": "Lowy Interpreter, 27 Nov 2026", "url": "https://www.lowyinstitute.org/the-interpreter/china-and-the-iran-war-peacemaker-or-profiteer"}
+      ]
+    },
+    {
+      "title": "Kim tours nuclear production sites and calls for tactical nukes in \"diverse areas\"; secret Russia–North Korea intelligence pact revealed",
+      "region": "KOREAN PENINSULA",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- KCNA reported on 26 November that Kim Jong Un visited three sites on 25 November. They were a \"weapons-grade nuclear materials production base\", a \"nuclear-powered equipment production base\" and a nuclear weapons site.\n- Photos showed Kim looking at warheads, centrifuge cascades at two enrichment facilities and what may be naval nuclear reactors. NK News says this is a \"first glimpse\" of a naval reactor programme.\n- Kim called for a bigger arsenal and for tactical nuclear weapons to be deployed and used in \"diverse areas\". He said the North does not seek \"recognition\" from anyone, and that its nuclear status will never change.\n- The tour follows Pyongyang ignoring a Trump overture. An expected Kim–Trump meeting in Shenzhen did not happen.\n- NK News found that Russia's FSB and North Korea's State Intelligence Bureau signed an agreement to protect each other's classified information. It was signed in Pyongyang on 26 March and took effect the same day. Neither government announced it. The text was posted on a Russian legal portal on 17 April.\n- Kyiv's military intelligence separately claims Pyongyang temporarily halted KN-23 missile and shell deliveries to Russia after a dispute. **This claim is unconfirmed.**",
+      "why_australia": "A North Korean naval reactor would point towards nuclear-powered submarines. That is the same capability Australia is buying through AUKUS, and Pyongyang may cite AUKUS to justify its own programme. A larger tactical arsenal raises the nuclear threshold question for US forces in Korea and Japan, which Australia depends on for regional deterrence. ASPI's Natalie Treloar argues Australian strategy is \"incomplete\" without a plan for nuclear coercion. She says \"Conventional strike that can be neutralised by nuclear coercion is not a deterrent\". She proposes formal allied deterrence coordination, visible AUKUS and US bomber signalling, and better protection of facilities like Pine Gap. The FSB pact gives legal cover for Russian–North Korean intelligence sharing, which bears on sanctions enforcement that the ADF helps monitor.",
+      "lens_actor": "Pyongyang and Moscow",
+      "state_media_framing": "KCNA framed the tour as routine, permanent nuclear building, not a bargaining chip. Kim said the North is not seeking \"recognition\" from anyone, a rebuff to US outreach. Xinhua reported the KCNA story neutrally, without criticism. Russian state media did not report the FSB pact, which surfaced only through NK News. TASS instead showed Kim at a Pyongyang concert with Russian performers, and Russian state media did not mention Kyiv's claim of an arms dispute.",
+      "angle": "Pyongyang shows reactor work just as AUKUS normalises naval nuclear propulsion for a non-nuclear-weapon state. How far does AUKUS weaken the non-proliferation argument against a North Korean or South Korean nuclear submarine?",
+      "sources": [
+        {"label": "NK News, 26 Nov 2026", "url": "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/"},
+        {"label": "Yonhap, 26 Nov 2026", "url": "https://en.yna.co.kr/view/AEN20261126000553315"},
+        {"label": "NK News, 26 Nov 2026 (FSB pact)", "url": "https://www.nknews.org/2026/11/russia-north-korea-signed-agreement-on-protecting-classified-information/"},
+        {"label": "NK News, 26 Nov 2026 (arms halt claim)", "url": "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/"},
+        {"label": "ASPI Strategist, 26 Nov 2026", "url": "https://www.aspistrategist.org.au/for-its-own-good-australia-should-help-strengthen-the-us-nuclear-umbrella/"}
+      ]
+    },
+    {
+      "title": "Trump and Rutte warn Russia against widening the war as Kushner praises Putin",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Trump and NATO Secretary General Mark Rutte met on 25 November and issued a joint statement. It called on Russia to avoid actions that \"intentionally, or unintentionally, expand the war\". It also covered defence spending and the war against Iran.\n- Trump posted that Putin should \"pull back all military aggression against territories throughout Europe\" so that a deal can be made quickly. He called the war \"a complete bloodbath\" and said a settlement is \"quite possible\". He did not say which territories he meant.\n- US envoy Jared Kushner told Axel Springer's Mathias Döpfner that Putin is \"a grand-master of politics\" and \"a historic figure\". He said Putin had agreed not to use nuclear weapons. He said talks are in \"a little bit of a deadlock\" over Ukrainian territory, though there was \"significant progress\" in five areas, including security guarantees.\n- Kremlin spokesman Peskov said Russia is not interested in expanding the war. He blamed Kyiv for \"terrorist activity\" in the Mediterranean, citing Ukrainian strikes on Russian ships off Libya and in the Gulf of Finland.\n- Russia and Ukraine held their first exchange of war dead since talks restarted: 250 Ukrainian bodies for 22 Russian. Meduza, citing RBC-Ukraine, reports Moscow opposes Article 5-style guarantees for Kyiv. No date is set for the next round.",
+      "why_australia": "Australia has given Ukraine military aid, including Bushmasters and Abrams tanks, and has sanctions in place against Russia. A settlement that accepts territory taken by force would set a precedent that Beijing and others will notice in the Indo-Pacific. A US envoy publicly praising Putin also feeds Australian doubts about how reliable US commitments are, the same theme Russian and Iranian outlets are pushing. If Washington wants Europe to carry Ukraine, partners like Australia may be asked to do more.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "Moscow is using Kushner as validation. RT ran his \"grand-master of politics\" praise with little qualification. TASS and RT led on his line that the war is Europe's proxy war, and that in Europe \"no one… is really in charge\". Kremlin aide Ushakov says the invitation for Europeans to come to Moscow \"remains in force\". Duma deputy Vodolatsky claims the EU \"effectively control[s] Ukraine\". TASS covered the Trump–Rutte meeting as being about ending the conflict and stopping it spreading, not as a warning to Russia. Lavrov told a Gorchakov Fund audience the Western-dominated order is ending.",
+      "angle": "Washington now warns Moscow publicly while its envoy praises Putin. Does Russian state media's use of Kushner show that US messaging has lost credibility, or that Moscow is setting up Europe to take the blame for any failed deal?",
+      "sources": [
+        {"label": "The Moscow Times, 26 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/26/trump-and-nato-chief-urge-russia-to-avoid-actions-that-widen-ukraine-war-a812374"},
+        {"label": "ABC News, 27 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-27/trump-urges-putin-to-pull-back-military-aggression/107433138"},
+        {"label": "RT, 26 Nov 2026", "url": "https://rt-english.com/news/649384-kushner-putin-dmitriev-ukraine/"},
+        {"label": "Meduza, 26 Nov 2026", "url": "https://meduza.io/en/news/2026/11/26/russia-opposes-granting-ukraine-security-guarantees-modeled-on-nato-s-article-5-rbc-ukraine-reports"},
+        {"label": "The Moscow Times, 26 Nov 2026 (bodies exchange)", "url": "https://www.themoscowtimes.com/2026/11/26/russia-and-ukraine-hold-first-exchange-of-war-dead-since-rebooted-peace-talks-a812378"}
+      ]
+    },
+    {
+      "title": "China and Japan trade protests over the Senkakus as Tokyo prepares to deploy hypersonic missiles to Hokkaido",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Japan's coast guard said two China Coast Guard ships entered waters around the Senkaku Islands (Diaoyu in China) at about 7:42am on 26 November. It said they tried to approach a Japanese fishing boat, the fifth such approach this year.\n- Chinese foreign ministry spokesperson Guo Jiakun said Japanese vessels had \"illegally intruded\" into the waters, a serious violation of Chinese sovereignty. He said the coast guard took \"necessary control measures\" and that Beijing had lodged stern representations with Tokyo.\n- Xinhua reported that Japan will start deploying Type 25 hypersonic glide missile launchers to Hokkaido in early December. SCMP separately reports Japan plans a new long-range anti-ship missile.\n- Relations have been poor since PM Sanae Takaichi suggested in 2025 that Japan could intervene militarily if China attacked Taiwan. There was a standoff near the islands in July.\n- Taiwan holds local elections on Saturday 28 November. Taipei Times reports election-eve warnings of cyber activity.",
+      "why_australia": "Japan is Australia's closest security partner after the US. The two countries have a Reciprocal Access Agreement, and Japan is supplying Australia's new general-purpose frigates. A crisis in the East China Sea would draw in US forces that Australia relies on. It would also test how far Canberra would go to support Tokyo. Beijing's steady pressure on Japan is a model of the grey-zone coercion Australia could face over its own long-range strike programme.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Beijing reverses the roles. Xinhua's Chinese channel quotes Guo: \"The Diaoyu Islands and their affiliated islands are China's inherent territory\". It presents the China Coast Guard as enforcing the law against Japanese \"intrusion\", and urges Tokyo to keep to the \"four-point principled consensus\". Xinhua pairs this with Japan's missiles, calling them Japan's \"so-called counterattack capability\". This casts Tokyo as the one escalating. Chinese state media are also pressing Japan on chemical weapons it abandoned in China, keeping the history theme alive.",
+      "angle": "Beijing calls Japan's strike missiles a \"so-called counterattack capability\". Australia is building a similar long-range strike capability. How might Beijing frame Australia's own long-range strike programme, and is the Japan coverage a template for that?",
+      "sources": [
+        {"label": "Taipei Times (AFP), 27 Nov 2026", "url": "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868473"},
+        {"label": "Xinhua (Telegram, Chinese), 26 Nov 2026", "url": "https://t.me/xhnews/8572"},
+        {"label": "Xinhua (Telegram, Chinese), 26 Nov 2026 (Hokkaido missiles)", "url": "https://t.me/xhnews/8562"},
+        {"label": "SCMP, 26 Nov 2026", "url": "https://www.scmp.com/news/china/military/article/3375933/japan-plans-new-long-range-anti-ship-missile-bolster-naval-build"}
+      ]
+    },
+    {
+      "title": "Solomons treaty: analysts call it a strategic loss for China, while Beijing's state media stay quiet",
+      "region": "PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Two days after the Australia–Solomon Islands treaty was signed in Canberra on 25 November, the analysis is still coming in.\n- ASPI says the treaty caps a six-month shift by Honiara towards Canberra, away from China. Lowy warns the lesson Beijing takes from it \"runs deeper\" than a simple loss.\n- SCMP reports that Honiara has in effect replaced its 2022 security pact with China. Its sources say Beijing may rethink its Pacific approach, though some see domestic pragmatism behind Honiara's move. **Whether the 2022 China pact will formally end is still unconfirmed.**\n- Chinese English-language state media in the monitored feeds have not covered the treaty. In June, Global Times framed scrutiny of China–Solomons policing cooperation as Canberra drawing a \"security boundary\" around the South Pacific.\n- In a separate Pacific item, French forces seized 3.3 tonnes of methamphetamine from an unflagged \"mothership\" tanker in the Pacific.",
+      "why_australia": "This is Canberra's biggest Pacific security win since the 2022 China pact shocked the region. How Beijing responds will show whether it accepts the setback or moves to other levers in Honiara and nearby states: policing, infrastructure money, or influence over local politics. The treaty also puts Australia on the hook for results. If funding or police support falls short, the strategic shift could be reversed.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "No direct statement found in Chinese state media this period. Global Times, Xinhua and CGTN in the monitored feeds did not mention the treaty. Their Pacific coverage was limited to ocean governance, such as China's bid for Xiamen to host the high-seas treaty secretariat. Earlier framing, from Global Times in June, cast Australia's push as setting up a regional \"security boundary\" around the South Pacific. Expect any later response to stress Pacific \"sovereignty\" and Australian control.",
+      "angle": "Why is Beijing staying quiet? Is it limiting the damage to avoid drawing attention to a loss, or keeping options open with Honiara's political class? What would a quiet Chinese counter-move look like over the next six months?",
+      "sources": [
+        {"label": "ASPI Strategist, 26 Nov 2026", "url": "https://www.aspistrategist.org.au/solomons-treaty-locks-in-a-strategic-shift-towards-australia-away-from-china/"},
+        {"label": "Lowy Interpreter, 26 Nov 2026", "url": "https://www.lowyinstitute.org/the-interpreter/what-will-china-learn-from-australia-solomon-islands-treaty"},
+        {"label": "SCMP, 27 Nov 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3375923/will-solomon-islands-australia-treaty-prompt-china-rethink-its-pacific-strategy"},
+        {"label": "Global Times, June 2026", "url": "https://www.globaltimes.cn/page/202606/1364214.shtml"},
+        {"label": "ABC News, 26 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-26/3-tonnes-of-methamphetamine-seized-french-armed-forces-pacific/107430324"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "28 NOV", "what": "Taiwan local elections. The KMT is defending 15 local administrations, and Taipei is warning of election-eve cyber activity. Watch the Taiwan Affairs Office's reaction."},
+    {"when": "1 DEC", "what": "Estonia plans to close its border with Russia. Latvia has criticised the plan, and Moscow is using the split to show European disunity."},
+    {"when": "EARLY DEC", "what": "Japan begins deploying Type 25 hypersonic glide missile launchers to Hokkaido. Expect a sharper response from Beijing."},
+    {"when": "10 DEC", "what": "Putin's combined Direct Line and year-end press conference. Expect the line that Europe is the party prolonging the war."},
+    {"when": "ONGOING", "what": "Hormuz and the Gulf: independent confirmation of IRGC mine claims and the Kuwait attribution, Italy's response, and whether Qatari–Pakistani mediation produces anything."},
+    {"when": "10 JAN 2027", "what": "The US–China trade truce expires, while the new US tariffs on 14 economies are pending. Australia is not on the list."}
+  ]
+}
