@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "bluf": [
+    "**The Hormuz tanker war is getting worse, and the accounts don't agree.** The IRGC claims three US-escorted tankers hit mines. Iran's navy reports one, and UKMTO reports a tanker hit by an \"unidentified projectile\". The US has confirmed one of its own aircraft shot down an F-16, and Tehran, Moscow and Beijing are all using it. Expect Australian fuel prices and shipping risk to stay high.",
+    "**The Australian killed at Pakistan's Reko Diq mine has been named as army veteran Shane Hudson.** His body is being repatriated. The militants now blame the Pakistani army for the three foreigners' deaths. Penny Wong says Canberra lacks \"sufficient information\" on the rescue operation. Beijing strongly condemned the attack, which reflects its own exposure in Balochistan.",
+    "**Airshow China in Zhuhai is showing PLA reach, and Russia is flying alongside.** China unveiled two versions of the GJ-12 stealth drone, and the Russian Knights aerobatic team flew under the tagline \"made in Russia, shown in China\". At the same time, Beijing defended a water-cannon clash with the Philippine coast guard off Luzon, which keeps up the northward drift of the friction towards the Taiwan Strait."
+  ],
+  "stories": [
+    {
+      "title": "Hormuz: conflicting mine claims, a tanker disabled by the US, and an F-16 lost to 'incorrect targeting'",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- On Tuesday morning (AEDT), the IRGC claimed three tankers \"escorted by US military aircraft\" hit naval mines in the Strait of Hormuz within an hour. Iran's Army Navy reported a single tanker on fire after a mine strike east of the strait. UKMTO, via TASS, reported a tanker hit by an \"unidentified projectile\". None of these claims has been independently confirmed. The ship count and the cause both differ between sources.\n- On 7 December, CENTCOM said a US aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman for trying to breach the US blockade of Iran. No crew were reported injured.\n- The US military confirmed that an F-16 lost near Hormuz on Friday 4 December (local time) was downed by \"incorrect targeting\" from another US aircraft. The pilot ejected and is in good condition. Pentagon spokesman Sean Parnell said the department would use \"Incorrect Targeting\" instead of \"friendly fire\".\n- The IRGC also claims it has captured or downed an 11th and a 12th US MQM-170 reconnaissance drone, the latest over Qeshm Island. These claims are unconfirmed.\n- Araghchi says Hormuz could reopen \"within days\" if Washington accepts Iran's conditions. He travels to Baghdad and the Kurdistan region today. Lavrov spoke to him on 7 December and pledged Moscow's \"unwavering\" support.",
+      "why_australia": "Australia imports almost all of its refined fuel, and much of it comes from Asian refineries that run on Gulf crude. Each new tanker incident pushes up freight and war-risk insurance costs and adds to pressure on fuel security. A reported Patriot interceptor shortage, with the US declining Japan's offer to build more, points to depleted allied missile-defence stocks. That matters for Australia's own integrated air and missile defence plans and for any request to send ADF assets to the Gulf.",
+      "lens_actor": "Tehran, with Moscow and Beijing",
+      "state_media_framing": "Tehran presents the mine strikes as the ships' own fault. Press TV says the tanker was \"violating Iran's Hormuz transit regulations\", and the Persian Gulf Strait Authority says it has ranked \"non-compliant\" vessels by risk. The IRGC spokesperson mocked CENTCOM's wording on the F-16, and Mehr reports Baqaei ridiculing the US for \"shooting down its own F-16\". Baqaei told CNN the US \"already accepted\" ending the war and lifting the blockade in the Islamabad MoU. Moscow: TASS led its \"Conflict Overview: Day 279\" with the F-16, and RT played up the dropping of \"friendly fire\". The MFA frames the crisis as US–Israeli \"aggression\". Beijing: CGTN and People's Daily reported the F-16 story straight, and Xinhua uses the more neutral term \"Iran war\".",
+      "angle": "Both Washington and Tehran claim lawful control of the same waters: a US blockade on one side, Iranian \"transit regulations\" on the other. Under the law of naval warfare and the UN Convention on the Law of the Sea (UNCLOS), which claim holds up better? And what would Australia's long-standing freedom-of-navigation position require it to say?",
+      "sources": [
+        {"label": "ABC News, 7 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146"},
+        {"label": "Press TV (Telegram), 8 Dec 2026", "url": "https://t.me/presstv/217874"},
+        {"label": "IRNA, 8 Dec 2026", "url": "https://en.irna.ir/news/86343807/Iran-Navy-says-oil-tanker-catches-fire-after-striking-mine-east"},
+        {"label": "TASS (Telegram), 8 Dec 2026", "url": "https://t.me/tassagency_en/100764"},
+        {"label": "Tehran Times, 8 Dec 2026", "url": "https://www.tehrantimes.com/news/532942/Hormuz-can-reopen-swiftly-if-US-meets-Iran-s-demands-Araghchi"},
+        {"label": "IRNA, 7 Dec 2026", "url": "https://en.irna.ir/news/86343028/IRGC-spokesperson-mocks-CENTCOM-s-language-in-F-16C-statement"}
+      ]
+    },
+    {
+      "title": "Australian killed at Reko Diq named as Shane Hudson; militants and Islamabad blame each other",
+      "region": "SOUTH ASIA",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- Shane Hudson, an Australian army veteran and security manager at Barrick Mining's Reko Diq copper and gold project in Balochistan, was killed in a weekend attack by separatist militants.\n- Eight people died, including four Pakistani civilians, a soldier and three foreigners (Hudson and South Africans John Enslin and Rudi Rossouw). Dozens were taken hostage during a 24-hour stand-off.\n- The Balochistan Liberation Front claimed the attack. On Monday it blamed the Pakistani army for the foreigners' deaths. Islamabad says militants killed them during a rescue operation. Pakistan's interior minister blamed Indian intelligence, and India called that baseless.\n- Penny Wong: \"We don't have sufficient information on what occurred during the security operation.\" The bodies have been flown to Karachi for repatriation.",
+      "why_australia": "This is a consular and duty-of-care test. It also raises a question about the risk Australian firms and veterans take on in security roles in contested resource zones. Reko Diq is one of the world's largest undeveloped copper-gold deposits and is tied to critical-minerals supply chains that Canberra is trying to diversify. If the rescue operation, rather than the militants, caused the deaths, pressure will grow for Canberra to seek answers from Islamabad.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Xinhua reported that China's foreign ministry \"strongly condemned\" the attack (translated from Chinese). It did not comment on who killed the hostages. Beijing's interest is self-protective: Baloch separatists have repeatedly attacked Chinese nationals and China–Pakistan Economic Corridor (CPEC) projects. Chinese state media cast these as terrorist attacks on development, not as a political insurgency. No Russian, Iranian or North Korean statement was found.",
+      "angle": "Lowy argues Pakistan's security guarantees fall short for foreign investors. Do Australia and China share an interest in Balochistan security? And does that shared interest give Canberra any leverage, or a channel for cooperation, with Beijing or Islamabad?",
+      "sources": [
+        {"label": "ABC News, 8 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-08/australian-man-body-begins-repatriation-from-pakistan/107472278"},
+        {"label": "Xinhua (Telegram), 8 Dec 2026", "url": "https://t.me/xhnews/8771"},
+        {"label": "Lowy Interpreter, 7 Dec 2026", "url": "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough"}
+      ]
+    },
+    {
+      "title": "China defends water-cannon clash with the Philippines off Luzon",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Manila says a Chinese vessel fired water cannon at the Philippine coast guard over the weekend during a confrontation off Luzon, away from the usual Spratlys flashpoints. Exact details of the location and the vessels involved are not yet independently confirmed.\n- Foreign ministry spokesperson Mao Ning said a Chinese research vessel was in \"Chinese jurisdictional waters\" and the China Coast Guard acted lawfully. Beijing called US criticism \"baseless\".\n- The Diplomat says the incident fits a shift in Chinese pressure north from the Spratlys towards Luzon and the Taiwan Strait.\n- In Taiwan, a KMT lawmaker's push to cut or freeze more than NT$50 billion in defence spending has caused a row.",
+      "why_australia": "The Philippines is a key Australian security partner. Defence ministers met in Cebu in November, and the ADF exercises regularly with the Philippine military in the waters off Luzon. Friction moving north brings it closer to the Luzon Strait and Bashi Channel, the chokepoint between Taiwan and the Philippines where any Taiwan contingency would draw in US, Japanese and possibly Australian forces.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Beijing frames the clash as protecting science. Mao Ning said the coast guard defended \"legitimate marine scientific research\" and told Manila to stop \"provocative harassment and malicious hype\" (Xinhua Telegram, translated from Chinese). This line went out mainly through the foreign ministry and Xinhua's Chinese-language channel. It was not prominent in English-language state media, which focused on Airshow China. CGTN separately promoted the Haima deep-sea robot's 1,000th dive in the South China Sea.",
+      "angle": "China is increasingly using \"marine scientific research\" to justify its presence. Under UNCLOS Part XIII, research in another state's exclusive economic zone (EEZ) needs that state's consent. How might Australia's position on research vessels in its own EEZ, and in Pacific Island EEZs, be affected by the precedent Beijing is setting here?",
+      "sources": [
+        {"label": "The Diplomat, 7 Dec 2026", "url": "https://thediplomat.com/2026/12/philippines-claims-chinese-vessel-fired-water-cannons-during-confrontation-off-luzon/"},
+        {"label": "SCMP, 7 Dec 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard"},
+        {"label": "Xinhua (Telegram), 8 Dec 2026", "url": "https://t.me/xhnews/8764"},
+        {"label": "SCMP, 7 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding"}
+      ]
+    },
+    {
+      "title": "Airshow China: stealth drones, a J-35A on show and a Russian display team",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Airshow China opened in Zhuhai on 7 December and runs to 13 December. It was pushed back from November.\n- SCMP reports China unveiled two versions of the GJ-12 \"loyal wingman\" stealth drone, along with new missiles, robotic systems and high-speed rotorcraft. The J-35A stealth fighter is on static display and carries maker (AVIC) markings, not PLA Air Force markings, which has fuelled speculation that it is being offered for export.\n- The Type 055 destroyer Zhuhai and the Type 075 amphibious assault ship Hubei are open to the public.\n- The Russian Knights flew Su-35S and Su-30SM jets.\n- COMAC reported more than 200 orders for its C919 and C909 airliners on the first day.\n- ASPI separately warns that a Chinese space-based interceptor test shows adversary space threats to the US and its allies are growing fast.",
+      "why_australia": "Large numbers of uncrewed combat aircraft flying with crewed jets would complicate the air and maritime picture to Australia's north. That links to ASPI's argument for thousands of long-range strike missiles and to Australia's own MQ-28 Ghost Bat \"loyal wingman\" program. Exporting the J-35A to Southeast Asian or Pacific-adjacent buyers would change the regional military balance. The Russia–China display comes as Kim Jong Un's first state visit to Beijing last week took China–North Korea ties to a high point. Together they show more open alignment among the three.",
+      "lens_actor": "Beijing and Moscow",
+      "state_media_framing": "Global Times and People's Daily present the show as \"homegrown aviation prowess\". Hardware coverage says aircraft are \"locked in and ready\". Alongside this, People's Daily quotes the PLA Air Force calling for the \"peaceful development of unmanned intelligence\", which puts arms-control language next to the weapons display. Moscow: the Defence Ministry and the Foreign Ministry promoted the Russian Knights under the tagline \"made in Russia, shown in China\". TASS covered Zhuhai as a showcase of partnership. Neither outlet mentioned Australia.",
+      "angle": "The GJ-12 and MQ-28 are both \"loyal wingman\" drones, but they show different doctrines. Compare how China and Australia each pitch crewed–uncrewed teaming: is either one a real cost-exchange advantage, or mainly an industrial and export story?",
+      "sources": [
+        {"label": "SCMP, 7 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show"},
+        {"label": "SCMP, 28 Nov 2026", "url": "https://www.scmp.com/news/china/military/article/3376138/zhuhai-air-show-chinas-j-35a-stealth-jet-and-delayed-ma700-turboprop-take-spotlight"},
+        {"label": "People's Daily, 7 Dec 2026", "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJcjBiZk11c3dVLWJTT2E0WWxNSnJDRTZwLUZ5cGtsSUI2NFBLd2pwQ1BUY1lsMVlRdUwzeW5VMllUVnRWbWEzcTlIZGMtWDhDNWd6dkx6QVVCX1BFTy1oNkphQQ?oc=5"},
+        {"label": "MoD Russia (Telegram), 8 Dec 2026", "url": "https://t.me/mod_russia_en/30973"},
+        {"label": "ASPI Strategist, 7 Dec 2026", "url": "https://www.aspistrategist.org.au/chinas-space-interceptor-test-is-a-warning-to-the-west/"}
+      ]
+    },
+    {
+      "title": "Moscow escalates against London and Paris over a transcript both call fake",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Peskov says a leaked transcript of a call between Macron and UK PM Burnham shows Europe is effectively planning to unleash nuclear war. He likened the two leaders' language about Russians to that of the Nazi leadership. London and Paris say the transcript is a forgery. Moscow summoned both countries' ambassadors on 3 December, and France summoned Russia's chargé d'affaires in response.\n- Meduza reportedly links the leak to a sanctioned Kremlin-linked consultancy. This is unconfirmed.\n- RT and Rybar amplified a Tagesschau report that Germany's BND will help Kyiv pick targets deep inside Russia.\n- Moscow says it struck Ukrainian data centres and energy sites. NATO Secretary General Rutte says Russia \"is not there\" on peace talks, and CIA Director Ratcliffe doubts Putin will settle before spring.",
+      "why_australia": "Australia has an interest in how this war ends: it has given Ukraine more than A$1.5 billion in support and enforces sanctions on Russia. The forged-document episode is a live example of state disinformation tradecraft. Agencies such as ASIO and the Department of Home Affairs warn Australian institutions could face the same.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS carries Peskov saying the call shows Europe planning \"nuclear war\". Deputy FM Galuzin says it proves NATO made Ukraine a \"military foothold\" against Russia. Medvedev says Macron and Burnham will \"perish before the court of history\". RT's op-ed line is that European elites are rushing from a \"proxy war\" into a real one. TASS mostly quotes Western voices to carry its point: Kallas's split with the US, Kushner praising Putin as a \"grandmaster\", and US Representative Luna's criticism of Zelensky.",
+      "angle": "Moscow is treating a transcript London and Paris call fake as if it were real, and as grounds for diplomatic escalation. Is the aim to deter European security guarantees for Ukraine, or to split Europe from Washington before the G20 in Miami?",
+      "sources": [
+        {"label": "TASS (Telegram), 8 Dec 2026", "url": "https://t.me/tass_agency/409410"},
+        {"label": "RFE/RL, Dec 2026", "url": "https://www.rferl.org/a/uk-france-call-macron-burnham-transcript-fake-moscow-calls-it-highly-problematic/33913311.html"},
+        {"label": "RT, 7 Dec 2026", "url": "https://rt-english.com/news/649787-germany-help-kiev-strike-russsia/"},
+        {"label": "The Moscow Times, 7 Dec 2026", "url": "https://www.themoscowtimes.com/2026/12/07/europe-is-ready-for-peace-talks-but-russia-isn-t-rutte-tells-mt-a812469"}
+      ]
+    },
+    {
+      "title": "Woolworths data on sale; 'sovereign' AI for government work appears to be built on a Chinese model",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Data said to cover 10.3 million Woolworths customers was listed on the dark web on Monday by a user called \"KrimCo\" for US$100,000–200,000. Woolworths disclosed the breach to the ASX on Friday. It has not verified the listing. A related ABC report puts the breached database at 14 million customers.\n- The data reportedly includes names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers, but not bank details or passwords. Privacy Commissioner Carly Kind says loyalty programs look like \"honey pots\" for criminals.\n- Separately, ASPI reports that a Canberra company pitching \"sovereign\" AI for sensitive government work appears to have built it on a Chinese foundation model.\n- No new ASD cyber alert was issued this period.",
+      "why_australia": "A breach this size gives criminals and foreign intelligence services a large store of identity data for fraud and social engineering, including targeting of ADF and public-service staff. The ASPI finding exposes a gap in assurance: \"sovereign\" labels in government AI procurement may hide foreign model dependencies, with risks of data leakage or hidden manipulation.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "No Chinese state media comment was found on either story. A related Beijing line is worth watching: Global Times alleges Japanese media are using covert AI \"poisoning\" for anti-China narratives. That suggests Beijing may present Western scrutiny of Chinese AI models as a smear campaign if the ASPI story gets traction.",
+      "angle": "Should foundation-model provenance be treated like hardware supply-chain risk, for example through something similar to the Huawei 5G ban or the Protective Security Policy Framework? Or would that cut Australian agencies off from the open-weight models that dominate the market?",
+      "sources": [
+        {"label": "ABC News, 7 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"},
+        {"label": "ASPI Strategist, 7 Dec 2026", "url": "https://www.aspistrategist.org.au/australian-ai-model-pitched-for-secure-work-shows-signs-of-chinese-foundation/"},
+        {"label": "Global Times, 7 Dec 2026", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HLTA3dVRPMHVrUGZkdGVjTjNtUWxua2NQVEg1QUNReEJ3WEZZbUtvMjZNcHhBb0czSnRzVlFneUxFTnBERlE3WVVmQVY0WWJnSGhLYXIyT2pRTWhzdDBQdldB?oc=5"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "8 DEC", "what": "Araghchi in Baghdad, then the Kurdistan region. Watch for Iraqi mediation on Hormuz and US–Iran talks."},
+    {"when": "7-13 DEC", "what": "Airshow China, Zhuhai: further PLA hardware reveals and any export deals for the J-35A."},
+    {"when": "8-10 DEC", "what": "Polish PM Tusk's three-day visit to China, part of Beijing courting Europe on Ukraine and trade."},
+    {"when": "10 DEC", "what": "Putin's \"Results of the Year\" Direct Line: lines on Ukraine talks, Europe and Iran."},
+    {"when": "MID-DEC", "what": "G20 summit in Miami. Watch for Xi–Trump contact, including any message on North Korea after Kim's Beijing visit."},
+    {"when": "ONGOING", "what": "Hormuz shipping attacks and the US blockade. Watch UKMTO alerts, war-risk premiums and Australian fuel prices."}
+  ]
+}
