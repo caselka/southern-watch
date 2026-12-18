@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-19",
+  "bluf": [
+    "**Iran is now openly calling its Hormuz mining \"enforcement\".** The IRGC Navy says four \"violating\" tankers hit mines and burned on Thursday 17 December. It has set a year-end deadline for ships to \"correct\" their behaviour, and Press TV says Brent is back above US$90. None of this week's strikes has been independently confirmed. Australia's fuel security and any ADF role in the Gulf are once again live questions.",
+    "**Japan has adopted new security documents and set a FY2027 decision on nuclear-powered submarines.** Beijing, Pyongyang and Press TV condemned the move within hours in near-identical terms. The model Japan is weighing is the AUKUS model, so the attack lines being built against Tokyo can be turned on Canberra.",
+    "**At home, the Bell Royal Commission has put Iran's late Supreme Leader at the top of the chain for the 2024 arsons in Australia.** It found \"no basis\" that more resources would have stopped Bondi. Security veterans call that finding \"mystifying\", and Labor has added $310 million for ASIO anyway. Tehran had not responded by the end of the reporting window."
+  ],
+  "stories": [
+    {
+      "title": "Iran claims four more tankers hit mines in Hormuz and sets a year-end deadline",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- The IRGC Navy says four oil tankers \"violating maritime regulations\" struck naval mines and caught fire in the Strait of Hormuz on Thursday 17 December. IRNA, Mehr and Press TV all carried the claim, and Press TV aired IRGC footage of burning ships.\n- Iran's Navy reported a further fire on 18 December. It is unclear whether this is a fifth incident or a re-report of one of the four.\n- The IRGC Navy has promised \"firmer action\" and closer intelligence monitoring against unauthorised ship-to-ship oil transfers. A body Press TV calls the \"Persian Gulf Strait Authority\" has told violators to take corrective action by the end of the year in return for more lenient treatment.\n- Press TV reports Brent is back above US$90.\n- No independent confirmation of the 17 December strikes appeared in this window. Earlier this month, US Central Command disputed similar Iranian claims. It said no ship has hit a mine in the internationally recognised traffic lanes and that the main routes were cleared earlier in 2026.\n- FM Araghchi says there are no serious talks with the US, only messages through intermediaries, and that Iran is \"in no hurry\".",
+      "why_australia": "Australia imports almost all its refined fuel, much of it from Asian refineries that run on Gulf crude. A sustained Brent price above US$90 feeds straight into Australian petrol and diesel prices and inflation. The year-end deadline is a near-term flashpoint. If the US asks partners to escort ships or clear mines, Canberra faces a request for ADF ships or clearance-diver teams while the Navy is already stretched. The impact reaches the Pacific too: the Northern Marianas and other import-dependent islands are already paying higher power bills.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "Tehran presents the strikes as rule enforcement, not as mining of an international strait. Its outlets call the ships \"violating\" or \"non-compliant\", and Mehr headlines that four \"violating tankers\" exploded \"in one single day\". Araghchi says the US \"has been defeated\" and is relying on economic war. Spokesman Baghaei warns that US troops billeted in Gulf hotels put local citizens at risk, which reads as an implicit targeting warning. Beijing: Xinhua relayed the IRGC enforcement warning without comment or challenge.",
+      "angle": "Iran is trying to turn a wartime blockade into a peacetime transit regime, with permissions, deadlines and an \"authority\". Does silence from importers like China, Japan and Australia help normalise that claim, and what would a principled Australian freedom-of-navigation position on Hormuz look like next to the one it holds on the South China Sea?",
+      "sources": [
+        {"label": "IRNA, 18 Dec 2026", "url": "https://en.irna.ir/news/86352964/Four-violating-tankers-catch-fire-in-Strait-of-Hormuz-in-one"},
+        {"label": "Mehr, 18 Dec 2026", "url": "https://en.mehrnews.com/news/250193/Four-violating-tankers-in-Hormuz-explode-in-one-single-day"},
+        {"label": "IRNA, 18 Dec 2026 (ship-to-ship transfers)", "url": "https://en.irna.ir/news/86353333/IRGC-Navy-vows-firmer-action-against-unauthorized-ship-to-ship"},
+        {"label": "Press TV Telegram, 18 Dec 2026 (deadline)", "url": "https://t.me/presstv/219390"},
+        {"label": "gCaptain, Dec 2026 (CENTCOM disputes earlier mine claims)", "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"},
+        {"label": "IRNA, 18 Dec 2026 (Araghchi on talks)", "url": "https://en.irna.ir/news/86352977/No-serious-negotiations-underway-between-Iran-and-US-Araghchi"}
+      ]
+    },
+    {
+      "title": "Japan's new security documents put nuclear-powered submarines on the table; Beijing and Pyongyang respond as one",
+      "region": "INDO-PACIFIC",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- Japan's cabinet has approved its revised three security documents. They commit Tokyo to a decision in FY2027 on whether to acquire nuclear-powered submarines. Pre-adoption reporting said the first new boat would still be conventionally powered and the Japan–China joint documents would be kept.\n- Chinese state media led on the decision. Beijing warned Tokyo on nuclear weapons and said it will watch Japan's next steps closely.\n- KCNA called Japan's submarine review a \"reckless war gamble\", warned of more targets, and accused Japan of becoming a \"war state\".\n- This comes on top of a separate Chinese protest to Tokyo over a Taiwan-related economic agreement.",
+      "why_australia": "Japan is weighing the capability Australia is buying through AUKUS. Any argument used against Japan, such as proliferation risk, a remilitarised \"war state\" or US allies arming against China, applies equally to Canberra. A Japanese nuclear-submarine program would also compete with AUKUS for US and UK reactor, shipyard and training capacity, which matters if Pillar I falls behind schedule. On the other side, it would deepen the Australia–Japan defence relationship and the case for trilateral planning with the US.",
+      "lens_actor": "Beijing and Pyongyang",
+      "state_media_framing": "Global Times says China \"deplores\" the revision and blames Japan's \"right wing\". Xinhua frames the approval as coming \"amid widespread concern over military buildup\". Beijing is also leaning on history: People's Daily ran former PM Hatoyama saying Japan must \"accept historical facts\", and CGTN profiled a survivor of wartime sexual slavery. Pyongyang calls the move a \"reckless war gamble\". Press TV calls it Japan's \"biggest military buildup since WWII\". None of these outlets explicitly linked the decision to AUKUS in this window.",
+      "angle": "Three capitals (Beijing, Pyongyang and Tehran) settled on the same frame within hours. Is this coordination or convergence, and how far is the \"nuclear-submarine equals proliferation\" argument now being test-run on Japan before it is turned on AUKUS in multilateral forums such as the IAEA?",
+      "sources": [
+        {"label": "SCMP, 18 Dec 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy"},
+        {"label": "Global Times, 18 Dec 2026", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybHhqblVKZUx0bjdUVzJfUTQweV9HZWJQQWtRRGluWjBkc2NaMFNGZVFlMUZOMElYVlFURzV6NFFmb3k3T0xlT2tfcGRDOU95ZHRpU3J5Z08tNXZlMllfaGV3?oc=5"},
+        {"label": "Yonhap, 18 Dec 2026 (KCNA on Japan)", "url": "https://en.yna.co.kr/view/AEN20261218003000315"},
+        {"label": "Press TV Telegram, 18 Dec 2026", "url": "https://t.me/presstv/219393"},
+        {"label": "Taipei Times, 19 Dec 2026", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869730"}
+      ]
+    },
+    {
+      "title": "Royal commission names Khamenei over 2024 arsons and clears agencies on Bondi",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Commissioner Virginia Bell's final report on antisemitism and social cohesion was handed down on 18 December.\n- It found \"no basis\" that extra resources would have prevented the Bondi attack.\n- Iran International reports that the commission found Iran's late Supreme Leader Ali Khamenei bore ultimate responsibility for the 2024 arsons on Jewish sites, and called them an assault on Australian sovereignty. I have not confirmed this in Australian reporting, so treat the exact wording as unconfirmed. ASIO had already attributed the Adass Israel Synagogue and Lewis' Continental Kitchen attacks to the IRGC in August 2025, which led to the expulsion of Iran's ambassador.\n- Albanese defended an extra $310 million for ASIO and said it was not an admission of intelligence failure. The Coalition says more could have been done.\n- Former security and policing leaders called the \"no intelligence failure\" finding \"mystifying\".",
+      "why_australia": "This is the first time an Australian royal commission has tied a foreign head of state to violence on Australian soil. It strengthens the case for the IRGC terrorist listing and for any further sanctions. It also shapes how Canberra talks to Tehran while the Iran war, Hormuz and detained Australians remain live issues. At home, the split between the government and security veterans over whether intelligence failed will drive the debate on ASIO funding and counter-terrorism reform into 2027.",
+      "lens_actor": "Tehran",
+      "state_media_framing": "No Iranian state media response was found by the end of this window. In August 2025, when Australia first attributed the arsons, Foreign Ministry spokesman Baghaei denied the claims and linked them to Australia's domestic difficulties over Israel and Palestinian recognition. Expect a similar denial, possibly folded into Tehran's current \"US and Israeli war crimes\" line.",
+      "angle": "A judicial finding naming a dead leader is symbolically strong but hard to act on. What practical tools does Australia have against state-directed proxy violence, such as listings, sanctions, diaspora protection and attribution with partners, and does the Bondi \"no failure\" finding make those tools look more or less credible?",
+      "sources": [
+        {"label": "ABC, 18 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684"},
+        {"label": "ABC, 18 Dec 2026 (ASIO funding)", "url": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590"},
+        {"label": "ABC, 19 Dec 2026 (security veterans)", "url": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"},
+        {"label": "Iran International, 18 Dec 2026", "url": "https://www.iranintl.com/en/202612183009"},
+        {"label": "Times of Israel, Aug 2025 (2025 attribution)", "url": "https://www.timesofisrael.com/australia-says-tehran-behind-two-antisemitic-arson-attacks-expels-iranian-ambassador/"}
+      ]
+    },
+    {
+      "title": "Moscow pushes 'NATO war by 2030' frame as Ukraine hits the Kerch Bridge before a holiday truce",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- At the 17 December defence board, attended by Putin, Defence Minister Belousov said NATO is preparing to inflict a \"strategic defeat\" on Russia \"around 2030\". The stated priority is finishing the capture of Donetsk.\n- Chief of the General Staff Gerasimov told foreign military attachés that NATO could deploy up to 300,000 troops near Russia within a month and is \"devising ways\" to blockade Kaliningrad, according to Meduza. TASS quotes him claiming more than 102,000 sq km taken since the start of the war.\n- Ukraine attacked the Kerch (Crimean) Bridge on 18 December, halting road and rail traffic. Hours later, blackouts hit Crimea, Kherson and Zaporizhzhia, which TASS blamed on an \"accident\".\n- Zelensky wants one ceasefire from 24 December to 8 January instead of Russia's three shorter holiday truces. He says the proposal went to Moscow via US envoy Witkoff.\n- Mediazona and BBC Russian have now confirmed 300,131 Russian soldiers killed by name. Sources say Russian oil refining is at post-Soviet lows.",
+      "why_australia": "Australia's sanctions settings, Ukraine aid and the Bushmaster and Abrams contributions all depend on how this war ends. A Russian narrative of NATO encirclement, timed for ceasefire talks, is designed to split Washington from Europe. Canberra should watch that wedge closely, because Beijing could run the same play between the US and its Indo-Pacific allies.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "MoD Russia claims battlefield \"superiority\" in 2026 and frames Donetsk as \"liberation\". Medvedev says Russia \"has never threatened Europe\" and that those seeking its strategic defeat \"will not achieve their goal\". Deputy FM Galuzin threatens an \"immediate\" response over Moldova and Transnistria. Rybar says \"pressure is mounting\" on Kaliningrad. TASS amplifies a reported Rubio–Zelensky rift, and Zakharova promises material on \"Nazism in Ukraine\" after Merz rejected the claim at the G20.",
+      "angle": "Moscow is talking escalation (NATO war by 2030, Kaliningrad, Moldova) in the same week it negotiates holiday truces through Washington. Is the threat framing meant for European audiences, for Trump, or for domestic mobilisation as war costs bite?",
+      "sources": [
+        {"label": "Meduza, 17 Dec 2026", "url": "https://meduza.io/en/news/2026/12/17/russian-defense-minister-belousov-says-nato-aims-to-inflict-strategic-defeat-on-moscow-around-2030"},
+        {"label": "Meduza, 18 Dec 2026 (Gerasimov)", "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad"},
+        {"label": "TASS Telegram, 18 Dec 2026 (Medvedev)", "url": "https://t.me/tassagency_en/101860"},
+        {"label": "ABC, 18 Dec 2026 (Kerch Bridge)", "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"},
+        {"label": "Meduza, 18 Dec 2026 (ceasefire)", "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"}
+      ]
+    },
+    {
+      "title": "China–US: 'landmark year' talk meets a car ban and a dispute over what Trump said on Taiwan",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Congress has sent Trump a ban on Chinese-linked cars, passed 405–7 in the House. Global Times reports it runs from 2027 until at least 2042.\n- After the G20 in Miami, Chinese state media reported that Trump told Xi the US did not back the actions of Taiwan's leader. SCMP and Taipei Times report that the State Department called Beijing's account \"inaccurate\". I could not find the original State Department wording, so treat the exact phrasing as reported.\n- Beijing has opened a preliminary foreign-subsidy probe into three EU firms operating in China.\n- Senators grilled Commerce Secretary Lutnick over restricted Nvidia chips reaching China.",
+      "why_australia": "Beijing's account of the Miami dinner tests whether US declaratory policy on Taiwan can be reshaped through state media readouts. That matters to Australia's planning assumptions. Beijing uses the same \"overstretching national security\" wording on US car and tech bans that it would use on any Australian decision on foreign investment, critical minerals or connected vehicles. A US ban also raises the question of whether Australia, now a major market for Chinese EVs, will face pressure to align on connected-vehicle data security.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Xinhua calls 2026 a \"historic, landmark year\" for China–US relations. MFA spokesman Guo Jiakun told Washington to stop \"overstretching the concept of national security\". A Global Times editorial says the car ban makes American consumers its \"hostage\". CGTN frames Xi at the G20 as keeping the \"bridge\" open for all nations. No Chinese state media response to the State Department rebuttal was found.",
+      "angle": "Beijing runs warm top-line messaging on leader-level ties and attacks specific measures as protectionism. Does that split let it separate Trump from Congress and the bureaucracy, and is the Taiwan readout dispute an early test of that strategy?",
+      "sources": [
+        {"label": "SCMP, 18 Dec 2026 (car ban)", "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"},
+        {"label": "SCMP, 18 Dec 2026 (Taiwan remarks)", "url": "https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate"},
+        {"label": "RFA, 16 Dec 2026 (Beijing's G20 account)", "url": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/"},
+        {"label": "CGTN, 18 Dec 2026 (MFA on car ban)", "url": "https://newsus.cgtn.com/news/2026-12-18/China-responds-to-proposed-U-S-ban-on-Chinese-cars-1SXOoLuheiQ/p.html"},
+        {"label": "CGTN, 17 Dec 2026 (EU probe)", "url": "https://news.cgtn.com/news/2026-12-17/China-launches-probe-into-3-EU-firms-over-foreign-subsidy-impact-1SXahhxuIkU/p.html"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "BY 31 DEC", "what": "Iran's \"Persian Gulf Strait Authority\" deadline for \"violating\" ships to take corrective action. Watch for more mine claims, any UKMTO or CENTCOM confirmation, and Brent."},
+    {"when": "24 DEC – 8 JAN", "what": "Russia–Ukraine holiday ceasefire: Zelensky's single truce versus Moscow's three shorter ones, relayed via Witkoff."},
+    {"when": "COMING DAYS", "what": "Whether Trump signs the Chinese-car ban, and Beijing's response. Also whether Beijing repeats its Miami Taiwan readout."},
+    {"when": "COMING DAYS", "what": "Iranian response to the royal commission finding on Khamenei, and any new Australian sanctions or IRGC-related steps."},
+    {"when": "EARLY 2027", "what": "Fiji's first national referendum on constitutional amendments. Also the Bougainville independence roadmap after the setback in PNG's parliament."},
+    {"when": "FY2027", "what": "Japan's decision on nuclear-powered submarines, and the knock-on effects for AUKUS industrial capacity and Australia–Japan cooperation."}
+  ]
+}
