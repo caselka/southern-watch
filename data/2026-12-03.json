@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "bluf": [
+    "**Kim Jong Un leaves China with a pledge to \"jointly\" defend sovereignty and security, but so far only Pyongyang says so.** KCNA presented the summit as close to an alliance. Beijing's readouts stuck to cooperation and party ties. That gap matters as Xi heads into his next meeting with Trump.",
+    "**Hormuz is getting worse, not better.** Iran's armed forces chief threatened to leave \"no infrastructure in the region\" if Iran's energy sites are hit. The IRGC claims more tankers hit mines, Trump says he no longer needs a deal, and Brent is above US$96.",
+    "**PNG's parliament voted 81–25 against ratifying Bougainville's independence referendum.** Bougainville's leaders are now talking about a unilateral declaration. Canberra says the matter is for Port Moresby and Buka, but that position will be hard to hold."
+  ],
+  "stories": [
+    {
+      "title": "Kim's first state visit to China ends with a mutual-defence-style pledge, reported only by Pyongyang",
+      "region": "KOREAN PENINSULA",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- Kim Jong Un arrived in Beijing on Tuesday 1 December by armoured train. It was the first state visit to China by a North Korean leader since 1982. He and Xi Jinping talked for more than two hours. On Wednesday they had tea at Zhongnanhai with their wives, Peng Liyuan and Ri Sol Ju.\n- According to KCNA, Kim called ties with China Pyongyang's \"first strategic task\". It also says the two leaders agreed to jointly defend each other's sovereignty and security. Xi's side said they had agreed to expand high-level exchanges and practical cooperation.\n- Kim visited the CCP Central Party School and stopped in Tianjin on his way home on 3 December. His entourage of party, diplomatic and economic officials suggests economic support was high on the agenda. Kim Yo Jong also took part in the talks.\n- We found no Chinese readout that repeats the \"jointly defend\" wording. Chinese experts quoted by NBC still talk about how to persuade Pyongyang to denuclearise. Rubio said Trump is \"not desperate\" to meet Kim.",
+      "why_australia": "A China–North Korea relationship that sounds like an alliance in Pyongyang and like cooperation in Beijing is the kind of ambiguity that makes deterrence on the peninsula harder to plan around. It raises the price of any US–North Korea deal, as Lowy argues. It also feeds Japanese and South Korean debates about their own defence settings, and Australia is tied to both through its alliance and its quasi-alliance with Japan. Australia also takes part in monitoring North Korean sanctions evasion at sea, which matters more if Beijing loosens economic pressure.",
+      "lens_actor": "Pyongyang and Beijing",
+      "state_media_framing": "Pyongyang made the security language the headline. KCNA reported Kim calling the relationship the \"first strategic task\" and pledging \"most special, durable strategic\" ties. Beijing played up ceremony and party-to-party warmth instead. Xinhua and People's Daily covered the welcome ceremony and the tea talks, and Xi offered \"steadfast support\". In the coverage we saw, Beijing did not repeat the joint-defence line. RT amplified the \"red carpet\" pageantry. We found no Chinese, Russian or North Korean comment on Australia's position.",
+      "angle": "Is the gap between KCNA's \"jointly defend\" and Beijing's \"cooperation\" deliberate? It could let Pyongyang signal deterrence while Beijing keeps its options open before the Trump–Xi meeting. And how should Canberra read Chinese commitments that only the smaller partner announces?",
+      "sources": [
+        {"label": "UPI, 2 Dec 2026", "url": "https://www.upi.com/Top_News/World-News/2026/12/02/Kim-Jong-Un-Xi-Jinping-summit-China-North-Korea-Beijing/3151796201243/"},
+        {"label": "NBC News, 2 Dec 2026", "url": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323"},
+        {"label": "Yonhap (KCNA readout), 2 Dec 2026", "url": "https://en.yna.co.kr/view/AEN20261202001454315"},
+        {"label": "SCMP, 3 Dec 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit"},
+        {"label": "Lowy Interpreter, 2 Dec 2026", "url": "https://www.lowyinstitute.org/the-interpreter/why-xi-s-embrace-of-kim-raises-the-price-of-korean-peninsula-diplomacy"}
+      ]
+    },
+    {
+      "title": "Hormuz: Iran threatens Gulf energy infrastructure as mine claims multiply",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- Iran's armed forces chief of staff, Ali Abdollahi, said that if Iran's power plants, gas plants or refineries are attacked, Iran \"will not leave any infrastructure in the region\".\n- The IRGC Navy says two more tankers hit mines near Khasab and in the eastern strait on Tuesday night, after three earlier claimed strikes. No vessel names have been given and the strikes are not independently confirmed. Separately, UKMTO says an LNG tanker was hit by an unknown projectile on Wednesday and the crew is safe.\n- Kpler counts at least 19 vessels attacked in or near Hormuz between 1 and 27 November. UKMTO says 17 tankers have been struck since 1 November.\n- Trump says the US no longer needs an agreement with Iran: \"We don't think we need an agreement any longer.\" Iran's Foreign Ministry calls the US naval blockade an \"act of aggression\" and warns that any state helping to enforce it will bear responsibility. Brent is trading above US$96.\n- Evidence on whether the blockade is working conflicts. Iran International, citing the US Treasury, says Iran has loaded no oil since 25 August. The Wall Street Journal reports Iranian oil still reaching markets through Iraq.\n- Unconfirmed: the WSJ, as reported by Iran International, says Russian missile experts are helping Iran build components for intercontinental ballistic missiles.",
+      "why_australia": "Australia imports most of its liquid fuel, much of it refined in Asian refineries that rely on Gulf crude. Oil near US$96 feeds straight into petrol prices and inflation here. Iran's warning to states that help enforce the blockade is relevant if Canberra is asked for naval or surveillance help. Senate Democrats' push to restrict war funding in the US stopgap bill (CR) is also worth watching for what it says about US staying power.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "Tehran says the mined tankers were using an \"unauthorized route\", which presents Iranian control of transit as the norm. TASS repeated this without comment. IRNA casts Pezeshkian as the peacemaker against Trump's \"media theatrics\", and says Iran's public resilience has \"disrupted US calculations\". Iran's air defence commander says Iran guards Hormuz with \"only a portion\" of its capability. Tehran is also using the coming ECO summit and a \"Tehran Declaration\" to show it is not isolated. Chinese outlets CGTN and Global Times relayed the IRGC's claims and the warnings about the \"naval blockade\" without much scrutiny.",
+      "angle": "Abdollahi's threat moves Iran's target set from shipping to Gulf energy infrastructure. Does that make the US blockade more costly for Washington's Gulf partners than for Iran? And at what point do Asian importers, including China, push Washington to ease off?",
+      "sources": [
+        {"label": "CBS News live updates, 2 Dec 2026", "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"},
+        {"label": "Tehran Times, 2 Dec 2026", "url": "https://www.tehrantimes.com/news/532778/Iran-will-target-regional-energy-infrastructure-if-its-own-facilities"},
+        {"label": "Mehr, 2 Dec 2026", "url": "https://en.mehrnews.com/news/249854/Two-oil-tankers-catch-fire-after-hitting-mines-in-Hormuz"},
+        {"label": "Maritime Executive, 2 Dec 2026", "url": "https://maritime-executive.com/article/iran-seeks-to-expand-scope-of-its-strait-of-hormuz-attacks"},
+        {"label": "Iran International, 2 Dec 2026", "url": "https://www.iranintl.com/en/202612026707"},
+        {"label": "IRNA, 2 Dec 2026", "url": "https://en.irna.ir/news/86339031/Iranian-public-resilience-has-disrupted-US-calculations-Envoy"}
+      ]
+    },
+    {
+      "title": "PNG parliament votes down Bougainville independence",
+      "region": "PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 2 December, PNG's parliament voted 81–25 against ratifying the 2019 referendum, in which about 97.7% of voters chose independence. Ratification needed a three-quarters majority.\n- Prime Minister James Marape proposed \"a proposed 15-year period of self-government\", followed by another parliamentary vote. It is the first time he has publicly outlined this plan.\n- Bougainville President Ishmael Toroama says he remains committed to independence. ABC reports that Bougainville's leaders are planning a unilateral declaration of independence next year. Lead negotiator Lloyd Silovo called the result \"very sad\".\n- A DFAT spokesperson said Australia \"respects the processes established under the Bougainville Peace Agreement\". The spokesperson added that Bougainville's future is a matter for the PNG government and the Autonomous Bougainville Government.\n- On the same day, Foreign Minister Wong travelled to Naoero (Nauru). Solomon Islands has formalised its security treaty with Australia, according to RNZ.",
+      "why_australia": "Bougainville sits on Australia's doorstep, and Australia led the regional peace monitoring after the civil war. A unilateral declaration of independence would force Canberra to choose between its treaty partner PNG and a population that voted overwhelmingly to leave. Bougainvillean leaders have already called Australia \"neo-colonialist\" and cowardly on this issue. A contested new micro-state with large copper deposits (Panguna) would also be an opening for outside powers. That would test the security treaty network Canberra has just built with Solomon Islands, Fiji, Vanuatu and Nauru.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Xinhua reported the vote straight from Melbourne, without commentary. It said MPs \"voted against ratifying the results of Bougainville's 2019 referendum\" and noted Bougainville's 2030 independence target. We found no Chinese Foreign Ministry statement, and no Russian or Iranian coverage. Beijing's quiet is in line with its usual line on territorial integrity and secession, which it applies to Taiwan. Expect caution rather than open sympathy for a breakaway.",
+      "angle": "Beijing's view on secession pulls it towards Port Moresby, but its interest in Pacific access pulls it towards any new state. Which wins if Bougainville declares independence, and does Canberra's \"matter for PNG\" line hand the opening to someone else?",
+      "sources": [
+        {"label": "ABC News, 2-3 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"},
+        {"label": "Xinhua, 2 Dec 2026", "url": "https://english.news.cn/20261202/159abd586f83452993fb888013b56e4f/c.html"},
+        {"label": "RNZ Pacific, 2 Dec 2026", "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"},
+        {"label": "Foreign Minister media release, Dec 2026", "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/visit-republic-naoero"},
+        {"label": "Asia Pacific Report, 2 Dec 2026", "url": "https://asiapacificreport.nz/2026/12/02/png-mps-vote-against-independence-for-bougainville/"}
+      ]
+    },
+    {
+      "title": "Moscow pushes an unverified Macron–Burnham 'transcript' as Russian strikes kill at least 17 across Ukraine",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- On 2 December, Russian strikes killed at least 17 people across Ukraine. In central Kyiv, drone debris landed near the National Opera and set cars alight at the entrance to the German embassy, blowing out its windows. Zelensky said eight people died in Kyiv; earlier official figures were lower. A missile hit Kharkiv's main bus station and killed six.\n- Early on 3 December, TASS ran a rapid series of posts on an alleged transcript of a 16 October call between Macron and UK Prime Minister Andy Burnham. TASS sourced it to war correspondent Alexander Kots. The text has the leaders discussing support for Ukraine until 2029 and attacks on Kaliningrad and Crimea. Sputnik and APA also ran it.\n- The transcript is **unverified**. Kots says it \"appeared in Japan\" and is being scrubbed. We found no independent authentication. We also found no denial from Paris or London yet.\n- On the US track, Jared Kushner says US-European settlement proposals will go to Moscow soon. Rubio warns the war is \"metastasising\" into NATO territory after Russian missiles landed in Poland.\n- Ukraine's strikes on refineries are biting. Reuters reports Russian gasoline output fell 24% in November.",
+      "why_australia": "Australia sanctions Russia and has given military aid to Ukraine, including Bushmasters and Abrams tanks. If a fabricated transcript succeeds in pushing the UK out of the peace process, Canberra's main AUKUS partner in Europe loses influence over the result. The method also matters closer to home: an unverified leak, a single source, a vague origin and instant official comment is a template that could be aimed at AUKUS leaders.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS quoted Kots saying that, if genuine, the leaders \"differ little from Hitler\". Zakharova called it a \"beyond-the-pale level of chauvinism\". Duma committee chair Slutsky said it rules both leaders out of Ukraine talks. Sputnik headlined it \"Sensational\" and linked a Kaliningrad blockade to Russia's nuclear doctrine. On the strikes, MoD Russia says it hit \"energy and logistical infrastructure\". TASS led instead on Ukrainian drones killing civilians in Russia and on 852 drones downed in one night.",
+      "angle": "Treat this as a test case in hack-and-leak tradecraft: is the target European public opinion, or the US negotiators deciding who sits at the table? What would an Australian government need to have ready to rebut a fake AUKUS transcript within hours?",
+      "sources": [
+        {"label": "TASS (English Telegram), 3 Dec 2026", "url": "https://t.me/tassagency_en/100341"},
+        {"label": "APA, 2 Dec 2026", "url": "https://en.apa.az/europe/phone-conversation-between-french-and-british-leaders-on-ukraine-conflict-reportedly-leaked-online-539900"},
+        {"label": "Sputnik, 2 Dec 2026", "url": "https://sputnikglobe.com/20261202/macron-and-burnham-want-ukraine-to-fight-until-2029--leaked-transcript-1125179889.html"},
+        {"label": "ABC News, 3 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"},
+        {"label": "SCMP, 2 Dec 2026", "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit"},
+        {"label": "MoD Russia, 2 Dec 2026", "url": "https://t.me/mod_russia_en/30892"}
+      ]
+    },
+    {
+      "title": "PLA flies 'combat readiness' air patrols over East China Sea, aimed at Japan",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- On 2 December, the PLA Eastern Theater Command said its air units had recently flown combat-readiness patrols over the East China Sea. It called them \"a necessary response\" to Japan's \"illegitimate and provocative acts\". It did not say which Japanese acts, or give the patrols' timing or scale.\n- Japan's defence ministry said it could not immediately comment.\n- China–Japan relations are at their lowest in years, following PM Sanae Takaichi's comments on Taiwan last year. In late November the China Coast Guard expelled a Japanese fishing boat near the Senkaku/Diaoyu Islands. Japan and the US have criticised new Chinese airspace rules over the islands.\n- Related: CCTV has teased a new PLA stealth \"loyal wingman\" drone due to debut at the Zhuhai air show next week. Taipei Times reports, citing sources, that China tested a new space weapon in orbit; this is unconfirmed. Beijing also kept up history pressure on Tokyo over a Nanjing Massacre caption.",
+      "why_australia": "Japan is Australia's closest security partner after the US, through the Reciprocal Access Agreement and the Mogami-class frigate program. Chinese military pressure on Japan, framed as punishment for Tokyo's Taiwan stance, is a signal of how Beijing might treat other US allies that talk openly about Taiwan contingencies, Australia included.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Global Times and China Military carried the Eastern Theater Command statement unchanged, presenting the patrols as defensive and reactive. Global Times paired it with stories on Chinese materials breakthroughs that could challenge Japan's supply of hBN, an advanced electronics material. The economic message is that China can do without Japan. Xinhua's Chinese service highlighted Trump's admission that the US is \"testing weapons in space\", setting up China as the one responding. We found no mention of Australia in this coverage.",
+      "angle": "Beijing frames its patrols as a \"response\" without saying what to. Is that vagueness the point, letting China set the threshold for what counts as provocation? Could the same template be used on Canberra after an AUKUS or Taiwan Strait transit?",
+      "sources": [
+        {"label": "Reuters via Free Malaysia Today, 2 Dec 2026", "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/02/china-s-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea"},
+        {"label": "Bloomberg, 2 Dec 2026", "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-holds-air-patrols-in-east-china-sea-in-response-to-japan"},
+        {"label": "SCMP, 3 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations"},
+        {"label": "SCMP, 2 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3376582/china-teases-new-stealth-loyal-wingman-drone-ahead-zhuhai-air-show"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "4 DEC", "what": "Western allies meet in Paris on more boardings of shadow-fleet tankers, after the EU's Operation Atalanta boarded its first in the Arabian Sea. Watch for joint Russian and Iranian responses."},
+    {"when": "NEXT WEEK", "what": "Zhuhai air show. Expected debut of a PLA stealth 'loyal wingman' drone and J-15T with home-grown WS-10 engines."},
+    {"when": "MID-DEC", "what": "Trump–Xi meeting in Miami, their fourth this year. Watch whether Beijing echoes KCNA's security language on North Korea, and its tone on the US business advisory."},
+    {"when": "COMING DAYS", "what": "ECO summit in Tehran, where Iran expects a 'Tehran Declaration'. A test of whether Iran is isolated under the blockade."},
+    {"when": "ONGOING", "what": "Bougainville's response to the PNG vote, including any steps towards a unilateral declaration of independence. Watch Canberra's wording."},
+    {"when": "ONGOING", "what": "Whether Paris or London authenticate or deny the Macron–Burnham 'transcript', and whether Moscow uses it to keep them out of Ukraine talks."},
+    {"when": "ONGOING", "what": "US stopgap spending bill (CR) and Senate Democrats' push to restrict Iran war funding."}
+  ]
+}

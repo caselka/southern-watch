@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-30",
+  "bluf": [
+    "**The Gulf's two oil exits are both under threat.** Iran claims more tankers hit mines in Hormuz and says talks have made \"no new progress\". The Houthis have now named Jeddah and all Saudi Red Sea ports as targets, and those ports are the main bypass around Hormuz.",
+    "**Beijing has answered Taiwan's local election results with its standard line.** Reunification \"cannot be stopped\", whatever the vote. The DPP doubled its local posts to 10, and Taipei has asked Beijing to respect the result.",
+    "**Japan looks set to commit to deciding on nuclear-powered submarines**, and Kim Jong Un may visit Xi Jinping before the Xi-Trump meeting in mid-December. Both bear directly on AUKUS and on the North Asian balance Australia relies on."
+  ],
+  "stories": [
+    {
+      "title": "Iran claims more tanker mine strikes as Araghchi reports no progress in US talks",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- The IRGC Navy says two \"non-compliant\" oil tankers hit mines and caught fire on Sunday 29 November. It says they were using an \"unauthorised route\" in the southern strait. Iran's Army Navy separately said a tanker hit a mine east of the strait and two others turned back into the Gulf. The two accounts may overlap. **None of these strikes has been independently confirmed.** In earlier incidents, the UK's UKMTO described ships near Khasab as hit by unidentified projectiles, not mines.\n- Iran's Army says a US drone hit a fishing boat off Sirik at about 3.30am on 29 November. It says three people were aboard and one is missing. **This is Iran's claim only.** We found no CENTCOM response.\n- Navy commander Shahram Irani says the strait stays closed until the \"enemy\" treats Iran with respect.\n- Foreign Minister Araghchi said on 29 November there were \"no new developments\" worth mentioning in talks with the US. Iran's two-day plan is \"still on the table\". Under it, the US would meet its commitments on day one, reported to include lifting the port blockade and unfreezing assets. Iran would reopen the strait on day two. Araghchi said the two sides have \"not yet reached the point\" of implementing it. Qatar and Pakistan are mediating.\n- Washington has not publicly accepted the plan. CENTCOM has said the main transit routes are clear of mines.",
+      "why_australia": "Australia imports most of its liquid fuel, much of it refined in Asia from Gulf crude. Every week the strait stays closed keeps prices and supply risk high. Iran is again calling the stricken ships \"violating\", which puts the blame on ship operators. That framing is aimed at insurers and shipowners, including those serving Asian refineries Australia depends on. A deal on the two-day plan is the clearest path to relief, and it is not moving.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "Tehran mixes control with an open door. IRNA and Mehr call the tankers \"violating\" and \"non-compliant\". The IRGC tells shipowners to stop trusting CENTCOM assurances. Press TV quotes Araghchi calling the plan \"logical and balanced\". It also carries his complaint that the US blames Iran for \"any incident anywhere\". Pezeshkian says Iran \"will not bow to coercion\", and Speaker Ghalibaf claims conventional deterrence against the US and Israel. Beijing's Xinhua repeated the IRGC's \"violating\" wording without challenge. We found no Chinese government comment.",
+      "angle": "Iran's mine claims cannot be checked, but they still deter shipping. How far does an unverifiable threat do the work of a real blockade? What would it take for insurers to trust US route assurances again?",
+      "sources": [
+        {"label": "Mehr News, 29 Nov 2026", "url": "https://en.mehrnews.com/news/249774/2-non-compliant-oil-tankers-hit-mines-catch-fire-in-Hormuz"},
+        {"label": "Mehr News, 29 Nov 2026", "url": "https://en.mehrnews.com/news/249758/US-drone-hits-a-fishing-boat-near-Iran-s-Sirik-Army"},
+        {"label": "Press TV, 29 Nov 2026", "url": "https://www.presstv.co.uk/Detail/2026/11/29/781924/iran-us-yet-to-reach-point-of-implementing-two-day-plan-araghchi"},
+        {"label": "Gulf News, Nov 2026", "url": "https://gulfnews.com/world/mena/iran-proposes-2-day-plan-to-reopen-strait-of-hormuz-amid-us-talks-1.500732117"},
+        {"label": "DroneXL, 29 Nov 2026", "url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik/"},
+        {"label": "Xinhua, 29 Nov 2026", "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Gb2ZvallhakktUkRONFhhMFFOZ2NTeUIyTUNoLVN2NWZ5OWhuVDBnMWUxZExmRjhTdldnUjVXYlVzampxMC03YVNYYkpiVkRFZ29ScWpnQUZPcVBNNDRBUkxUMXdPVFRicF94SzVweXRSUGlGWmZwU0lPNFI?oc=5"}
+      ]
+    },
+    {
+      "title": "Houthis threaten Jeddah and Saudi Red Sea ports as Pakistan sends troops",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- The Saudi-led coalition told civilians to leave Yemen's Ras Isa port and released a map. It then announced a \"military response\" to Houthi attacks, but did not confirm a strike on Ras Isa. The Houthis say Saudi Arabia attacked the port.\n- On 29 November Houthi military spokesman Yahya Saree named Jeddah and all Saudi Red Sea ports as targets. He told workers and nearby residents to \"evacuate them immediately\" and told shipping companies to move their ships out. **We found no confirmed strike on Jeddah so far.**\n- This followed Houthi claims of five operations against Saudi airport, radar, energy and power targets over 48 hours. The Houthis also claimed an attack on a port in Jazan province last week.\n- Pakistan's army said on 29 November that it had sent troops to Saudi Arabia the day before, under the defence pact signed in August. It did not give a number. In October, Reuters cited a Pakistani official putting the planned force at 30,000 to 40,000. Islamabad has said its troops will not cross into Yemen.\n- The coalition says the war could end \"tomorrow\" if the Houthis accept the government road map.",
+      "why_australia": "With Hormuz closed, Saudi Red Sea ports such as Yanbu and Jeddah are the main way Gulf oil still reaches the market. A credible threat to them hits the backup route, not just the main one. That widens the fuel risk for Australia and for the Asian refineries that supply it. Pakistan's deployment also links a nuclear-armed South Asian state to a Gulf war, close to the Indian Ocean routes Australia watches.",
+      "lens_actor": "Tehran and Moscow",
+      "state_media_framing": "Iranian outlets frame the war as \"Saudi aggression\" backed by US bombs. Mehr relays the Houthi warning to clear the ports. IRNA carries Abdul-Malik al-Houthi vowing to confront \"Saudi aggression\". Press TV says a US-made GBU-12 bomb was used in a Saudi strike on Ta'izz, and a Press TV commentator says Riyadh faces the consequences of its blockade. RT presents Pakistan's deployment as the first act of an \"Islamic NATO\". We found no Chinese government comment on the deployment, despite Beijing's close ties with Islamabad.",
+      "angle": "Iran's partners now threaten both of the Gulf's oil exits. Is this a coordinated squeeze or two separate wars that happen to reinforce each other? What evidence would tell an analyst which it is?",
+      "sources": [
+        {"label": "France 24, 29 Nov 2026", "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"},
+        {"label": "RTÉ, 29 Nov 2026", "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"},
+        {"label": "Mehr News, 29 Nov 2026", "url": "https://en.mehrnews.com/news/249773/Jeddah-port-Red-Sea-potential-target-Yemen-Armed-Forces"},
+        {"label": "RT, 29 Nov 2026", "url": "https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/"},
+        {"label": "ABC News, 29 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420"}
+      ]
+    },
+    {
+      "title": "Beijing says Taiwan's election results cannot stop reunification",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Taiwan Affairs Office spokesperson Zhang Han said on 29 November that the office had \"taken note\" of the results. She said changes on the island cannot alter the direction of cross-Strait relations, and that the motherland \"must and inevitably will be reunified\". She restated the \"one China\" principle and the \"1992 consensus\", and pledged to oppose \"Taiwan independence\" and \"external interference\".\n- Taiwan's Mainland Affairs Council urged Beijing to respect \"Taiwan's democratic system and the choices of Taiwanese\". It asked Beijing to engage Taiwan's elected government \"without preconditions\".\n- Final figures: the DPP doubled its city and county posts from five to 10. The KMT fell from 14 to 11 but kept Taipei. The DPP took Taichung after eight years of KMT rule.\n- SCMP reports the losses have set off a reckoning inside the KMT ahead of the 2028 presidential race.",
+      "why_australia": "The KMT is the party most open to talks with Beijing. A weaker KMT going into 2028 could narrow Beijing's political options and push it towards more coercion. Any cross-Strait crisis would threaten Australia's trade routes to North Asia and test ANZUS. Canberra's line on Taiwan, which opposes unilateral changes to the status quo, will face more pressure as 2028 approaches.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Global Times headlined that political change \"cannot stop historical trend of reunification\". It led on the office having \"taken note\" of the results rather than on the DPP's gains. CGTN stressed that people on both sides want exchanges, cooperation and peace. State media did not dwell on the KMT's losses. The line is calm and long-term: the vote does not matter to the outcome.",
+      "angle": "Beijing says the vote does not matter, but it backed the KMT. Does a weaker KMT make Beijing more patient or less? Compare this response with its upbeat reading of the KMT's strong 2018 result.",
+      "sources": [
+        {"label": "Taipei Times, 30 Nov 2026", "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612"},
+        {"label": "Global Times, 29 Nov 2026", "url": "https://www.globaltimes.cn/page/202611/1375252.shtml"},
+        {"label": "SBS News (Korea), 29 Nov 2026", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868689"},
+        {"label": "CGTN, 29 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-29/Mainland-People-across-Taiwan-Strait-share-aspiration-for-exchanges-1Sstn9Hsu7C/p.html"},
+        {"label": "SCMP, 30 Nov 2026", "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid"}
+      ]
+    },
+    {
+      "title": "Japan expected to commit to a decision on nuclear-powered submarines",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Jiji Press reported on 28 November, citing informed sources, that Japan's three key security documents will say Japan will \"start considering\" nuclear-powered submarines and \"reach a conclusion\". This is firmer than the October reporting, which described only a study.\n- The documents are due for revision by year-end. Commentators expect mid-to-late December. **The final wording is not settled.** It depends on an expert panel and ruling LDP discussions.\n- Defence Minister Shinjiro Koizumi says nuclear boats would let crews operate \"at a higher level of safety\". PM Takaichi told parliament in October the option would be considered \"in a concrete and realistic manner\".\n- Obstacles: building costs could reach trillions of yen. Japan's Atomic Energy Basic Law limits nuclear energy to peaceful purposes, and past governments said it could not power SDF submarines. Civic groups have lodged a 47,000-signature petition against the plan.",
+      "why_australia": "AUKUS made Australia the first non-nuclear-weapons state to pursue nuclear-powered submarines under the NPT's naval fuel arrangements. Japan following would weaken the claim that AUKUS is a one-off. It would also add to pressure on US and UK industry that already struggles to build boats for AUKUS. A Japanese nuclear-sub program could open new industrial ties with Australia, which already chose a Japanese design for its new frigates. It could also give Beijing a bigger target for its proliferation argument.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Xinhua and CGTN relayed the Jiji report fairly straight, but foregrounded the petition and the legal limits. We found no fresh Foreign Ministry statement on the report. Past ministry lines called Koizumi's nuclear remarks a \"serious provocation\" and said Beijing was \"gravely concerned\" about Japan's direction. On AUKUS, a Global Times op-ed by Chen Hong (24 November) argued the pact embeds Australia deeper in a US military posture aimed at China. Chen also highlighted slow US Virginia-class production.",
+      "angle": "Does a Japanese move strengthen AUKUS by making nuclear propulsion a regional norm for US allies? Or does it weaken the non-proliferation case Canberra has made for its own program?",
+      "sources": [
+        {"label": "Jiji Press, 28 Nov 2026", "url": "https://jen.jiji.com/japan/politics/2026112800221/"},
+        {"label": "Xinhua, 28 Nov 2026", "url": "https://english.news.cn/20261128/20aa278770cb402aab0fc15dcec05a14/c.html"},
+        {"label": "Nippon.com (Jiji), 7 Oct 2026", "url": "https://www.nippon.com/en/news/yjj2026100700981/"},
+        {"label": "Global Times, 24 Nov 2026", "url": "https://www.globaltimes.cn/page/202611/1374973.shtml"}
+      ]
+    },
+    {
+      "title": "Signs Kim Jong Un may visit China before Xi meets Trump",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Korean media report signs of preparation in Dandong, the Chinese border city. These include a fence near the China-North Korea railway and a hotel halting bookings to 4 December. **No visit has been confirmed.**\n- Korea Times says Kim could go as early as December, before Xi Jinping's planned meeting with Trump at the G20 in Miami on 14-15 December. South Korea's NIS says it is monitoring.\n- President Lee Jae-myung said on 29 November a North Korea-China summit is \"hard to predict\" but desirable.\n- KCNA reported on 26 November that Kim toured two nuclear-material production plants, one new and one being expanded. He called North Korea's nuclear status \"absolutely inviolable\" and urged wider use of tactical nuclear weapons. This followed his silence on Trump's offer to meet during APEC.",
+      "why_australia": "A Kim-Xi meeting before Xi meets Trump would show Beijing positioning itself as the channel to Pyongyang. Analysts suggest Kim may ask Xi to pass on his terms to Washington. North Korea's growing arsenal and its ties with Russia affect Japan and South Korea, Australia's two key northern partners. Canberra's sanctions monitoring work in the region is also affected.",
+      "lens_actor": "Pyongyang and Beijing",
+      "state_media_framing": "No KCNA statement on a China trip came through. Pyongyang's line, through KCNA, is that its nuclear status is \"irreversible\" and not up for negotiation. KCNA also reported talks with Russia on trade and science cooperation. We found no Chinese state media comment on a possible visit, which is normal: Beijing usually confirms such trips only once they are under way.",
+      "angle": "If Kim sees Xi first, who gains leverage over the Xi-Trump meeting: Beijing, or Pyongyang? What would that mean for allied hopes of nuclear talks with North Korea?",
+      "sources": [
+        {"label": "Korea Times, 29 Nov 2026", "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261129/xi-kim-talks-appear-imminent-pyongyang-seeks-to-bolster-beijing-ties-ahead-of-g20-summit"},
+        {"label": "US News (Reuters), 29 Nov 2026", "url": "https://www.usnews.com/news/world/articles/2026-11-29/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable"},
+        {"label": "PBS NewsHour (AP), 26 Nov 2026", "url": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture"},
+        {"label": "Yonhap, 29 Nov 2026", "url": "https://en.yna.co.kr/view/AEN20261129001900315"}
+      ]
+    },
+    {
+      "title": "Libya recalls its ambassador to Kyiv over the Benghazi strike",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Libya's Tripoli-based government recalled its ambassador to Ukraine for consultations on 29 November. The cause was Ukraine's 22 November drone attack on Russian ships at Benghazi port. Libya's Foreign Ministry called the attack a breach of sovereignty and of international law. At least two Libyan National Army naval personnel were reportedly killed.\n- The eastern government, which controls Benghazi, denied any understanding with Kyiv. Ukraine's foreign minister says Kyiv does not intend to extend the war to Libya.\n- RT reports Italian PM Meloni is frustrated with Zelensky over the strike. **This is not independently confirmed.**\n- On the front, Russia's Defence Ministry claims the capture of Kolomiytsy in Dnipropetrovsk region and 1,017 Ukrainian drones downed overnight. Ukraine claims a strike on a chemical plant in Samara region. **These are each side's claims.**",
+      "why_australia": "Australia backs Ukraine with aid and sanctions. Strikes in third countries test the coalition's unity and give Moscow openings in Africa and the Mediterranean. Lowy's Interpreter argues Ukraine's growing ability to kill Russian soldiers has effects well beyond the battlefield. The Benghazi row shows the costs that can come with that reach.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "Moscow says Ukraine's strikes are splitting Kyiv from its backers. TASS led on Libya's recall. RT said Meloni is \"fed up\" with Zelensky, and Press TV picked up the story, so the line is spreading through Iranian channels. Rybar calls Kyiv's approach \"de-escalation through escalation\" and says Germany is worried too. Russian outlets are also pushing the State Department's \"USAID files\" as proof of Western information operations.",
+      "angle": "Should partners like Australia set geographic limits on how Ukraine uses its long-range strike capability? How much does Moscow's 'reckless Ukraine' story change behaviour in European capitals?",
+      "sources": [
+        {"label": "APA, 29 Nov 2026", "url": "https://en.apa.az/africa/libya-recalls-its-ambassador-to-kyiv-in-protest-against-ukraine-539199"},
+        {"label": "TASS (Telegram), 29 Nov 2026", "url": "https://t.me/tass_agency/408169"},
+        {"label": "RT, 29 Nov 2026", "url": "https://rt-english.com/news/649471-meloni-fed-up-zelensky-libya/"},
+        {"label": "Rybar (Telegram), 29 Nov 2026", "url": "https://t.me/rybar_in_english/36080"},
+        {"label": "The Moscow Times, 29 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403"},
+        {"label": "Lowy Interpreter, Nov 2026", "url": "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "1 DEC", "what": "Estonia closes its Narva border crossing with Russia. Philippine VP Sara Duterte's impeachment trial resumes."},
+    {"when": "2 DEC", "what": "Premier Li Qiang hosts a '1+10' dialogue in Xiamen with heads of international economic bodies."},
+    {"when": "2 DEC (EXPECTED)", "what": "PNG parliament vote on ratifying Bougainville's independence referendum result."},
+    {"when": "EARLY DEC (UNCONFIRMED)", "what": "Possible Kim Jong Un visit to China. A Dandong hotel has halted bookings to 4 December."},
+    {"when": "7-13 DEC", "what": "Airshow China in Zhuhai. The PLA Ground Force exhibits for the first time, and the J-35A goes on static display."},
+    {"when": "TO 9 DEC", "what": "China-Cambodia Golden Dragon 2026 drills at Ream and other sites."},
+    {"when": "14-15 DEC", "what": "G20 in Miami, with a planned Xi-Trump meeting."},
+    {"when": "MID-LATE DEC", "what": "Japan's revised security documents, including the wording on nuclear-powered submarines."},
+    {"when": "ONGOING", "what": "Indirect US-Iran talks via Qatar and Pakistan. Watch for any Houthi strike on Jeddah or Yanbu, and for a CENTCOM response on the Sirik boat claim."}
+  ]
+}

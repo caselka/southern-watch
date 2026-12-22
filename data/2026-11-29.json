@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-29",
+  "bluf": [
+    "**Hormuz is hardening, not easing.** The US says it disabled a sixth blockade runner, Iran claims more tankers hit mines, and Iran's army chief says the strait stays closed until Tehran's terms are met. Indirect talks continue but have reportedly slowed.",
+    "**Taiwan's ruling DPP made gains in local elections, taking Taichung, but the KMT held Taipei and New Taipei.** Voters also backed ending the nuclear-free policy. We found no Beijing reaction to the results at the time of writing.",
+    "**China's access questions now run from Antarctica to the Gulf of Thailand.** Canberra has revived Antarctic logistics cooperation with Beijing as China plans a runway in territory Australia claims. A Chinese-made long-range radar has also appeared at Cambodia's Ream base."
+  ],
+  "stories": [
+    {
+      "title": "US disables another blockade runner as Iran says Hormuz stays closed",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- US Central Command says a US aircraft struck the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman on 26 November after it left Bandar Abbas. The crew was unharmed. Iran International counts it as the sixth vessel disabled since the blockade resumed in July. CENTCOM says 158 commercial vessels have complied with its orders.\n- The IRGC Navy says two tankers exploded near Khasab after using an \"unauthorised\" route. **This is unconfirmed.**\n- Army commander Major General Amir Hatami said on 28 November the strait \"will remain closed until Iran's conditions are fulfilled\".\n- Iran's army says it shot down a reconnaissance drone over the strait. Mehr calls it American. The army statement did not name the operator, and we found no US confirmation.\n- Iran's ambassador to Pakistan says messages with Washington still pass through Qatar and Pakistan, but more slowly. He also said Iran has not decided to leave the NPT.\n- Iranian commanders used Navy Day to claim control out to the northern Indian Ocean. The deputy chief of staff, Brigadier General Heidari, warned that any place used to attack Iran is a \"legitimate target\".",
+      "why_australia": "A longer closure keeps pressure on the oil market Australia's imported fuel depends on. Iran's claimed reach into the northern Indian Ocean and its \"any location\" warning matter for Indian Ocean shipping and for countries that host or support US forces. That is a question for Australian planners, though no Iranian statement we saw names Australia.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "Tehran presents itself as in control. Navy chief Shahram Irani says ports are \"fully operational despite enemy blockade\" and warns of \"no geographical limits\". IRNA calls the damaged tankers \"violating\", which puts the blame on the ships. Press TV blames higher US grocery and petrol prices on Trump's war. Beijing's Xinhua relayed CENTCOM's account of the strike without comment. It separately linked US price pressure to high oil costs. Iran International, an opposition outlet, stresses Iran's economic squeeze.",
+      "angle": "Tehran is pairing wider threats with continued message traffic. Are the Indian Ocean claims a real change in targeting policy or bargaining leverage? What evidence would let an analyst tell the difference?",
+      "sources": [
+        {"label": "Iran International, 27 Nov 2026", "url": "https://www.iranintl.com/en/202611274132"},
+        {"label": "Mehr News, 28 Nov 2026", "url": "https://en.mehrnews.com/news/249752/Hormuz-to-remain-closed-until-Iran-conditions-met"},
+        {"label": "Tehran Times, 28 Nov 2026", "url": "https://www.tehrantimes.com/news/532629/Iran-US-message-exchanges-continue-through-Qatar-and-Pakistan"},
+        {"label": "Anadolu Agency, 28 Nov 2026", "url": "https://www.aa.com.tr/en/middle-east/iranian-army-says-it-shot-down-enemy-reconnaissance-drone-over-strait-of-hormuz/4141658"},
+        {"label": "IRNA, 28 Nov 2026", "url": "https://en.irna.ir/news/86334293/IRGC-Navy-Two-violating-tankers-explode-near-Strait-of-Hormuz"},
+        {"label": "Xinhua (Telegram), 28 Nov 2026", "url": "https://t.me/xhnews/8606"}
+      ]
+    },
+    {
+      "title": "Taiwan's DPP gains ground in local elections, but KMT holds Taipei",
+      "region": "INDO-PACIFIC",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- The KMT's Chiang Wan-an won a second term as Taipei mayor with about 53.7% of the vote. The DPP's Puma Shen, whom Beijing has sanctioned and labelled a separatist, won about 45.7% and conceded.\n- The DPP took Taichung from the KMT. The two parties won three each of the six special municipalities.\n- The DPP rose from five of 22 cities and counties four years ago to at least nine. **Counts are unofficial.** Late reports differed: CNA had KMT 11, DPP 10 and one independent, with Yunlin inside the recount margin.\n- A referendum to end the \"nuclear-free homeland\" policy passed, with about 7.4 million yes votes to 4.6 million no.\n- Taiwan's defence ministry reported about 33 Chinese warplane sorties between Friday and Saturday.",
+      "why_australia": "The result is an early marker for the 2028 presidential race, which will shape cross-Strait risk. Any Taiwan crisis would hit Australia's trade routes and test ANZUS. The nuclear vote bears on Taiwan's energy security, including how exposed it is to a blockade that cuts fuel imports.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "We found no post-election statement from China's Taiwan Affairs Office. When checked, the Global Times and Xinhua English front pages carried no headline on the results, and the Chinese state media items in today's digest did not mention them. Before the vote, Beijing had branded Shen a separatist. Treat any later framing as new: watch whether it stresses the KMT's Taipei win or ignores the DPP's gains.",
+      "angle": "Local races turn heavily on local issues. How much should analysts read into them about Taiwanese views on China? Compare how Beijing frames this result with how it framed the KMT's strong showing in 2018 and the 2024 national vote.",
+      "sources": [
+        {"label": "ABC News (AP), 29 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794"},
+        {"label": "Focus Taiwan (CNA), 28 Nov 2026", "url": "https://focustaiwan.tw/politics/202611285002"},
+        {"label": "TaiwanPlus, 29 Nov 2026", "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"},
+        {"label": "Taipei Times, 29 Nov 2026", "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572"}
+      ]
+    },
+    {
+      "title": "Australia revives Antarctic logistics deal with China as Beijing plans a new runway",
+      "region": "ANTARCTICA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Documents released under freedom of information show Australia and China agreed to support each other's Antarctic logistics in the 2026-27 season. A Senate estimates brief described the agreement as \"in development\". DFAT says it has since been enacted.\n- The full terms have not been published. The ABC understands it is a \"quid pro quo\" arrangement. There was no such arrangement for 2025-26.\n- China plans a blue-ice runway in the Grove Mountains, inside the Australian Antarctic Territory. It is expected to open in 2029-30, with up to eight flights a year.\n- China's environmental evaluation describes the site as an \"aircraft carrier-style hub\".\n- DFAT said Australia \"expects all parties to comply with the requirements of the Antarctic Treaty\".",
+      "why_australia": "Australia claims about 42% of Antarctica, though few states recognise the claim. Practical cooperation helps safety and emergency response. It also sits beside a Chinese build-up of access and air mobility inside the claimed territory. The Antarctic Treaty bans military measures, so inspection and transparency are Canberra's main tools.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "We found no Chinese government or state media statement on the revived agreement or the reporting on the runway. The South China Morning Post, which is not state media, frames the deal as part of steadying ties \"despite lingering security tensions\". Watch whether Beijing later presents it as proof that relations are back on track.",
+      "angle": "Is logistics cooperation a way to keep visibility over Chinese activity, or does it help normalise a larger footprint? What would Australia need to see at the Grove Mountains to change its approach?",
+      "sources": [
+        {"label": "ABC News, 27 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-27/china-and-australia-sign-antarctica-agreement-new-runway/107429314"},
+        {"label": "South China Morning Post, 28 Nov 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3376076/australia-quietly-revives-antarctic-logistics-pact-china-ties-steady"}
+      ]
+    },
+    {
+      "title": "Chinese-made long-range radar appears at Cambodia's Ream base",
+      "region": "SOUTHEAST ASIA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Reporting on 28 November says a Chinese-made long-range air surveillance radar, identified as an LCQ-776, was seen at Ream during the Golden Dragon 2026 exercise. Reported range is about 500 km.\n- It was reportedly mounted on a truck with a Cambodian military number plate. **Who owns and operates it, and whether it will stay, are not confirmed.**\n- This follows China landing main battle tanks at Ream for the same drills, which run to 9 December.\n- Separately, Australia and the Philippines held their 24th Joint Defense Cooperation Committee in Sydney on 27 November. This followed a new defence cooperation arrangement signed on 15 November. Both reaffirmed UNCLOS and the 2016 South China Sea arbitral award.",
+      "why_australia": "A long-range radar near Ream could improve air awareness over the Gulf of Thailand and its approaches, near routes linking Australia to North Asia. If China can use its data, that matters for allied air operations. Canberra's deepening defence ties with Manila are the other side of the same regional contest over access.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "The Chinese state outlets in today's digest did not mention the radar. Their regional messaging was cooperative: Global Times promoted a China-ASEAN \"community with shared future\" and a joint coast guard patrol with Vietnam. Phnom Penh and Beijing have previously denied that Ream is a Chinese base. We found no new statement on the radar from either.",
+      "angle": "Equipment with Cambodian plates gives both governments deniability. What indicators, such as crewing, data links or permanence, would separate a capability transfer to Cambodia from a PLA sensor in all but name?",
+      "sources": [
+        {"label": "South China Morning Post, 28 Nov 2026", "url": "https://www.scmp.com/news/china/military/article/3376023/cambodias-ream-naval-base-back-spotlight-after-chinese-radar-features-joint-drill"},
+        {"label": "Daily Tribune (Philippines), 28 Nov 2026", "url": "https://tribune.net.ph/2026/11/28/philippines-australia-reaffirm-defense-partnership-at-24th-jdcc-meeting"},
+        {"label": "Global Times, Nov 2026", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BZWJKUW0xZHo0OVNQMENhby10SEEycG5HUE0xLUptZzhWUmNORDRtVkd0VUc1MUllYjdEOENIcU1TQmFZdzJNZV9yaEc5U3JUNG5nRmU4Qnl4WmluUkZmOTJ3?oc=5"}
+      ]
+    },
+    {
+      "title": "Huge drone exchange, and Italy rebukes Ukraine over strike on Russian warship in Libya",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Russia's Defence Ministry says it shot down 1,246 Ukrainian drones overnight to 28 November. Moscow's mayor said 460 targeted the Moscow region. **These are Russian claims.**\n- A Russian strike on a plant in Nizhyn, Chernihiv region, killed seven people, according to the regional governor. A woman was killed in Kyiv.\n- Ukraine sank the Russian corvette Merkury in Benghazi on 22 November. Italian Foreign Minister Tajani denied any coordination with Italy. Zelensky then said the operation was not coordinated with European partners.\n- Reuters sources say a Russian convoy bound for Libya turned back after the sinking.\n- NATO moved an AWACS aircraft forward to Poland after three Russian Kh-101 cruise missiles came down there on 20 November.",
+      "why_australia": "The Benghazi strike shows the war spreading to third countries and commercial sea areas, and testing European support for Kyiv. Missiles landing in a NATO state raise escalation risk for a coalition Australia has backed with aid and sanctions. It is also a live case study of what cheap uncrewed systems can do to warships far from home.",
+      "lens_actor": "Moscow and Beijing",
+      "state_media_framing": "Moscow casts Ukraine as reckless and isolated. RT headlined that Zelensky \"walks back\" his claim after Italy's rebuke, and Russia condemned Ukraine's \"terrorist activities\" spreading. TASS, citing Der Spiegel, says Berlin fears the war reaching the Baltic (not independently checked). Russian diplomats deny deliberately violating EU and NATO airspace. Xinhua stressed European division over the EU budget and Ukraine funding.",
+      "angle": "If Ukraine can hit Russian naval assets in Libya, what limits should partners set on geography? How would Australia respond if a partner it supported struck a target in a third country without telling it?",
+      "sources": [
+        {"label": "Moscow Times, 28 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401"},
+        {"label": "HNGN, 28 Nov 2026", "url": "https://www.hngn.com/articles/273982/20261128/460-drones-target-moscow-region-russian-strike-kills-7-nizhyn.htm"},
+        {"label": "RT, 27-28 Nov 2026", "url": "https://rt-english.com/news/649441-zelensky-libya-attack-rebuke-rome/"},
+        {"label": "Moscow Times, 27 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/27/russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-a812400"},
+        {"label": "Notes from Poland, 24 Nov 2026", "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"},
+        {"label": "TASS (Telegram), 28 Nov 2026", "url": "https://t.me/tassagency_en/99997"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "ONGOING", "what": "Final Taiwan counts and possible recounts. Watch for the first Taiwan Affairs Office response."},
+    {"when": "1 DEC", "what": "Estonia closes its Narva border crossing with Russia. Philippine VP Sara Duterte's impeachment trial resumes."},
+    {"when": "2 DEC", "what": "Premier Li Qiang hosts a '1+10' dialogue in Xiamen with heads of international economic bodies."},
+    {"when": "2 DEC (EXPECTED)", "what": "PNG parliament vote on ratifying Bougainville's independence referendum result."},
+    {"when": "TO 9 DEC", "what": "China-Cambodia Golden Dragon 2026 drills at Ream and other sites."},
+    {"when": "DECEMBER", "what": "Royal Commission on Antisemitism and Social Cohesion due to report. ABC has raised insider concerns about ASIO's priorities before the Bondi attack."},
+    {"when": "ONGOING", "what": "Indirect US-Iran talks. Signs of a Kim Jong Un visit to China, which Seoul is monitoring."}
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-25",
+  "bluf": [
+    "**Canberra is set to lock in Honiara today.** Solomon Islands PM Matthew Wale is due to sign a comprehensive treaty with Albanese. Reports say Honiara has told Beijing it will let the 2022 China security pact lapse. In Canberra, the Coalition has turned against the $500m Vanuatu Nakamal deal.",
+    "**Iran says Hormuz stays shut until the US meets its \"seven conditions\".** The IRGC claims a fourth \"violating\" tanker hit a mine, and its commanders say the next war may not stay regional. The US is investigating cyberattacks on up to 50 merchant ships, and Iran is the prime suspect. Australia's fuel exposure is unchanged.",
+    "**The Ukraine war is spreading at sea, and Beijing is purging at the top.** Ukraine has struck Russian ships off Libya and in the Gulf of Finland while new Abu Dhabi talks are prepared. Shanghai Party chief Chen Jining, a Politburo member, is reported to be under investigation. Chinese state media has not mentioned the probe."
+  ],
+  "stories": [
+    {
+      "title": "Solomon Islands set to sign treaty with Australia and let China security pact lapse",
+      "region": "PACIFIC",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- PM Matthew Wale is in Canberra with a 24-member delegation. He is due to sign a comprehensive treaty with Albanese on Wednesday 25 November. Negotiations began after their first meeting on 3 June.\n- RNZ says the treaty is expected to cover security, health, education, justice, infrastructure and climate resilience. It builds on the 2017 bilateral security treaty, which lets Australian forces deploy quickly when asked.\n- The SMH, via Reuters, reports that Honiara has told Beijing it will let the 2022 China pact lapse when it expires next April. That pact let China rotate police teams in the country. Lowy's Oliver Nobetau told AAP he could not confirm the pact was being ended. This part is unconfirmed until the text is released.\n- Opposition leader Manasseh Sogavare, who signed the China pact as PM, warned that Solomon Islands \"must carefully consider what it stands to lose\".\n- Separately, the Coalition will not support the $500m Nakamal Agreement with Vanuatu because of its net zero by 2050 clause. Ratification does not need parliament's vote, so the deal is not at risk in the short term. Wong called the Coalition's stance a \"triumph of ideology over national security\".",
+      "why_australia": "This would be Canberra's biggest Pacific security gain since the 2022 China pact shock. It would reverse the deal that put Chinese police inside a neighbour's security system. But the Vanuatu row shows bipartisanship on Pacific deals is fraying. Vanuatu and other Pacific states will notice if a future government might walk away from climate commitments that are central to their security thinking.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Foreign Ministry spokesperson Guo Jiakun said China's Pacific cooperation is \"not directed at any third party\" and \"not subject to any third party\". The Source Digests found no Global Times or Xinhua coverage of the treaty. When Wale announced a review of the pact in June, Global Times quoted analyst Chen Hong saying Australia was placing itself at the centre of the region \"in the name of regionalism\". Expect that line again after the signing.",
+      "angle": "Is a treaty that makes Australia the \"main\" security partner sovereignty-respecting partnership or a modern sphere of influence? How does Beijing's \"not subject to any third party\" line play in Honiara's domestic politics, where Sogavare is still a force?",
+      "sources": [
+        {"label": "AAP 24 Nov 2026", "url": "https://aapnews.aap.com.au/news/australia-readies-for-absolutely-massive-pacific-win"},
+        {"label": "RNZ Pacific 24 Nov 2026", "url": "https://www.rnz.co.nz/news/pacific/2761984/sogavare-warns-solomon-islands-government-against-ditching-china-security-pact"},
+        {"label": "NZ City (AAP/Reuters) 24 Nov 2026", "url": "https://home.nzcity.co.nz/news/article.aspx?id=458632"},
+        {"label": "ABC 24 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-24/opposition-turns-against-vanuatu-nakamal-agreement/107420028"},
+        {"label": "PM's office 3 Jun 2026", "url": "https://www.pm.gov.au/media/australia-solomon-islands-leaders-meeting-0"},
+        {"label": "Global Times Jun 2026", "url": "https://www.globaltimes.cn/page/202606/1364214.shtml"}
+      ]
+    },
+    {
+      "title": "Iran keeps Hormuz closed on its terms as mine claims and cyber suspicions grow",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- On 24 November, Army commander Amir Hatami said the strait will stay closed until the US accepts Iran's \"seven conditions\". Speaker and chief negotiator Ghalibaf ruled out talks until then. Tehran has not published the conditions. Reports say they include lifting the US naval blockade, easing sanctions, releasing frozen funds and ending the war on all fronts. Treat that list as unconfirmed.\n- The IRGC Navy says several tankers on \"unauthorised routes\" hit mines and caught fire, the latest being a fourth \"violating\" tanker east of Hormuz. Counts differ between Iranian statements, and there is no independent confirmation of any of these incidents. UKMTO reported a bulk carrier hit by an unknown projectile off Khor Fakkan in the UAE.\n- IRGC chief Vahidi said the next war would \"not necessarily be limited to the region\". Armed forces chief of staff Abdollahi said relocated US bases would still be in range.\n- The WSJ reports the US is investigating cyberattacks on up to 50 merchant ships through Fortinet router flaws. Iran is the main suspect and Russia is also being considered. US investigators have not established who was responsible.\n- On 23 November, Treasury sanctioned 22 entities and eight people in Iran's shadow banking network. FinCEN flagged about US$14.7bn in possibly Iran-linked transactions. The black-market rial has passed 2.8 million to the US dollar.\n- Qatar's PM says Doha is working to revive Iran–US talks.",
+      "why_australia": "Australia imports about 80-90% of its fuel, mostly refined in Singapore, South Korea and Malaysia from Gulf crude. A long closure keeps pressure on fuel prices, the fuel security reserve and the excise relief budget. Threats against US bases \"wherever they relocate\" matter for Australian personnel in the Gulf. Iran-linked attacks on ship networks are also a test of the maritime cyber advice ASD gives Australian shipping.",
+      "lens_actor": "Tehran and Moscow",
+      "state_media_framing": "IRNA and Mehr call the damaged ships \"offending\" and \"violating\" tankers on \"unsafe routes\", which puts the blame on the shipping. A parliamentary committee head warned the world should \"say goodbye to oil\" if war resumes. Araghchi claims the US has been \"brought to its knees\". TASS relayed Vahidi's \"beyond the region\" warning almost word for word. It also carried a US official's claim of record flows under US control, so Moscow is not purely echoing Tehran. Iran International reports frustration across Iran's political camps over limited Russian and Chinese support.",
+      "angle": "Hormuz has been contested for nine months now. Does Iran's mining hold the strait shut, or does it just raise insurance costs while US escorts keep some traffic moving? Which outcome matters more for Australian fuel planning?",
+      "sources": [
+        {"label": "IRNA 24 Nov 2026", "url": "https://en.irna.ir/news/86331202/Strait-of-Hormuz-will-remain-closed-until-Iran-s-conditions-are"},
+        {"label": "IRNA 25 Nov 2026", "url": "https://en.irna.ir/news/86331544/Future-wars-will-not-necessarily-be-limited-to-region-IRGC-chief"},
+        {"label": "Gulf News 24 Nov 2026", "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688"},
+        {"label": "Washington Post (AP) 24 Nov 2026", "url": "https://www.washingtonpost.com/business/2026/11/24/mideast-iran-gaza-israel-houthis-libya-november-24-2026/22a549de-e7f3-11f1-8db0-6f1e3c389e7c_story.html"},
+        {"label": "Mehr 24 Nov 2026", "url": "https://en.mehrnews.com/news/249656/World-should-say-goodbye-to-oil-if-war-on-Iran-resumes"},
+        {"label": "TASS 25 Nov 2026", "url": "https://t.me/tassagency_en/99641"}
+      ]
+    },
+    {
+      "title": "Iran-based operation used AI to write about Australia's war role as Wong warns against single-partner reliance",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- The ABC found that \"Alice Johnson\", one of seven fake Western journalists in an Iranian operation exposed by OpenAI in October, wrote about Australia. OpenAI's report did not mention the Australian content. The persona was built with ChatGPT.\n- One piece in Middle East Monitor in March argued that Australia not sending navy ships to Hormuz showed division among allies. Semrush estimates the site had about 22,000 Australian visits in October. The persona's X account posted more than 100 times and is now suspended.\n- Wong raised the operation in her ministerial statement \"Securing Australia's Future in a Changing World\" on 24 November. The statement framed AI as a national security issue. She argued Australia cannot stay \"overly reliant on a single security partner\" and cannot assume old conditions will last.\n- Researcher Timothy Graham told the ABC such operations aim \"to take away oxygen from more important issues\".",
+      "why_australia": "This is direct evidence that a wartime adversary is targeting the Australian debate on whether to join the US in the Gulf. Wong's speech is also the clearest statement yet of hedging inside the alliance. It is aimed at audiences in Washington and Beijing as much as at home.",
+      "lens_actor": "Tehran",
+      "state_media_framing": "No statement was found. Iranian state media (Press TV, IRNA, Mehr, Tehran Times) carried nothing on Australia or the ABC report in this period. Tehran Times did frame a British general's admission of offensive cyber operations as an \"open breach of global security rules\". Expect that whataboutism if Canberra presses the issue.",
+      "angle": "The operation reached perhaps tens of thousands of readers. Is the bigger risk its direct effect, or that exposing it adds a foreign-interference frame to a legitimate Australian debate about the Iran war?",
+      "sources": [
+        {"label": "ABC 24 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-24/penny-wong-iran-linked-ai-foreign-influence/107419864"},
+        {"label": "Foreign Minister op-ed 24 Nov 2026", "url": "https://www.foreignminister.gov.au/minister/penny-wong/opinion/securing-australias-future-changing-world"},
+        {"label": "Tehran Times 25 Nov 2026", "url": "https://www.tehrantimes.com/news/532511/Open-breach-of-global-security-rules"}
+      ]
+    },
+    {
+      "title": "Ukraine takes the war to Russian ships off Libya and in the Gulf of Finland",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Kyiv says Ukrainian naval drones attacked the Russian corvette Merkuriy in Benghazi port on 22 November and sank it. There is no independent confirmation of the sinking. Albania denies the drones were launched from its territory. Meduza reports Kyiv cites self-defence under the UN Charter.\n- Zelensky confirmed the drone strike on the Russian cargo ship Sparta II in the Gulf of Finland. He called every Russian-flagged vessel a legitimate target. TASS says the ship was towed to St Petersburg with no casualties. NK News notes the ship was previously suspected of carrying North Korean arms.\n- Peskov says another Russia–US–Ukraine round is being prepared, with Abu Dhabi the main venue under consideration. No date has been set. Zelensky says US negotiators want the war ended by December or January.\n- Estonia will close all land crossings with Russia from 1 December over an alleged GRU-ordered arson plot. Latvia is considering the same step.",
+      "why_australia": "Strikes in the Mediterranean and the Baltic raise risks to commercial shipping and to Europe's flanks. They also test how far partners will back Kyiv's \"legitimate target\" doctrine. Australia sanctions Russian shipping and supports Ukraine, so it will face questions on whether it endorses attacks in third countries. A fragile Russia–US deal process also shapes how much US attention is left for the Indo-Pacific.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "Russian state TV and news agencies largely ignored the warship loss, according to Meduza. They focus on Libya instead. TASS and RT amplify Libyan official Musa al-Koni calling the attack a \"declaration of war against the Libyan state\". RT says the attack \"will cost him dearly\", meaning Zelensky. TASS relays African Union condemnation and an unconfirmed Italian claim of Euro-Atlantic involvement. Moscow calls Estonia's border closure \"Russophobia\".",
+      "angle": "Is Ukraine's global maritime campaign leverage before Abu Dhabi, or is it creating a precedent for striking an adversary's ships in third-country ports? Would Australia want that precedent applied in the Indo-Pacific?",
+      "sources": [
+        {"label": "Meduza 24 Nov 2026", "url": "https://meduza.io/en/news/2026/11/24/russian-news-agencies-and-tv-channels-ignore-ukraine-s-sinking-of-a-russian-warship-off-the-libyan-coast"},
+        {"label": "Moscow Times 24 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-of-finland-a94364"},
+        {"label": "RT 25 Nov 2026", "url": "https://rt-english.com/news/649301-zelensky-libya-attack-war/"},
+        {"label": "TASS 24 Nov 2026", "url": "https://t.me/tassagency_en/99569"},
+        {"label": "Rybar 24 Nov 2026", "url": "https://t.me/rybar_in_english/35977"},
+        {"label": "ABC 25 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-25/ukraine-gulf-of-finland-russian-ship-norway/107423526"}
+      ]
+    },
+    {
+      "title": "Shanghai Party chief Chen Jining reported under investigation",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- SCMP, citing CCTV, and the ABC report that Chen Jining is under investigation. He is Shanghai Party Secretary and a Politburo member, and has led Shanghai since October 2022. I could not independently confirm the CCDI announcement.\n- This would make him one of the most senior officials to fall in Xi's anti-corruption campaign. The ABC links it to the campaign widening ahead of next year's Party Congress.\n- Separately, the CCDI is investigating Liu Min, a senior Ministry of Science and Technology official.",
+      "why_australia": "Shanghai is central to Chinese finance and to many Australian businesses' China operations. A purge at Politburo level ahead of the 2027 Congress points to how Xi is shaping the next leadership. That affects how predictable Beijing will be on trade, Taiwan and the Pacific.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "No statement was found in the English-language state media monitored by the Source Digests. Global Times, Xinhua and People's Daily foregrounded Shenzhou-24 and its Pakistani astronaut instead, under the line that space cooperation \"opens a new chapter today\". The Ministry of Public Security also publicised a crackdown on AI-generated \"online rumours\".",
+      "angle": "Is removing a Politburo member who once looked like a successor about clean government, about consolidating power before 2027, or both? What does foreign media's silence-reading tell us, and what does it miss?",
+      "sources": [
+        {"label": "SCMP 25 Nov 2026", "url": "https://www.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe"},
+        {"label": "ABC 25 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-25/chinese-communist-party-leader-under-corruption-investigation/107423468"},
+        {"label": "SCMP 24 Nov 2026", "url": "https://www.scmp.com/news/china/politics/article/3375564/china-corruption-watchdog-investigates-senior-science-ministry-official-liu-min"}
+      ]
+    },
+    {
+      "title": "Russian bombers trigger South Korean alert as Pyongyang threatens to expel Swiss mission",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 24 November, Russian military aircraft entered South Korea's air defence identification zone near Ulleung Island. Seoul issued an emergency alert and will summon Russia's military attaché. Provincial officials first blamed a possible North Korean aircraft.\n- Russia's MoD says Tu-160 bombers flew a planned 10-hour sortie over neutral waters of the Sea of Japan.\n- Kim Yo Jong said she would urge the Foreign Ministry to consider expelling Switzerland's Pyongyang office within days. The office opened only weeks ago. Her threat follows Swiss sanctions on the Songdowon youth camp, which has hosted Russian children.\n- Kim Jong Un personally received credentials from 10 ambassadors on 23 November. He said Pyongyang seeks strength \"for security, not supremacy\".",
+      "why_australia": "Russian bomber flights near Korea and Japan show Russia's Pacific Fleet and air force are still active in Northeast Asia despite the war. Australia's partners Seoul and Tokyo are dealing with this directly. The Swiss row shows how Russia–DPRK ties now drive Pyongyang's foreign policy. That matters for Australia's sanctions monitoring role in the region.",
+      "lens_actor": "Moscow and Pyongyang",
+      "state_media_framing": "MoD Russia calls it a planned flight over \"neutral waters\", presenting it as routine. TASS stresses that Seoul set up its zone \"unilaterally\". KCNA carried Kim Yo Jong condemning Swiss \"astonishing, despicable conduct\", as quoted by Xinhua. Xinhua reported Seoul's account of the incursion without comment.",
+      "angle": "Pyongyang is ready to expel a neutral European mission to defend a Russia-linked camp. Has the Russia relationship replaced Pyongyang's interest in Western channels? What does that mean for any Trump–Kim opening?",
+      "sources": [
+        {"label": "Yonhap 24 Nov 2026", "url": "https://en.yna.co.kr/view/AEN20261124001251315"},
+        {"label": "MoD Russia 25 Nov 2026", "url": "https://t.me/mod_russia_en/30764"},
+        {"label": "NK News 24 Nov 2026", "url": "https://www.nknews.org/2026/11/north-korea-threatens-to-expel-swiss-diplomatic-mission-following-sanctions/"},
+        {"label": "Xinhua Telegram 25 Nov 2026", "url": "https://t.me/xhnews/8511"},
+        {"label": "TASS 24 Nov 2026", "url": "https://t.me/tass_agency/407278"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "25 NOV", "what": "Albanese–Wale meeting and expected signing of the Australia–Solomon Islands treaty. Watch for the text, the status of the China police pact, and the Chinese MFA response."},
+    {"when": "25 NOV", "what": "Shenzhou-24 launch with Pakistan's first astronaut to China's space station. Putin holds talks with Brunei's Sultan in Moscow."},
+    {"when": "BY 28 NOV", "what": "Government aims to complete ratification of the Vanuatu Nakamal Agreement despite Coalition opposition."},
+    {"when": "28 NOV", "what": "Taiwan local elections, amid arrests and warnings over Chinese interference."},
+    {"when": "30 NOV", "what": "Pakistan's PM visits Russia."},
+    {"when": "1 DEC", "what": "Estonia closes all land crossings with Russia. Latvia may follow."},
+    {"when": "ONGOING", "what": "Hormuz: Iran's \"seven conditions\", further mine claims, Qatari mediation and Trump's threat to resume strikes after the new year."},
+    {"when": "TBC", "what": "Next Russia–US–Ukraine round, most likely in Abu Dhabi. No date set."}
+  ]
+}

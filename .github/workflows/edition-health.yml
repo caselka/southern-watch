@@ -1,0 +1,22 @@
+name: Check Sydney edition
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 23 * * *'
+permissions:
+  contents: read
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify today's edition and public archive
+        run: |
+          day=$(TZ=Australia/Sydney date +%F)
+          python3 pi/validate.py "data/$day.json" "$day"
+          test -s "docs/archive/$day.html"
+          curl -fsS --max-time 25 --retry 2 https://caselka.github.io/southern-watch/archive/index.html -o "$RUNNER_TEMP/archive.html"
+          grep -Fq "$day.html" "$RUNNER_TEMP/archive.html"

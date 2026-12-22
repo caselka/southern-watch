@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-23",
+  "bluf": [
+    "**The Gulf is escalating again.** The IRGC says it hit two US Patriot radars in Bahrain late on Saturday and that two more tankers struck mines east of Hormuz. None of this is confirmed. Reports say Trump has floated renewed strikes after the new year, so the risk to Australia's fuel supply stays high into 2027.",
+    "**Canberra is defending AUKUS while the regional balance shifts.** Marles called a US Congressional Budget Office finding that AUKUS could shrink the US submarine fleet until 2060 \"wrong\". Lowy's 2026 Asia Power Index puts the US lead over China at a record-low 5.3 points and blames mainly Washington's \"missteps\". Australia has slipped to sixth.",
+    "**Russia's ships are now targets far from the Black Sea.** The Oboronlogistika cargo ship Sparta II, bound for Kaliningrad, burned off Finland after a drone strike, and a Russian corvette was reportedly hit at Benghazi. Moscow and Beijing are still selling the Shenzhen summit as a new great-power order, though independent analysts see little substance in it."
+  ],
+  "stories": [
+    {
+      "title": "Iran claims strikes on US radars in Bahrain and more mined tankers near Hormuz",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- The IRGC says it hit two US Patriot radars at the Riffa and Awali bases in Bahrain with missiles and drones late on Saturday 21 November. It calls this retaliation for US drone incursions and a US strike on a radar site on Hengam Island.\n- Bahrain says it intercepted several projectiles and reported a fire at a civilian industrial compound. CENTCOM has not confirmed any damage. Iranian outlets gave different accounts of which bases were hit and how badly.\n- Iran's Army Navy says two more \"violating\" tankers hit mines and caught fire east of the strait. It says they had switched off their navigation systems. The IRGC also claims it shot down its 20th US MQ-1C drone. Neither claim has been independently confirmed. The regional Joint Maritime Information Centre counted seven tankers struck since 16 November but called the Iranian mine claims unconfirmed.\n- Tehran's message is split. Deputy FM Gharibabadi calls the US blockade \"an act of war\". FM Araghchi calls it \"totally unlawful\" but hopes it can end through a \"rational\" approach. Araghchi also says the strait stays shut until Iran's demands are met.\n- Iran International and Fox report that Trump is inclined to resume strikes after the new year if there is no deal. Trump also warned that ships trying to run the blockade will be sunk.",
+      "why_australia": "Australia imports most of its refined fuel from Asian refineries that rely on Gulf crude, so a long Hormuz closure shows up in Australian fuel prices and stockholdings. Any renewed US campaign in early 2027 could bring requests for ADF contributions to a Hormuz coalition. It would also draw US naval and air assets away from the Indo-Pacific, which the Lowy index already links to the decline in US standing in Asia.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "IRNA and Mehr cast the Bahrain strike as a measured response to \"continued US aggression\". IRGC chief Vahidi calls Iran's airspace a \"red line\". On the mining, IRNA calls the tankers \"violating\" vessels and blames their owners, which presents the mines as lawful enforcement of a restricted zone. Officials talk of a \"post-American world\" and a \"defeated\" US. Beijing runs the claims straight: Xinhua and CGTN publish \"IRGC says\" reports with no Bahraini or US response and no Chinese comment. People's Daily gave more space to Araghchi's softer line on talks, which fits China's interest in reopening the shipping lane.",
+      "angle": "Tehran pairs strikes with Araghchi's \"rational approach\" line. Is this a coherent coercive bargaining strategy, or a sign of factional splits under Mojtaba Khamenei? And how should Canberra prepare for a possible renewed US campaign after the new year?",
+      "sources": [
+        {"label": "Al Jazeera, 22 Nov 2026", "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf"},
+        {"label": "IRNA, 22 Nov 2026", "url": "https://en.irna.ir/news/86328844/IRGC-hits-two-US-patriot-radar-systems-in-Bahrain"},
+        {"label": "IRNA, 23 Nov 2026", "url": "https://en.irna.ir/news/86329579/Two-more-violating-oil-tankers-catch-fire-in-Strait-of-Hormuz"},
+        {"label": "Mehr News, 22 Nov 2026", "url": "https://en.mehrnews.com/news/249592/Iran-ready-for-any-scenario-deputy-FM"},
+        {"label": "Iran International live blog, 21 Nov 2026", "url": "https://www.iranintl.com/en/liveblog/202611214578"},
+        {"label": "CGTN, 22 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-22/IRGC-targets-US-radars-in-Bahrain-as-Trump-seeks-permanent-deal--1SgRClAT5x6/p.html"}
+      ]
+    },
+    {
+      "title": "Marles rejects US budget office warning that AUKUS will shrink the US submarine fleet",
+      "region": "AUSTRALIA / ALLIANCE",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- A US Congressional Budget Office (CBO) report released this month says selling Virginia-class submarines to Australia could shrink the US Navy's attack submarine fleet, with effects that could last until 2060.\n- On 22 November Defence Minister Richard Marles said the assessment was wrong. He said AUKUS is \"very much happening\", that US production rates are rising, and that he expects many more such reports over the next decade.\n- Marles accepted that the US build rate, along with sustainment and maintenance, is critical to delivering Australia's first Virginia-class boat in the early 2030s.\n- Australia has committed A$368 billion over three decades. The CBO had not commented on Marles's remarks at the time of reporting.",
+      "why_australia": "The core AUKUS risk is political, not technical. The US Navy is short of boats, and a future president must certify that a transfer won't harm US capability. Each official US analysis that finds a fleet shortfall strengthens the case in Washington for delaying or keeping boats. That would leave Australia with a capability gap after the Collins class retires.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "We found no Chinese foreign ministry or state media statement on the CBO report or Marles's reply in this period. Iran's Tasnim did run the story. Beijing's tone towards Canberra is warm after Albanese's visit. China Daily headlined \"Stronger mutual trust\", and Xi spoke of a \"comprehensive turnaround\". On 21 November, People's Daily gave prominence to a Japanese petition against nuclear-powered submarines. That gives Beijing a ready-made non-proliferation frame it could turn on AUKUS without hurting the thaw with Canberra.",
+      "angle": "Beijing is silent on AUKUS while praising the bilateral thaw, and Washington's own agencies are doing the critique. Is Beijing deliberately letting the alliance argue with itself?",
+      "sources": [
+        {"label": "Japan Times (Reuters), 22 Nov 2026", "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/politics/australia-criticizes-us-aukus-comments/"},
+        {"label": "ABC News, 22 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-22/federal-politics-richard-marles-aukus-submarines-ai-datacentres/107413880"},
+        {"label": "Saudi Gazette (AFP), 22 Nov 2026", "url": "https://saudigazette.com.sa/article/666435/world/australia-dismisses-concerns-aukus-submarine-deal-could-weaken-us-navy"},
+        {"label": "China Daily, 21 Nov 2026", "url": "https://chinadaily.com.cn/a/202611/21/WS6b00d426e4b03ebf8519dc91.html"},
+        {"label": "Tasnim, 22 Nov 2026", "url": "https://www.tasnimnews.ir/en/news/2026/11/22/3755136/australia-rejects-us-report-warning-aukus-submarine-deal-could-weaken-american-navy"}
+      ]
+    },
+    {
+      "title": "Lowy index: US lead over China in Asia at record low, Australia slips to sixth",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- The Lowy Institute's 2026 Asia Power Index, released on 22 November, gives the US 78.9 points and China 73.6. The 5.3-point gap is the narrowest since the index began in 2018, down from 6.8 in 2025.\n- Authors Hunter Marston and Jack Sato say the narrowing divide \"owes more to Washington's missteps\" than to Chinese gains. The report links the US decline to the Iran war that began in February.\n- The US–China gap in military capability is the narrowest in the index's history. Reports put the US lead at just over 15 points.\n- The top five are the US, China, India, Japan and Russia. Australia slipped one place to sixth, and its overall score dipped slightly.",
+      "why_australia": "Australian strategy rests on the US staying the region's leading power and on balancing coalitions with Japan, India and Southeast Asia. A shrinking US margin, driven by distraction in the Middle East, makes those middle-power partnerships more important and raises the stakes of AUKUS delivery. Australia's slip to sixth also cuts against the government's claim to be increasing its regional weight.",
+      "lens_actor": "Tehran, Moscow and Beijing",
+      "state_media_framing": "In this period we found no Chinese state media coverage of the Lowy index, though SCMP led on Washington's \"missteps\". The finding fits lines already running elsewhere. Iranian officials push a \"post-American world\" and call the US \"a defeated country\". Rybar says Western leadership has never been \"as rotten\". Global Times calls US chip-supremacy talk \"too narcissistic\". Expect adversary outlets to cite an Australian think tank as independent proof of US decline.",
+      "angle": "The index measures relative power in Asia, yet the biggest driver this year was a war in the Gulf. What does that say about how far US distraction elsewhere, rather than the PLA build-up, shapes Australia's strategic environment?",
+      "sources": [
+        {"label": "ABC News, 22 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-22/us-loses-influence-in-asia-as-china-gains-in-lowy-power-index/107411514"},
+        {"label": "SCMP, 22 Nov 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3375378/washingtons-missteps-narrow-us-lead-over-china-annual-asia-power-ranking"},
+        {"label": "The Leader (AAP), 22 Nov 2026", "url": "https://www.theleader.com.au/story/9396089/australia-falls-short-in-asia-as-us-power-declines/"},
+        {"label": "Press TV Telegram, 23 Nov 2026", "url": "https://t.me/presstv/215761"}
+      ]
+    },
+    {
+      "title": "Russian military cargo ship burns off Finland after drone strike, and a corvette is reportedly hit at Benghazi",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- On 21 November drones hit the Russian-flagged cargo ship Sparta II in international waters west of Gogland island in the Gulf of Finland. The ship is owned by Oboronlogistika, a Russian MoD logistics company, and was bound for Kaliningrad.\n- The ship burned for two days and drifted into Finnish waters. Its 16 crew were evacuated to a Russian vessel. On 22 November a Russian rescue ship began towing it out.\n- A Finnish military spokesman said Ukraine was \"quite possibly\" responsible. Ukraine has not claimed the attack. Finland also suspects a Russian helicopter violated its airspace during the rescue.\n- Eastern Libyan authorities suspect a drone caused an explosion on a Russian vessel at a Benghazi naval base. Rybar says it was probably the corvette Merkuriy. This is unconfirmed.\n- The strike follows the Ukrainian SBU's claimed hit on the corvette Naro-Fominsk in the same waters on 11 November.",
+      "why_australia": "Ukraine's long-range drone campaign is now reaching NATO members' waters and North Africa, which raises the risk of incidents that draw in the alliance. For Australia, this is a live example of cheap uncrewed systems threatening logistics shipping. It bears on how the ADF thinks about protecting sea lines of communication and about its own drone programs. It also tests European support for Ukraine, which Canberra backs.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS leads with the Finnish military pointing at Ukraine, which uses a NATO member's words to back Moscow's case. Rybar links the strike to a Kaliningrad air-raid alert, and TASS reports a US NATO reconnaissance aircraft circling Kaliningrad. Moscow is building a story of a European-enabled threat to the exclave. RT frames the UK deal to build Ukrainian drones as helping Kyiv strike \"Russian civilians\". Lavrov calls German and UK statements \"inadequate\". Meanwhile MoD Russia describes its own strikes on Ukrainian shipping as hits on vessels \"used in the interests of the AFU\" carrying \"dual-use cargo\".",
+      "angle": "Moscow condemns strikes on its MoD-owned cargo ship while justifying its own strikes on \"dual-use\" Ukrainian shipping. How does the law of naval warfare treat each case, and how could Russia use the Kaliningrad narrative to justify pressure on the Baltic states?",
+      "sources": [
+        {"label": "Al Jazeera, 22 Nov 2026", "url": "https://www.aljazeera.com/news/2026/11/22/russian-cargo-ship-still-on-fire-off-finland-after-drone-attack"},
+        {"label": "CNN, 21 Nov 2026", "url": "https://edition.cnn.com/2026/11/21/europe/russian-ship-fire-baltic-latam-intl"},
+        {"label": "The Moscow Times, 22 Nov 2026", "url": "https://www.themoscowtimes.com/2026/11/22/libyas-eastern-government-suspects-drone-attack-caused-explosion-on-russian-ship-at-benghazi-port-a94344"},
+        {"label": "TASS Telegram, 22 Nov 2026", "url": "https://t.me/tassagency_en/99442"},
+        {"label": "Rybar Telegram, 23 Nov 2026", "url": "https://t.me/rybar_in_english/35934"},
+        {"label": "RT, 23 Nov 2026", "url": "https://rt-english.com/news/649223-uk-produce-ukraine-drones/"}
+      ]
+    },
+    {
+      "title": "Beijing and Moscow keep selling the Shenzhen summit as a new great-power order",
+      "region": "GLOBAL",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- The first trilateral meeting of Xi, Putin and Trump took place in Shenzhen on 19 November, alongside APEC.\n- Independent analysts see little substance. A CFR expert roundup notes the joint statement left out Ukraine and Iran and did not advance the US–China trade truce, which expires in January. The main new item was a pledge to hold dialogue on nuclear risk reduction. RFE/RL called that language boilerplate. Most analysts rate Xi the main winner.\n- Trump posted the trilateral photo captioned \"Great Powers\" and called Putin \"My friend\". He also said US cities are \"embarrassing\" next to China's.\n- Friction continues despite the mood. The US FCC voted to bar Chinese carriers from directly accessing US phone numbers, and China's commerce ministry has demanded the US revoke the restrictions and vowed countermeasures.",
+      "why_australia": "Australia's strategy assumes the US will hold the line against a Chinese-led order in Asia. Imagery of a US–China–Russia \"Big Three\" deciding things over the heads of allies feeds fears of a deal struck without Canberra or Tokyo in the room, whether on Taiwan, trade or Ukraine. Albanese was in Shenzhen for APEC the same week, which complicates how Canberra presents its own thaw with Beijing.",
+      "lens_actor": "Beijing and Moscow",
+      "state_media_framing": "Beijing uses calm, institutional language. People's Daily stresses the \"shared responsibilities of major countries\" and calls the summit \"historic for world stability, peace\". CGTN experts call it a \"new path to global stability\", and a Global Times editorial says \"the world is talking about Shenzhen\". Moscow is blunter. Lukyanov in RT calls it a \"new Big Three\" with Western Europe \"outside the room\". TASS draws on Western voices: Jeffrey Sachs says the leaders laid the \"foundation for reforming the UN\". Both amplify Trump's own praise as validation.",
+      "angle": "Beijing presents itself as the convener of the great powers, Moscow celebrates Europe's exclusion, and the US president is happy with the photo. What does a \"concert of great powers\" story mean for US allies like Australia, whose security depends on not being left out of the room?",
+      "sources": [
+        {"label": "CFR, Nov 2026", "url": "https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means"},
+        {"label": "RFE/RL, Nov 2026", "url": "https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html"},
+        {"label": "Meduza, 21 Nov 2026", "url": "https://meduza.io/en/feature/2026/11/21/this-was-no-yalta-how-the-world-s-press-read-the-trump-putin-xi-summit-in-china"},
+        {"label": "CGTN, 21 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-21/China-Russia-US-engagement-opens-new-path-to-global-stability-experts-1SfmNL0hO2A/p.html"},
+        {"label": "RT, 21 Nov 2026", "url": "https://rt-english.com/news/649195-fading-idea-of-west/"},
+        {"label": "SCMP, 22 Nov 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3375364/beijing-vows-defend-interests-us-bars-chinese-telecoms-accessing-phone-numbers"}
+      ]
+    },
+    {
+      "title": "Wong to frame AI as a national security challenge days after agreeing an AI dialogue with Beijing",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Foreign Minister Penny Wong is due to make a major statement to parliament this week, titled \"Securing Australia's Future in a Changing World\". Reports say it will raise AI to a major foreign policy and national security challenge.\n- Previews say she will warn that foreign actors use AI to disrupt democracies, citing Iranian and Russian deepfakes and spoof articles. They also point to ASIO concerns about foreign interference in building AI data centres. Australia will argue it can help shape global AI norms.\n- At the 11th Annual Leaders' Meeting in Beijing on 20 November, Australia and China agreed to set up a bilateral dialogue on AI. They also named 2027 the China–Australia Year of Tourism.\n- Critics note the national AI safety institute has only $29.9 million over four years.",
+      "why_australia": "Canberra is trying to treat AI as a threat vector and as a field for diplomacy at the same time, including with China, a leading AI power and a known interference actor. The data-centre angle links AI to critical infrastructure and foreign investment screening. These are the same tools Australia used against Huawei in 2018.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "We found no Chinese statement on Wong's coming speech. Beijing frames the leaders' meeting warmly. China Daily headlined \"Stronger mutual trust\", and Premier Li pledged to expand trade's scale. CGTN published the joint outcomes statement in full. Wong's previews name Iran and Russia, not China, as AI interference actors. That fits Canberra's care not to disturb the thaw. Separately, Global Times pushes China's AI and robotics growth and mocks US tech \"narcissism\".",
+      "angle": "Can Australia credibly run an AI dialogue with Beijing while treating AI-enabled interference as a national security threat? Is leaving China out of the threat examples prudent stabilisation or strategic ambiguity?",
+      "sources": [
+        {"label": "ABC News, 22 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-22/federal-politics-penny-wong-foreign-policy-ai-threat/107414236"},
+        {"label": "Canberra Times (AAP), 22 Nov 2026", "url": "https://www.canberratimes.com.au/story/9396090/australia-pushes-to-shape-ai-in-foreign-policy-shift/"},
+        {"label": "ABC News, 21 Nov 2026", "url": "https://abc.net.au/news/2026-11-21/australia-strikes-deal-on-ai-talks-with-china-after-apec/107411592"},
+        {"label": "CGTN, 21 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-21/Statement-on-joint-outcomes-of-China-Australia-annual-leaders-meeting-1Sf7BI2Vz8I/p.html"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "24 NOV", "what": "Penny Wong's ministerial statement on AI and national security in federal parliament. Watch whether China is named and how Beijing responds."},
+    {"when": "ONGOING", "what": "Hormuz: whether Iran sends its reported tanker convoy to test the US blockade, whether CENTCOM confirms or denies damage in Bahrain, and further mine strikes."},
+    {"when": "JAN 2027", "what": "US–China trade truce expires. Also watch Trump's reported inclination to resume strikes on Iran after the new year if no deal is reached."},
+    {"when": "ONGOING", "what": "Baltic: towing and investigation of the Sparta II, any formal Russian claim against Lithuania or other NATO states, and Russian moves around Kaliningrad."},
+    {"when": "ONGOING", "what": "North Korea–Russia: reports that Kim Jong Un personally received the new Russian ambassador's credentials, said to be the first such ceremony in over 30 years (unconfirmed)."},
+    {"when": "COMING DAYS", "what": "Shenzhou-24 crewed launch. Also watch Chinese reaction to the Lowy Asia Power Index and to the AUKUS fleet-impact debate."}
+  ]
+}

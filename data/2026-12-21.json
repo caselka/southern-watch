@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-21",
+  "bluf": [
+    "**Iran's IRGC says two more tankers hit mines near Hormuz, and senior commanders now threaten US warships and US interests \"beyond West Asia\" over the US blockade.** Tankers were also struck by drones off Basra, and a car bomb near Tehran killed two men. Iran calls the blast an assassination; officials say the cause is still under investigation. For fuel-dependent Australia, the Gulf shipping war is widening, not easing.",
+    "**Home Affairs has taken some online forms and portals offline after a cyber incident affecting \"non-core\" services.** Nobody has been named as responsible. It adds to a December run of more than 60 Australian cyber incidents, which the government says it is investigating for links to criminal groups.",
+    "**Beijing and Pyongyang are both attacking Japan's new security documents as \"neo-militarism\", with a focus on nuclear-powered submarines.** Beijing and Moscow are also amplifying Trump's threats to South Korea and his \"Made in China\" remark on Taiwan's chips as proof that US allies cannot rely on Washington."
+  ],
+  "stories": [
+    {
+      "title": "Iran claims more tanker mine strikes and threatens US forces as blockade standoff widens",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- The IRGC Navy says two tankers on \"unauthorised routes\" hit naval mines and caught fire west of the Strait of Hormuz, one of them north of Ghannam Island. Iranian outlets give different times (Saturday afternoon or Sunday evening). Vessel names and casualties are not independently confirmed.\n- Reuters, citing security sources, reported that two tankers carrying out a ship-to-ship transfer were hit by drones near Basra, Iraq. UKMTO separately reported a tanker attacked about 22.5 nautical miles south of Al-Faw.\n- US Central Command rejects the IRGC's mine claims and says the main shipping lanes were cleared of mines earlier this year. It has not denied that ships are being hit. An AFP review last week found no incident report of a mine strike among about 200 attacks.\n- Iranian commanders are escalating their rhetoric against the US naval blockade of Iranian ports. The army spokesman says Iran can hit US interests \"beyond West Asia\". The IRGC deputy chief says US warships are \"highly vulnerable\". The chief of staff says almost all weapons used in the war have been replaced. President Pezeshkian says Iran will export oil by \"alternative routes\" if sea lanes are blocked.\n- On 20 December a car exploded in Safadasht, about 20 km west of Tehran, killing two men. Tasnim and Mehr call it a \"targeted assassination\" of a specialist and his driver. IRNA says the cause is unknown, a local governor says one victim owned a private company, and the victim's identity is disputed. Nobody has claimed it, and the IDF denies involvement.",
+      "why_australia": "Australia imports about 80% of its refined fuel, almost all through Asian refineries that depend on Gulf crude, and holds only weeks of cover. Strikes that now reach Iraqi waters raise insurance and freight costs further, and those costs pass through to Australian bowsers and farm inputs (WA growers are already worried about diesel and fertiliser supply). Iranian threats against US warships also raise the risk for any ADF personnel embedded with US or coalition naval forces in the region.",
+      "lens_actor": "Tehran",
+      "state_media_framing": "Tehran presents the mine strikes as lawful traffic management, not attacks. IRNA and Press TV call the ships \"violating\" tankers on \"unauthorised routes\", which puts the blame on shipowners. Military statements are written as deterrence: Iran can hit US interests \"beyond West Asia\", and US warships are \"highly vulnerable\". Officials also cast the US as defeated: Tehran Times quotes an official saying war \"defeat deepens Trump's discredit\". On the car bomb, Tasnim says the specialist was \"assassinated and martyred\", but IRNA is more cautious, saying the cause \"remains unknown\". State media have not yet formally blamed Israel.",
+      "angle": "If Iran's mine claims are mostly false, as CENTCOM and AFP say, what is the narrative for? Consider whether \"mines on unauthorised routes\" is a legal-sounding way to claim sovereignty-style control over Hormuz without admitting to missile and drone strikes on merchant ships.",
+      "sources": [
+        {"label": "IRNA, 20 Dec 2026", "url": "https://en.irna.ir/news/86355492/Two-more-oil-tankers-hit-mines-west-of-Strait-of-Hormuz-IRGC"},
+        {"label": "Mehr, 20 Dec 2026", "url": "https://en.mehrnews.com/news/250250/Two-tankers-explode-off-Iraqi-Basra-shores"},
+        {"label": "Mehr, 20 Dec 2026", "url": "https://en.mehrnews.com/news/250252/Iran-can-target-US-interests-beyond-West-Asia"},
+        {"label": "ABC News, 21 Dec 2026", "url": "https://abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346"},
+        {"label": "Al Jazeera, 18 Dec 2026", "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"},
+        {"label": "Tehran Times, 20 Dec 2026", "url": "https://www.tehrantimes.com/news/533373/Iran-war-defeat-deepens-Trump-s-discredit-Iranian-official-says"}
+      ]
+    },
+    {
+      "title": "Home Affairs pulls online portals after cyber incident",
+      "region": "AUSTRALIA",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- On Sunday 20 December, the Department of Home Affairs said it is responding to a cyber incident affecting \"a limited number of non-core online services\".\n- As a precaution, it has taken some forms and portals offline while it investigates. It says alternative arrangements are in place \"where possible\".\n- The department describes the affected system as supporting \"a discrete business function\", separate from its core operational systems. It has not said which services are affected, whether visa or citizenship applications are involved, or how long the outage will last.\n- No one has been named as responsible, and there is no confirmation that personal data was accessed.\n- This follows a heavy run of attacks this month. ABC-based counts put it at more than 60 organisations since 3 December, and one industry list counts more than 90. The Woolworths attack is among them. The Prime Minister said last week the attacks are being investigated for links to criminal groups. ABC analysis argues the wave is a global problem, not one aimed only at Australia.",
+      "why_australia": "Home Affairs runs the border, immigration and citizenship, and until recently national cyber policy itself. Even an attack on \"non-core\" services damages public trust and shows how exposed government systems are during a sustained campaign. It also tests the cyber incident reporting and coordination arrangements under the 2023–2030 Cyber Security Strategy.",
+      "lens_actor": "Beijing and Moscow",
+      "state_media_framing": "We found no statement from Chinese, Russian, Iranian or North Korean state media on the Home Affairs incident. Taipei Times carried the story on its front page on 21 December, which suggests regional interest. Watch for two lines if attribution emerges. Beijing typically rejects \"groundless smears\" and points to US cyber operations. Moscow usually dismisses claims of Russian hacking as Western \"Russophobia\".",
+      "angle": "When a state is hit by a wave of attacks that are probably criminal, does it matter for policy whether the actors are state-directed? Consider how attribution, or deliberately withholding it, shapes deterrence and the public's demand for government action.",
+      "sources": [
+        {"label": "ABC News, 20 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"},
+        {"label": "ABC News, 21 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270"},
+        {"label": "Greek City Times, 20 Dec 2026", "url": "https://greekcitytimes.com/2026/12/20/home-affairs-cyber-attack-online-forms-offline/"},
+        {"label": "Taipei Times, 21 Dec 2026", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827"}
+      ]
+    },
+    {
+      "title": "Beijing and Pyongyang target Japan's new security documents and nuclear-sub study",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 18 December, PM Sanae Takaichi's cabinet approved revised versions of Japan's National Security Strategy, National Defense Strategy and Defense Buildup Plan.\n- The documents set defence spending at 66.3 trillion yen over the five years from FY2027, about 1.5 times the previous plan. Japan will study acquiring nuclear-powered submarines and decide during FY2027 (April 2027 to March 2028). The 2022 line that the three non-nuclear principles \"would not change\" has been dropped.\n- China's foreign ministry says it \"strongly deplores\" and opposes the documents. A spokesperson said on 19 December that Japan's remilitarisation \"must be resolutely thwarted\". Earlier, on 15 December, the defence ministry accused Tokyo of \"neo-militarism\".\n- CGTN, Global Times, Xinhua and People's Daily ran coordinated coverage over 19–21 December: Tokyo protests against nuclear submarines and tax rises, a CGTN poll, and claims of \"pushback at home and abroad\".\n- On 19 December, North Korea said nuclear-powered submarines would turn Japan into a \"war state\".",
+      "why_australia": "Japan is Australia's closest security partner after the US. Canberra is building Mogami-class frigates with Tokyo and wants deeper Japan–AUKUS Pillar II cooperation. Beijing is also using the exact objection to Japan's submarine study, nuclear propulsion for a non-nuclear-weapon state, that it has used against AUKUS since 2021. How the region responds to Japan will test how durable those arguments are against Australia.",
+      "lens_actor": "Beijing and Pyongyang",
+      "state_media_framing": "Beijing frames Japan's documents as a return to its wartime past, not a response to China's military growth. Xinhua says they \"expose neo-militarist ambitions\". The foreign ministry says remilitarisation \"must be resolutely thwarted\". CGTN gives heavy coverage to Japanese protesters chanting \"no nuclear-powered submarines\" and to \"weak historical reckoning\". Global Times links business ties to Tokyo \"correcting its mistakes\". Pyongyang says nuclear submarines would make Japan a \"war state\". Neither capital has yet named AUKUS directly in this round.",
+      "angle": "Beijing is running an anti-nuclear-submarine campaign against Japan without, so far, naming AUKUS. Is it holding back to avoid pushing Tokyo and Canberra closer together, or building a regional case that it can later turn on Australia?",
+      "sources": [
+        {"label": "SCMP, 18 Dec 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy"},
+        {"label": "Naval News, Dec 2026", "url": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/"},
+        {"label": "CGTN, 19 Dec 2026", "url": "https://news.cgtn.com/news/2026-12-19/Japan-s-security-overhaul-draws-fire-at-home-and-abroad-1T0cBDYdNnO/p.html"},
+        {"label": "Bastille Post, 19 Dec 2026", "url": "https://www.bastillepost.com/global/article/6471957-japans-remilitarization-attempt-must-be-resolutely-thwarted-chinese-fm-spokesperson"},
+        {"label": "The Defense Post, 16 Dec 2026", "url": "https://thedefensepost.com/2026/12/16/china-japan-neo-militarism/"},
+        {"label": "Arab News Japan, 19 Dec 2026", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1VVN25QZFQwaGdSLWlFY1FNa3RDMk5JNzlydVhvVzQwMno2S2J1cXRTNlRzbm9XaGh0Yjh1ek9pM1pmT3RPZ3U3WUE2ZGNpMTFoSkdtVWNHeTFaY2hTbmxER0d4TzVIbDdCb1lYT3MxY2ZVOW9DV1JkOTNDcy11SktQS1EwZ01JdnhRcS1YVVB6c2l4TzVPN1RhRmJSVzVSSTRydGVrZ0RELUxxdjNmbDdjdGI4RGRFT1E?oc=5"}
+      ]
+    },
+    {
+      "title": "Trump's troop threat to Seoul and \"Made in China\" chip remark feed the US-abandonment line",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 18 December at Mar-a-Lago, with South Korean President Lee Jae Myung present, Trump said the US could withdraw troops from South Korea unless Seoul pays more and deals with a \"$90 billion deficit\". He said: \"if we can't, we'll have to leave.\" Reports differ on troop numbers: Trump said 45,000, while the usual figure is about 28,500.\n- On Friday 19 December, Trump described Taiwan-made chips as \"made in China\". It came during debate over US export controls on advanced semiconductors. US policy acknowledges but does not endorse Beijing's position that Taiwan is part of China.\n- North Korea's party plenary opened on 18 December. KCNA says Kim Jong Un gave an \"important speech\" setting 2027 priorities, but it has not released any military or foreign-policy content. Trump has raised the prospect of meeting Kim in 2027.",
+      "why_australia": "Australia's strategy rests on US forward presence in Asia. Making troop presence in Korea depend on trade terms sets a precedent Canberra cannot ignore, given US Force Posture Initiatives in northern Australia and AUKUS cost-sharing. Loose US language on Taiwan's status also complicates Australia's own careful position on Taiwan, and it unsettles TSMC-dependent supply chains.",
+      "lens_actor": "Beijing and Moscow",
+      "state_media_framing": "Beijing and Moscow both present Trump's words as evidence that US commitments are transactional and reversible. A Global Times editorial argues the US is \"bound to abandon Taiwan\". It says the chip remark has \"rattled DPP authorities\". RT covers both the chip backlash and the threat to Seoul. Press TV argues US troops in Korea are now about China, not defending South Korea. Mehr adds a general lesson from Ukraine: great-power alliances rest on \"interest, not loyalty\". Taipei Times instead leads on Chinese election interference and travel curbs on tech staff.",
+      "angle": "Do Trump's transactional remarks actually weaken deterrence, or are they bargaining that allies have learned to discount? Consider which audience matters more for Australia's interests: Beijing's reading of US resolve or Seoul's and Taipei's.",
+      "sources": [
+        {"label": "Reuters via The Star, 19 Dec 2026", "url": "https://www.thestar.com.my/news/world/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"},
+        {"label": "CTV News, 18 Dec 2026", "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/"},
+        {"label": "Free Malaysia Today, 19 Dec 2026", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china"},
+        {"label": "Global Times, 21 Dec 2026", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SGpqekc4T24tYUVJQkJKejZjbWlObW1sUjdWSDAwVEphc09Cd09HNFQ2UVBaYmZueVZCbFB1WHRfWHVvZndzVkZUc0dPcUlnbWgxZzhzWEprc3N2Q0xHTlVn?oc=5"},
+        {"label": "RT, 20 Dec 2026", "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/"},
+        {"label": "Yonhap, 20 Dec 2026", "url": "https://en.yna.co.kr/view/AEN20261220000400315"}
+      ]
+    },
+    {
+      "title": "Ukraine hits Crimean Bridge again before holiday ceasefires; Moscow casts Europe as escalator",
+      "region": "EUROPE",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- Ukraine attacked the Crimean (Kerch) Bridge on 18 December and again overnight on 20 December. Crimea's Moscow-installed head, Sergei Aksyonov, says more than 200 drones and missiles were used on 20 December, and road and rail traffic was halted. Kyiv claims more than 20 hits on the rail section. The extent of damage is unconfirmed.\n- Russia's defence ministry claims 488 Ukrainian drones were downed overnight. It says it hit locomotives near Nikopol, dry-cargo ships bound for Odesa, and the Dnipro hydro plant overpass.\n- Three 48-hour ceasefires are planned: 24–26 December, 31 December–2 January and 6–8 January. Russia says it will extend them to the Black Sea. Peskov warns that the military will \"respond immediately\" to any violation.\n- In parallel, Moscow is pushing Kaliningrad escalation rhetoric. Peskov says Kaliningrad's \"hostile encirclement\" needs matching security measures. Pushilin, head of the occupied Donetsk region, says a blockade could mean war with nuclear-armed Russia. Russia's OSCE envoy says the risk of war in Europe is higher than during much of the Cold War.",
+      "why_australia": "Australia remains a major non-NATO contributor to Ukraine and has sanctions in force against Russia. The ceasefires test whether a US-brokered pause can hold, which affects the duration of the war and the pull on Western munitions stocks that the ADF also draws on. Russian pressure on the Baltic and Black Sea also keeps European partners focused at home, which limits their Indo-Pacific role.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS and the defence ministry present Russia as the victim and Europe as the escalator. Peskov says protecting Kaliningrad is not escalation against Europe. TASS uses The Guardian and NATO official Appathurai's call to \"prepare for war\" as evidence of Western militarisation. Russian coverage of the ceasefires puts the onus on Kyiv. Rybar casts the bridge strike as an attempt to destroy the \"railway passage\". TASS stresses that the Pope welcomed the truce, which presents Moscow as a peacemaker.",
+      "angle": "Moscow is agreeing to holiday ceasefires while sharpening its rhetoric on Kaliningrad. Is that a split between battlefield de-escalation and a new pressure campaign on NATO's Baltic flank, and what does it suggest about Russia's priorities for 2027?",
+      "sources": [
+        {"label": "Al Jazeera, 18 Dec 2026", "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"},
+        {"label": "The Moscow Times, 20 Dec 2026", "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"},
+        {"label": "ABC News, 21 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"},
+        {"label": "EWTN News, Dec 2026", "url": "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year"},
+        {"label": "TASS (Russian), 20 Dec 2026", "url": "https://t.me/tass_agency/411837"},
+        {"label": "TASS, 20 Dec 2026", "url": "https://t.me/tassagency_en/101940"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "21 DEC", "what": "Putin hosts informal CIS leaders' meeting in St Petersburg"},
+    {"when": "22 DEC", "what": "Iran's nationwide shutdown over electricity shortages (reported by Iran International); a test of domestic strain under blockade"},
+    {"when": "ONGOING", "what": "KCNA readout of Kim Jong Un's plenary speech: watch for nuclear, US and Japan lines for 2027"},
+    {"when": "ONGOING", "what": "Home Affairs updates on affected services, data exposure and any attribution"},
+    {"when": "24-26 DEC", "what": "First 48-hour Russia–Ukraine holiday ceasefire (then 31 Dec–2 Jan and 6–8 Jan), including the Black Sea"},
+    {"when": "ONGOING", "what": "Whether Beijing explicitly links its anti-nuclear-submarine campaign against Japan to AUKUS"},
+    {"when": "ONGOING", "what": "Israel's political crisis under PM Eisenkot and any shift away from an Iran regime-change goal before talks with Trump"}
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-28",
+  "bluf": [
+    "**The Gulf war now reaches European contractors and is drawing more US firepower.** Italy and Kuwait blame Iran for the drone strike that killed two Rheinmetall Italia technicians. Tehran denies it and calls it a \"false flag\". The IRGC says another \"violating\" tanker hit a mine near Hormuz, and Trump has sent an extra carrier.",
+    "**China landed main battle tanks at Cambodia's Ream base from an amphibious ship, the first time it has delivered tanks overseas this way.** The Golden Dragon drills run to 9 December. On the same day, Canberra sanctioned two men it says directed the 2024 Sydney and Melbourne arson attacks for the IRGC.",
+    "**Nuclear signalling is rising on two fronts that touch Australia.** Kim Jong Un has ordered more tactical nuclear weapons. Putin commissioned the Tsirkon-armed submarine *Perm*, reportedly bound for the Pacific Fleet. Ukraine claims Pyongyang has paused arms deliveries to Moscow, while Russian state media shows only friendship."
+  ],
+  "stories": [
+    {
+      "title": "Kuwait strike kills two Italians; Iran claims new Hormuz mine hit as US sends another carrier",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- On 26 November a drone strike on a Kuwaiti military air-defence detection station killed two Italian technicians working for Rheinmetall Italia. Italian Foreign Minister Tajani said the drones were Iranian. Kuwait's defence ministry blamed \"Iranian aggression\". **Who launched the drones has not been independently verified.**\n- Iran's armed forces, its embassy in Rome and FM Araghchi all deny any role. Araghchi offered Kuwait a joint investigation. Italian PM Meloni and EU chief von der Leyen called for more pressure on Tehran.\n- On 27 November the IRGC Navy said a \"violating\" tanker hit mines and exploded north of Oman's Ghanam Island while using an \"unauthorised\" route. It warned of heavier losses if ships keep doing this. **The ship is unnamed and the claim is unconfirmed.** The US has previously said the southern lanes are mine-free.\n- The IRGC also says warning fire turned a US F-16 away from Iranian airspace. The Army Navy commander says two Iranian tankers were \"recovered\" from US forces. Both claims are unconfirmed.\n- Trump says he has sent an additional carrier, reported as USS Abraham Lincoln, and that \"victory\" is at hand. TASS, citing Fox News, says he is leaning towards resuming strikes after the New Year if there is no deal (unconfirmed).",
+      "why_australia": "Hormuz closure keeps pressure on Australia's imported fuel supply and prices. Gulf states are hosting Western defence contractors, so Western civilians are now targets. A larger US carrier presence in the Gulf means fewer US naval assets in the Indo-Pacific. Any resumed US strikes on Iran would raise questions about ADF support roles.",
+      "lens_actor": "Tehran and Moscow",
+      "state_media_framing": "Tehran says the Kuwait strike is a set-up. Araghchi called it \"suspicious\" and \"a precooked recipe for war\". The military calls the accusations a US-Israeli false-flag campaign. The Rome embassy warns against attempts to draw Europe into the war. On Hormuz, IRNA and Press TV call the ship \"violating\", which puts the blame on the vessel. Leader's adviser Mokhber says Hormuz will not reopen while the blockade stays. Moscow amplified the denial: RT headlined Iran pointing at the US and Israel. TASS spread an Iranian academic's claim that Ukraine staged a false flag.",
+      "angle": "Moscow is pinning an Iranian liability on Kyiv. Does this show a coordinated Russia–Iran information effort aimed at Europe, and what does it mean for European unity on Iran sanctions?",
+      "sources": [
+        {"label": "ABC News, 27 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996"},
+        {"label": "CNN, 26 Nov 2026", "url": "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl"},
+        {"label": "IRNA, 27 Nov 2026", "url": "https://en.irna.ir/news/86333992/Oil-tanker-hits-mine-in-south-of-Strait-of-Hormuz"},
+        {"label": "Iran International, 27 Nov 2026", "url": "https://www.iranintl.com/en/202611270476"},
+        {"label": "Mehr News, 27 Nov 2026", "url": "https://en.mehrnews.com/news/249724/Iran-FM-rejects-role-in-suspicious-drone-attack-in-Kuwait"},
+        {"label": "TASS (Telegram), 26 Nov 2026", "url": "https://t.me/tassagency_en/99838"}
+      ]
+    },
+    {
+      "title": "PLA lands main battle tanks at Cambodia's Ream base for Golden Dragon 2026",
+      "region": "SOUTHEAST ASIA",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- The Type 071 amphibious transport dock *Kunlunshan* carried Type 96A main battle tanks to Ream Port for the China–Cambodia Golden Dragon 2026 exercise. SCMP says it is the first time China has sent main battle tanks overseas by amphibious ship. China previously moved tanks to overseas exercises by rail.\n- Global Times calls it a \"rare\" publicly documented case rather than a clear first. It notes the Type 071 has carried lighter amphibious vehicles abroad before.\n- The drills began on 25 November and run to 9 December across several sites, including Ream and Sihanoukville International Airport. Chinese army, navy, air force and logistics units are taking part.\n- China helped finance the Ream expansion, which includes the China–Cambodia Joint Support and Training Center. Phnom Penh and Beijing deny that Ream is a Chinese base.\n- In the same period, four PLA Y-20 transports flew to Brunei for an ADMM-Plus peacekeeping exercise that China co-hosts.",
+      "why_australia": "Ream sits on the Gulf of Thailand, close to the sea lanes that link Australia to Northeast Asia. This exercise shows the PLA practising how to project heavy ground forces through a Southeast Asian port it helped build. That is the kind of access Canberra has worried about since 2019. It also adds weight to the Defence Strategic Review's focus on northern approaches and the South China Sea.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Global Times presents the drill as routine partnership and capability. It says Type 96A tanks made a \"rare appearance\" and that the drills test the joint training center. Chinese outlets do not use the word \"base\". Beijing's wider line this week is that other countries' regional defence ties are the destabilising factor. The Defence Ministry said Japan's South China Sea presence is \"undermining regional peace and stability\". A Chinese think tank calls US use of Subic Bay an \"unbranded military base\".",
+      "angle": "Beijing calls Ream a training centre while criticising US access to Subic Bay. Is that a double standard Canberra can use in its Southeast Asian diplomacy, or does it describe a regional norm of \"unbranded\" access that suits everyone?",
+      "sources": [
+        {"label": "SCMP, 27 Nov 2026", "url": "https://www.scmp.com/news/china/military/article/3376007/china-cambodia-drills-type-071-warship-offloads-tanks-overseas-first-time"},
+        {"label": "Global Times, Nov 2026", "url": "https://www.globaltimes.cn/page/202611/1375046.shtml"},
+        {"label": "Global Times, Nov 2026", "url": "https://www.globaltimes.cn/page/202611/1374972.shtml"},
+        {"label": "CGTN, 27 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-27/China-and-Brunei-to-Co-host-Peacekeeping-Field-Training-Exercise-1SpelLgJvby/p.html"},
+        {"label": "SCMP, Nov 2026", "url": "https://www.scmp.com/news/china/military/article/3375855/us-reviving-subic-bay-philippines-unbranded-military-base"}
+      ]
+    },
+    {
+      "title": "Canberra sanctions two men it says directed IRGC-backed arson attacks in Sydney and Melbourne",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 27 November Foreign Minister Penny Wong imposed counter-terrorism financing sanctions on Zohair Hassib and Kazem Hamad. Some outlets spell the names Zuhair Haseeb and Kazem Hamad.\n- The government assesses that the two men used chains of proxies to organise the 2024 arson attacks on Lewis Continental Kitchen in Sydney and the Adass Israel Synagogue in Melbourne for Iran's IRGC.\n- It is now a crime to deal with their assets or give them funds. Wong said the aim is to cut the IRGC's ability to recruit, plan and carry out attacks in Australia.\n- This adds to the August 2025 steps: expelling Iran's ambassador and three officials, suspending embassy operations in Tehran and listing the IRGC as a state sponsor of terrorism.",
+      "why_australia": "This is Canberra naming people it says organised state-directed violence on Australian soil. The proxy-chain method, using local criminals with no Iranian background, matches what an IISS report describes in Europe, where Iranian incidents rose to about 12 a month after the war began. The sanctions are mostly symbolic financially, but they set a precedent for attribution.",
+      "lens_actor": "Tehran",
+      "state_media_framing": "We found no response from Iranian state media (IRNA, Press TV, Mehr, Tehran Times) to the new sanctions. In 2025 Tehran rejected the original ASIO attribution. Its current messaging centres on denying the Kuwait strike and on grievance over the Minab school strike, which it says it will \"neither forgive nor forget\".",
+      "angle": "Can targeted sanctions on hard-to-reach proxy organisers deter state-directed attacks, or are they mainly a signal to allies and the domestic audience? Compare them with the UK and European responses to similar Iranian operations.",
+      "sources": [
+        {"label": "Foreign Minister media release, 27 Nov 2026", "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/further-action-against-irans-irgc-attacks-australia"},
+        {"label": "ABC News, 27 Nov 2026", "url": "https://www.abc.net.au/news/2026-11-27/two-men-sanctioned-over-iran-backed-antisemitic-arson-attacks/107435226"},
+        {"label": "Times of Israel, 27 Nov 2026", "url": "https://www.timesofisrael.com/australia-sanctions-2-alleged-iran-operatives-over-antisemitic-arson-attacks/"},
+        {"label": "Iran International, 27 Nov 2026", "url": "https://www.iranintl.com/en/202611270083"}
+      ]
+    },
+    {
+      "title": "Kim orders more tactical nukes as Kyiv claims Pyongyang has paused arms supplies to Russia",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- KCNA reported on 26 November that Kim Jong Un toured nuclear facilities, praised warhead production and ordered tactical nuclear weapons to be used \"in diverse areas\". Reuters says photos appeared to show gas centrifuges and standardised Hwasan-31 warheads. This is his fourth such visit since September 2024. Seoul's Defence Ministry said it takes the statement seriously.\n- Pyongyang expelled the head of the Swiss diplomatic office on 25 November and is moving to close it.\n- Ukraine's military intelligence (HUR) says North Korea has suspended KN-23 missile and shell deliveries, barred Russian military transport flights, and delayed Moscow's request to grow its contingent from about 8,500 to 50,000 troops. HUR says the trigger was a Russian deputy foreign minister offering to help ease inter-Korean tensions. **This is a one-sided claim. Moscow and Pyongyang have not confirmed any rift.**\n- On 27 November, Kim and his wife attended a Pyongyang concert by Russian singer Larisa Dolina. It coincided with a session of the bilateral intergovernmental commission. TASS reports talks on Moscow–Wonsan flights.",
+      "why_australia": "A bigger and more varied tactical nuclear arsenal raises the stakes of any Korean crisis for US forces and allies, including Australia under ANZUS and through UN Command. A real Pyongyang–Moscow rift would cut Russia's missile supply for Ukraine. ASPI has argued Canberra should do more to strengthen US extended deterrence.",
+      "lens_actor": "Pyongyang and Moscow",
+      "state_media_framing": "KCNA frames the build-up as a necessary answer to US and allied \"nuclear threats\". Russia's PravdaReport calls the arsenal an \"irreversible reality\" forced by Washington. On the claimed rift, Russian state outlets give no comment and instead show cultural warmth: TASS on the Dolina concert and the Wonsan flights. Rybar dismisses reports of strain as Ukrainian and Western wishful thinking. We found no KCNA statement on the HUR claim.",
+      "angle": "If Pyongyang did pause supplies over Moscow's inter-Korean offer, it would show Kim protecting his independence from Moscow too. What would that mean for Russia's value as a patron, and for China's role?",
+      "sources": [
+        {"label": "CNN, 25 Nov 2026", "url": "https://www.cnn.com/2026/11/25/asia/north-korea-nuclear-weapons-latam-intl"},
+        {"label": "Korea Times, 26 Nov 2026", "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261126/nk-leader-stresses-use-of-tactical-nukes-in-diverse-areas"},
+        {"label": "Meduza, 27 Nov 2026", "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia"},
+        {"label": "Japan Times, 27 Nov 2026", "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/ukraine-north-korea-missiles/"},
+        {"label": "Meduza, 27 Nov 2026", "url": "https://meduza.io/en/feature/2026/11/27/russian-pop-singer-performs-in-north-korea-with-kim-jong-un-in-the-audience"},
+        {"label": "Rybar (Telegram), 27 Nov 2026", "url": "https://t.me/rybar_in_english/36031"}
+      ]
+    },
+    {
+      "title": "Putin commissions Tsirkon-armed submarine Perm, reportedly bound for the Pacific Fleet",
+      "region": "EUROPE / INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 27 November Putin raised the naval flag on the Yasen-M nuclear-powered cruise-missile submarine *Perm* at Sevmash, Severodvinsk. It is the first submarine permanently armed with Tsirkon hypersonic missiles. MoD Russia's English channel called it a \"ballistic missile submarine\", but the Yasen-M is a cruise-missile class.\n- The Barents Observer reports *Perm* is expected to join the Pacific Fleet.\n- TASS reports two Borei-A, five Yasen-M and four diesel-electric submarines are under construction. Putin said the Navy must be able to counter \"enemy naval groups\" and praised the Tsirkon's accuracy.\n- Putin signed a new Arctic development and national security strategy on 27 November.\n- Separately, Finance Minister Siluanov says Russia will raise duties on seafood from \"unfriendly\" countries, which include Australia, to 35%.",
+      "why_australia": "Another Tsirkon-armed boat in the Pacific Fleet adds a long-range anti-ship threat in waters where the RAN and US carrier groups operate. It also makes it more likely that Russian and Chinese submarine activity will overlap in the North Pacific. Russia is building SSNs at pace while AUKUS faces criticism over timelines and cost. The seafood duty is a minor trade irritant.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "Moscow presents the triad as a shield against a hostile West. Peskov said Russia lives in a \"very hostile environment\" and the triad is a \"reliable guarantee\" of security. TASS quotes Putin saying Tsirkon has \"confirmed its strike power, high accuracy\". The MFA pushed a Medvedev article on sovereignty and nuclear weapons. Zakharova dismissed Western claims that Russia plans to put a nuclear warhead in space.",
+      "angle": "Russia's Pacific submarine force is growing as China's navy expands. Should Australian planning treat Russia as a separate Indo-Pacific factor or only as part of a China–Russia problem? Note that the two militaries held a strategic consultation by video on 27 November.",
+      "sources": [
+        {"label": "Barents Observer, 27 Nov 2026", "url": "https://www.thebarentsobserver.com/security/putin-attends-flagraising-ceremony-for-nuclearpowered-submarine-perm-in-severodvinsk/462908"},
+        {"label": "TASS, 27 Nov 2026", "url": "https://tass.com/politics/2226119"},
+        {"label": "TASS (Telegram), 27 Nov 2026", "url": "https://t.me/tassagency_en/99906"},
+        {"label": "Meduza, 27 Nov 2026", "url": "https://meduza.io/en/news/2026/11/27/russia-to-impose-35-duties-on-seafood-from-unfriendly-countries"},
+        {"label": "CGTN, 27 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-27/Chinese-Russian-militaries-hold-strategic-consultation-via-video-link-1SpayxzgZWM/p.html"}
+      ]
+    },
+    {
+      "title": "Beijing presses Japan on all fronts as Taiwan votes and AUKUS critics multiply",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- China's Defence Ministry said on 26 November that Japan's growing South China Sea presence and defence ties with regional states undermine peace. The Foreign Ministry lodged \"solemn representations\" over Diaoyu/Senkaku waters, where it says the China Coast Guard took \"lawful control measures\". Global Times asks whether Japan's long-range missiles in Hokkaido are aimed at both China and Russia.\n- State media also ran a coordinated history campaign over chemical weapons Japan abandoned in China during the war. Tokyo says Takaichi was snubbed at APEC in Shenzhen. Beijing says it gave all participants appropriate protocol.\n- Taiwan holds local elections and a referendum on ending its nuclear-free policy today, 28 November. In 2022 the KMT won 14 of the 22 county and city chief posts. Taipei Times reports Chinese drills testing landing tactics. **Results were not in at the time of writing.**\n- On AUKUS, ASPI argues that two of the government's reasons for SSNs, deterrence and trade protection, \"have holes in them\". Lowy draws a 1930s comparison with officers who were sidelined but proved right. Marles criticised a US CBO report that said AUKUS would cut US attack-submarine numbers.",
+      "why_australia": "Japan is Australia's closest security partner after the US. Beijing's campaign targets exactly the Japanese moves Canberra welcomes: longer-range strike and South China Sea presence with partners such as the Philippines. Taiwan's result will shape Beijing's 2028 calculations. Doubts about AUKUS at home and in the US Congress give Beijing material to argue Australia is overcommitted.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "Xinhua quotes a spokesperson saying Japan \"disrupts peace, tranquility in Asia-Pacific\". People's Daily gave space to a Japanese rally against Takaichi's nuclear policy. Global Times calls Taiwan's 1,320 \"suicide boats\" a sign of DPP \"desperation\". On AUKUS, a Global Times column by Chen Hong says Australia's dependence is \"the starkest and most stinging irony of AUKUS\". Xinhua highlighted the UK spending £8 billion to keep its own submarines running.",
+      "angle": "Beijing is quoting Western critics, such as the CBO and UK budget strain, rather than inventing its own case against AUKUS. How should Australian policymakers respond to criticism that is partly true and also being used as a weapon?",
+      "sources": [
+        {"label": "CGTN, 27 Nov 2026", "url": "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/p.html"},
+        {"label": "Global Times, 24 Nov 2026", "url": "https://www.globaltimes.cn/page/202611/1374973.shtml"},
+        {"label": "ASPI Strategist, 27 Nov 2026", "url": "https://www.aspistrategist.org.au/more-details-please-the-case-for-australian-ssns-is-incomplete/"},
+        {"label": "Taipei Times, 28 Nov 2026", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868536"},
+        {"label": "Japan Times, 22 Nov 2026", "url": "https://www.japantimes.co.jp/news/2026/11/22/asia-pacific/politics/australia-criticizes-us-aukus-comments/"},
+        {"label": "Lowy Interpreter, 27 Nov 2026", "url": "https://www.lowyinstitute.org/the-interpreter/aukus-is-there-a-dickie-williams-in-the-building"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "28 NOV", "what": "Taiwan local elections and nuclear-power referendum results. Watch Beijing's Taiwan Affairs Office reaction."},
+    {"when": "1 DEC", "what": "Estonia closes its Narva border crossing with Russia. Philippine VP Sara Duterte's impeachment trial resumes."},
+    {"when": "2 DEC", "what": "Premier Li Qiang hosts a '1+10' dialogue in Xiamen with the heads of the IMF, World Bank, WTO, AIIB and others."},
+    {"when": "2 DEC (EXPECTED)", "what": "PNG parliament vote on ratifying Bougainville's independence referendum result (three-quarters majority required)."},
+    {"when": "TO 9 DEC", "what": "China–Cambodia Golden Dragon 2026 drills at Ream and Sihanoukville."},
+    {"when": "ONGOING", "what": "Indirect US–Iran talks. Hormuz closure and tanker mine claims. Reported US option to resume strikes after the New Year. New Zealand coalition talks after a hung result."}
+  ]
+}

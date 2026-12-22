@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-20",
+  "bluf": [
+    "**Iran says four more \"violating\" tankers hit mines in Hormuz on 19 December, but an AFP review of about 200 attacks found no evidence of mine strikes.** Shipping and insurance bodies say the damage comes from missiles and drones. Tehran's mine story shifts the blame onto shipowners. For Australia, which imports about 80% of its fuel, it signals that harassment of Gulf shipping is now routine.",
+    "**Romania's president says Russian drones launched from Crimea hit three merchant ships in Romanian waters.** A Russian deputy foreign minister also warned Lithuania, according to TASS, against any \"games\" over transit to Kaliningrad. Moscow is putting pressure on NATO's maritime flanks, and Russian milbloggers frame it as payback.",
+    "**In Asia, Beijing and Pyongyang are both attacking Japan's new defence strategy and its FY2027 decision on nuclear-powered submarines.** Beijing has also issued the PLA's first rules for exercises with foreign forces. At home, the Woolworths cyber attack has prompted calls for a national household-preparedness campaign."
+  ],
+  "stories": [
+    {
+      "title": "Iran claims four more tankers hit mines in Hormuz; AFP review finds no evidence of mines",
+      "region": "MIDDLE EAST",
+      "priority": true,
+      "confidence": "MODERATE",
+      "what_happened": "- The IRGC Navy says four tankers using \"unauthorised routes\" hit naval mines and caught fire in the eastern Strait of Hormuz on Saturday 19 December. Iran's regular Navy separately reported a second \"non-compliant\" tanker on fire. The IRGC warned shipowners of \"severe consequences\" for breaking Iran's rules and says it will step up surveillance of ship-to-ship oil transfers.\n- An AFP review published on 19 December examined incident reports for about 200 attacks since the war began on 28 February. None described a ship striking a mine. Intertanko, the Lloyd's Market Association and an Indian seafarers' union told AFP that ships reported missile and drone attacks. AFP counted more than 40 IRGC mine claims in three months.\n- US Central Command says no ship has ever hit a sea mine in the internationally recognised traffic lanes. Experts told AFP mines are \"very likely\" elsewhere in the strait, and that limpet mines were used in two attacks.\n- Mehr cites satellite images showing tankers have left the Fujairah anchorage in the UAE. This is unconfirmed.\n- Iran has asked the International Maritime Organization to end the US naval blockade of its ports.\n- Vessel names and casualties for the 19 December incidents have not been independently confirmed.",
+      "why_australia": "Australia imports about 80% of its refined fuel and holds only about a month's cover of each major fuel. Almost all of it comes through Asian refineries that rely on Gulf crude. Repeated strikes on tankers keep shipping insurance and freight costs high, and those costs feed into prices at Australian bowsers. The mine claim also matters for any ADF role in Gulf maritime security. Mine countermeasures and counter-drone escort are very different missions with different force requirements.",
+      "lens_actor": "Tehran and Beijing",
+      "state_media_framing": "IRNA, Mehr and Press TV present the strikes as rule enforcement, not attacks. The ships are \"violating\" or \"non-compliant\" vessels on an \"unauthorized route\", so the blame falls on shipowners. Tehran is also speaking past Washington to US allies and the American public. Armed Forces chief Maj Gen Abdollahi says the war \"has endangered the security of the US allies\" in \"East and West Asia\", and warns Americans their \"children's lives would face even greater risks\". Xinhua repeated the IRGC's \"violating\" tanker wording without question. Neither outlet carried the AFP findings.",
+      "angle": "Whether the damage comes from mines or missiles decides the legal and operational response. Mines imply a minefield that has to be cleared and rules for routing around it. Missiles and drones imply deliberate attacks on neutral shipping. Which of these does Tehran's framing help it avoid, and how should Canberra describe the incidents in its own statements?",
+      "sources": [
+        {"label": "Iran International (citing AFP), 19 Dec 2026", "url": "https://www.iranintl.com/en/202612197211"},
+        {"label": "Bangkok Post / AFP, 19 Dec 2026", "url": "https://www.bangkokpost.com/world/3375311/analysis-debunks-irans-claims-of-mine-damage-to-ships"},
+        {"label": "IRNA, 19 Dec 2026", "url": "https://en.irna.ir/news/86354454/IRGC-says-two-more-violating-vessels-hit-naval-mines-in-Strait"},
+        {"label": "Mehr News, 19 Dec 2026", "url": "https://en.mehrnews.com/news/250219/War-on-Iran-has-undermined-US-allies-security-in-West-Asia"},
+        {"label": "Tehran Times, 19 Dec 2026", "url": "https://www.tehrantimes.com/news/533319/Iran-challenges-US-maritime-measures-at-IMO"}
+      ]
+    },
+    {
+      "title": "Romania blames Russia for drone strikes on three ships; Moscow warns Lithuania over Kaliningrad",
+      "region": "EUROPE",
+      "priority": true,
+      "confidence": "HIGH",
+      "what_happened": "- Romania's President Nicușor Dan says drones launched from Crimea hit three merchant ships near Sulina, in or near Romanian territorial waters, on the evening of Friday 18 December. The ships were the Panama-flagged tanker Oris Sofi, which caught fire, the Cyprus-flagged Queen B II and the Togo-flagged GMA Sultan. Crews are reported accounted for. He said: \"There is no doubt, this is Russian aggression on commercial ships.\"\n- Romanian F-16s shot down a drone over the Black Sea on Saturday. ABC reports at least 18 ships have been struck since October. Ursula von der Leyen condemned the attacks. Moscow denies involvement.\n- According to TASS, Deputy Foreign Minister Mikhail Galuzin said Russia will not tolerate \"any games or manipulations\" over supplies to Kaliningrad and would respond immediately to a border closure. He also claimed some countries bordering Russia are ready to host nuclear weapons. I could not independently confirm the TASS interview text. Lithuania's parliament has voted to lift its constitutional ban on hosting nuclear weapons, and a final vote is expected in January 2027.\n- Putin signed an order on 18 December setting the armed forces' authorised strength at 2,443,830, including 1,552,700 military personnel.",
+      "why_australia": "Russia is now striking NATO-adjacent shipping and pairing it with nuclear signalling over the Baltic. That raises the risk of a direct NATO–Russia incident, and Washington's attention and munitions would shift towards Europe and away from the Indo-Pacific. Canberra has sanctions in force and has backed Ukraine with materiel. A grey-zone campaign against merchant shipping also previews tactics that could be used on Australia's own sea lanes, whose security underpins most of its trade.",
+      "lens_actor": "Moscow",
+      "state_media_framing": "TASS reported the Romanian incidents neutrally and did not name who was responsible. Milblogger Rybar presented strikes on Ukraine-linked shipping as payback, saying Europe's campaign against Russian maritime exports is \"no longer a one-way game\". In the TASS interview, Galuzin cast NATO as wanting to turn the Baltic into an \"internal lake\". At the same time, Patrushev's Maritime Board discussed counter-drone defences for Russian ports. That presents Russia as the side under threat at sea.",
+      "angle": "Moscow denies the strikes while its milbloggers celebrate them as reciprocity. That combination of deniability and a justification is a grey-zone template. How might it be applied to Indo-Pacific shipping, and what would collective attribution by Australia and its partners need to look like to blunt it?",
+      "sources": [
+        {"label": "ABC News, 20 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"},
+        {"label": "AP via ABC News (US), 19 Dec 2026", "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"},
+        {"label": "Rybar (Telegram), 19 Dec 2026", "url": "https://t.me/rybar_in_english/36510"},
+        {"label": "TASS (Telegram), 19 Dec 2026", "url": "https://t.me/tassagency_en/101893"},
+        {"label": "Kremlin, 18 Dec 2026", "url": "http://en.kremlin.ru/acts/news/81575"}
+      ]
+    },
+    {
+      "title": "Beijing and Pyongyang attack Japan's new defence strategy and its nuclear-submarine decision",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- On 18 December, Japan's cabinet approved a revised National Security Strategy, National Defense Strategy and Defense Buildup Program, a year earlier than scheduled. Core defence spending will be about ¥66.3 trillion (about US$410 billion) over five years from FY2027, up from ¥43 trillion. The target is about 3% of GDP by FY2031.\n- Tokyo will aim to decide on nuclear-powered submarines in FY2027 and wants submarines fitted with vertical launch systems. The strategy keeps the Three Non-Nuclear Principles but drops the 2022 wording that the policy \"will not change in the future\". It still calls China Japan's \"greatest strategic challenge\".\n- China's foreign ministry spokesperson Guo Jiakun said Japan has a \"non-negotiable\" NPT obligation not to receive or acquire nuclear weapons. North Korean state media condemned Japan's submarine plans and wider military build-up as a regional threat.\n- SCMP says the revision pushes \"more survivable strike capabilities\" and more uncrewed systems.",
+      "why_australia": "The nuclear-powered submarine model Japan is weighing is effectively the AUKUS model. Any NPT argument Beijing builds against Tokyo can be turned on Canberra. Japan is also Australia's closest security partner after the US, and it is building Mogami-class frigates for the RAN. A larger, strike-capable Japan strengthens the Australia–Japan–US network, but it also gives Beijing a reason to call that network militarist.",
+      "lens_actor": "Beijing and Pyongyang",
+      "state_media_framing": "Global Times, carrying the foreign ministry line, calls the revision \"a flagrant violation\" of Japan's exclusively defence-oriented policy. It also calls it \"a grave challenge to the postwar international order\" and warns \"the world must remain highly vigilant\". CGTN stresses that Japan's NPT obligation is \"indisputable, undeniable and non-negotiable\". Xinhua added the arrest of a US serviceman in Okinawa, and Global Times ran wartime-history pieces on Japan. Pyongyang's coverage condemned the nuclear-powered submarine plans. No outlet in the digests explicitly linked the attack to AUKUS this period.",
+      "angle": "Beijing frames nuclear propulsion as a nuclear-weapons question when it attacks Japan. How consistent is that with its long campaign against AUKUS at the IAEA? Would a Japanese nuclear-powered submarine programme help Canberra by making the model normal, or hurt it by widening a proliferation dispute?",
+      "sources": [
+        {"label": "Global Times, 18 Dec 2026", "url": "https://www.globaltimes.cn/page/202612/1376525.shtml"},
+        {"label": "CGTN, 18 Dec 2026", "url": "https://news.cgtn.com/news/2026-12-18/China-says-Japan-must-uphold-obligations-under-NPT-1SYMPLBRqdG/p.html"},
+        {"label": "The Defense Post, 18 Dec 2026", "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"},
+        {"label": "Al Jazeera, 18 Dec 2026", "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"},
+        {"label": "SCMP, 19 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china"}
+      ]
+    },
+    {
+      "title": "Xi issues the PLA's first rules for joint training with foreign forces",
+      "region": "INDO-PACIFIC",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- As Central Military Commission chairman, Xi Jinping signed an order on Friday 18 December issuing Regulations on China-Foreign Joint Military Training. SCMP describes them as the PLA's first formal rules for exercises with foreign forces. The full text was not available to this brief.\n- Xi also signed military healthcare regulations, which take effect on 1 February 2027. They are framed around \"consolidating and enhancing military combat capabilities\".\n- SCMP reports that fighters on the carrier Fujian appear to carry the new YJ-15 supersonic anti-ship missile.\n- On Saturday, Beijing held the first council meeting in Shanghai of its World AI Cooperation Organisation (WAICO). Wang Yi called for joint AI \"guard rails\", and Iran sent a deputy president.\n- On the softer track, a CGTN op-ed by Liu Jinsong pitched \"20-day homes and cheap EVs\" as \"China's opportunity for Australia\". The source digest identifies him as China's ambassador; this brief has not independently confirmed his title.",
+      "why_australia": "Formal rules make PLA exercises with foreign forces easier to plan and to scale up. That matters most for the partners Australia competes with China to train: Pacific Island militaries and police, Cambodia, Indonesia and others in Southeast Asia. A Fujian air wing with a supersonic anti-ship missile would extend the threat to surface ships operating with allies, including RAN task groups. WAICO gives Beijing a non-Western forum on AI governance that Pacific and ASEAN states may join.",
+      "lens_actor": "Beijing",
+      "state_media_framing": "People's Daily, CGTN and Global Times present the regulations as routine legal housekeeping, part of building a rules-based PLA, with no stated target. Beijing's tone towards Australia stays deliberately soft. Liu's CGTN piece is purely economic and has no security content. That contrasts with the hard line on Japan in the same 48 hours. Global Times says WAICO has entered a \"new phase of substantive operation\".",
+      "angle": "Beijing is talking up economic opportunity to Canberra while sharpening its security tone against Tokyo. Is that a deliberate wedge between Australia and Japan as their defence ties deepen? What would show whether the new training rules are being used in the Pacific?",
+      "sources": [
+        {"label": "SCMP, 19 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces"},
+        {"label": "CGTN, 18 Dec 2026", "url": "https://news.cgtn.com/news/2026-12-18/Xi-signs-order-to-issue-regulations-on-military-healthcare-1SYQGgKBpqo/p.html"},
+        {"label": "SCMP, 18 Dec 2026", "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"},
+        {"label": "SCMP, 19 Dec 2026", "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session"},
+        {"label": "CGTN, 18 Dec 2026", "url": "https://news.cgtn.com/news/2026-12-18/-20-day-homes-and-cheap-EVs-China-s-opportunity-for-Australia-1SYGGhDfhYs/p.html"}
+      ]
+    },
+    {
+      "title": "Kim holds year-end plenary as Trump floats a 2027 meeting and questions the cost of US troops in Korea",
+      "region": "KOREAN PENINSULA",
+      "priority": false,
+      "confidence": "MODERATE",
+      "what_happened": "- North Korean state media say Kim Jong Un chaired the 3rd Plenary Meeting of the 9th Central Committee from 19 December to set 2027 policy. Outcomes are usually published when it ends. The Supreme People's Assembly is expected to meet soon after.\n- This follows Kim's call on 17–18 December to expand weapons production capacity during a munitions factory visit. The Diplomat assesses that North Korea is close to finishing its first nuclear-armed ballistic missile submarine.\n- Trump said he would meet Kim \"sometime next year\". TASS reports him saying the US gets \"nothing\" for its troops in South Korea and that Seoul should pay. He also called trade with South Korea \"unfair\". Wire coverage of the exact troop quote is limited, so treat the wording as reported by Yonhap and TASS.\n- Pyongyang denounced the latest UN human rights resolution as a \"political provocation\". It had not responded to Trump's comments by the end of the reporting window.",
+      "why_australia": "A Trump–Kim summit that trades away US force posture or tolerates North Korea's nuclear status would weaken the allied deterrence Australia relies on in North Asia. Australia runs sanctions-monitoring flights against North Korea's illicit ship-to-ship transfers under Operation Argos. Burden-sharing pressure on Seoul is also a preview of the arguments Canberra may face over AUKUS, US force posture in Australia and its own defence spending.",
+      "lens_actor": "Pyongyang and Moscow",
+      "state_media_framing": "KCNA's plenary coverage centres on economic and defence planning and the Kim Jong Il anniversary. It has not yet replied to Trump. Moscow is amplifying alliance strain: TASS led with Trump saying the US gets \"nothing\" for its troops in Korea, not with the summit offer. Pyongyang's other main foreign line this week attacked Japan's nuclear-powered submarine plans and military build-up.",
+      "angle": "If Washington treats alliances as a fee-for-service arrangement while courting Kim, what follows for Seoul and Tokyo's nuclear hedging? How would a South Korean or Japanese nuclear debate affect Australia's non-proliferation diplomacy and AUKUS's standing under the NPT?",
+      "sources": [
+        {"label": "Yonhap, 19 Dec 2026", "url": "https://en.yna.co.kr/view/AEN20261219001200315"},
+        {"label": "Yonhap, 19 Dec 2026", "url": "https://en.yna.co.kr/view/AEN20261219001352315"},
+        {"label": "TASS (Telegram, Russian), 19 Dec 2026", "url": "https://t.me/tass_agency/411696"},
+        {"label": "The Diplomat, Dec 2026", "url": "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/"},
+        {"label": "Yonhap, 19 Dec 2026", "url": "https://en.yna.co.kr/view/AEN20261219001600315"}
+      ]
+    },
+    {
+      "title": "The Woolworths cyber attack prompts calls for a national household-preparedness campaign",
+      "region": "AUSTRALIA",
+      "priority": false,
+      "confidence": "HIGH",
+      "what_happened": "- Woolworths says hackers accessed a database of about 14 million customer records. Online services have been shut down, and some distribution centres were reportedly running manually. There are gaps on shelves, worst in Queensland, Victoria, South Australia and the Northern Territory.\n- Home Affairs and Cyber Security Minister Tony Burke urged shoppers on Thursday to \"purchase what they need\" and not to stockpile. Reporting says investigators are looking at criminal gangs using AI-enabled tools. Attribution has not been made public.\n- Some reports say Woolworths' online services may stay down until Easter 2027.\n- ABC reports experts calling for a national campaign to prepare households for disruption, pointing to the UK's \"Be Ready\" campaign launched in October and to programs in NZ and Canada. Australia's national Get Ready program is not expected to be fully rolled out until mid-2029.\n- Separately, Kmart disclosed a customer data breach through third-party provider Yotpo.",
+      "why_australia": "This is the clearest example yet of a cyber incident causing physical disruption to Australian consumers. It tests the critical infrastructure regime under the SOCI Act, which covers food and grocery, and it tests the government's crisis communications. Concentrated supply chains and the fuel stress from Hormuz together point to the same gap: Australian society has little practical resilience to disruption.",
+      "lens_actor": "None identified",
+      "state_media_framing": "I found no Chinese, Russian, Iranian or North Korean state media coverage of the Woolworths attack in this period. Russian state outlets have instead pushed a broader \"Western disorder\" theme this week, highlighting unrest in France and failures in European defence cooperation.",
+      "angle": "Should Australia frame societal resilience as part of national defence, as the Nordic \"total defence\" models do? Who should own it: Home Affairs, Defence or the states? How would a hostile state exploit public panic in a real contingency?",
+      "sources": [
+        {"label": "ABC News, 20 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"},
+        {"label": "ABC News, 9 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474"},
+        {"label": "The Nightly, Dec 2026", "url": "https://thenightly.com.au/australia/woolworths-cyberattack-online-shutdown-could-last-until-easter-as-tony-burke-urges-shoppers-not-to-panic-buy-c-23312322"},
+        {"label": "ABC News, 19 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"}
+      ]
+    }
+  ],
+  "watch_list": [
+    {"when": "LATE DEC", "what": "KCNA readout of the North Korean party plenary's 2027 policy line, then a Supreme People's Assembly session. Watch for any reply to Trump's summit offer."},
+    {"when": "31 DEC", "what": "Iran's year-end deadline for \"violating\" ships to correct their behaviour in Hormuz. Watch for more tanker strikes and for the IMO's response to Iran's challenge to the US blockade."},
+    {"when": "ONGOING", "what": "Black Sea strikes on merchant ships near Romania and Bulgaria. Watch for NATO maritime surveillance measures and any Russian follow-up on Kaliningrad transit."},
+    {"when": "JAN 2027", "what": "Lithuania's final parliamentary vote on lifting its constitutional ban on hosting nuclear weapons."},
+    {"when": "JAN 2027", "what": "Anniversary of Iran's January crackdown, while parliament revisits laws on protests and the armed forces' use of weapons."},
+    {"when": "1 FEB 2027", "what": "The PLA's new military healthcare regulations take effect. Watch for the first exercises run under the new rules on joint training with foreign forces."},
+    {"when": "ONGOING", "what": "The US NDAA is stalled over Iran war funding, which puts China chip curbs at risk. Also watch the Taiwan arms fast-track bill."},
+    {"when": "FY2027", "what": "Japan's decision on nuclear-powered submarines, and how Beijing frames it against AUKUS."}
+  ]
+}
